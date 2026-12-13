@@ -1,0 +1,3162 @@
+[      0 ms] [SYS ] A tamponu olusturuldu (boyut 5)
+[      0 ms] [P1  ] A kilidini aldi
+[      0 ms] [P1  ] A tamponuna 0 uretti (doluluk 1/5)
+[      0 ms] [P1  ] A kilidini birakti
+[      0 ms] [P2  ] A kilidini aldi
+[      0 ms] [P2  ] A tamponuna 0 uretti (doluluk 2/5)
+[      0 ms] [P2  ] A kilidini birakti
+[      0 ms] [C1  ] A kilidini aldi
+[      0 ms] [C1  ] A tamponundan 0 tuketti (doluluk 1/5)
+[      0 ms] [C1  ] A kilidini birakti
+[      0 ms] [C2  ] A kilidini aldi
+[      0 ms] [C2  ] A tamponundan 0 tuketti (doluluk 0/5)
+[      0 ms] [C2  ] A kilidini birakti
+[      5 ms] [P1  ] A kilidini aldi
+[      5 ms] [P1  ] A tamponuna 1 uretti (doluluk 1/5)
+[      5 ms] [P1  ] A kilidini birakti
+[      5 ms] [P2  ] A kilidini aldi
+[      5 ms] [P2  ] A tamponuna 1 uretti (doluluk 2/5)
+[      5 ms] [P2  ] A kilidini birakti
+[     10 ms] [P2  ] A kilidini aldi
+[     10 ms] [P2  ] A tamponuna 2 uretti (doluluk 3/5)
+[     10 ms] [P2  ] A kilidini birakti
+[     10 ms] [P1  ] A kilidini aldi
+[     10 ms] [P1  ] A tamponuna 2 uretti (doluluk 4/5)
+[     10 ms] [P1  ] A kilidini birakti
+[     10 ms] [C1  ] A kilidini aldi
+[     10 ms] [C1  ] A tamponundan 1 tuketti (doluluk 3/5)
+[     10 ms] [C1  ] A kilidini birakti
+[     10 ms] [C2  ] A kilidini aldi
+[     10 ms] [C2  ] A tamponundan 1 tuketti (doluluk 2/5)
+[     10 ms] [C2  ] A kilidini birakti
+[     15 ms] [P2  ] A kilidini aldi
+[     15 ms] [P2  ] A tamponuna 3 uretti (doluluk 3/5)
+[     15 ms] [P2  ] A kilidini birakti
+[     15 ms] [P1  ] A kilidini aldi
+[     15 ms] [P1  ] A tamponuna 3 uretti (doluluk 4/5)
+[     15 ms] [P1  ] A kilidini birakti
+[     20 ms] [C1  ] A kilidini aldi
+[     20 ms] [C1  ] A tamponundan 2 tuketti (doluluk 3/5)
+[     20 ms] [C1  ] A kilidini birakti
+[     20 ms] [P1  ] A kilidini aldi
+[     20 ms] [P1  ] A tamponuna 4 uretti (doluluk 4/5)
+[     20 ms] [P1  ] A kilidini birakti
+[     20 ms] [P2  ] A kilidini aldi
+[     20 ms] [P2  ] A tamponuna 4 uretti (doluluk 5/5)
+[     20 ms] [P2  ] A kilidini birakti
+[     20 ms] [C2  ] A kilidini aldi
+[     20 ms] [C2  ] A tamponundan 2 tuketti (doluluk 4/5)
+[     20 ms] [C2  ] A kilidini birakti
+[     25 ms] [P1  ] A kilidini aldi
+[     25 ms] [P1  ] A tamponuna 5 uretti (doluluk 5/5)
+[     25 ms] [P1  ] A kilidini birakti
+[     25 ms] [P2  ] A tamponu dolu, bekliyor
+[     30 ms] [C1  ] A kilidini aldi
+[     30 ms] [C1  ] A tamponundan 3 tuketti (doluluk 4/5)
+[     30 ms] [C1  ] A kilidini birakti
+[     30 ms] [P1  ] A tamponu dolu, bekliyor
+[     30 ms] [P1  ] A tamponunda bekleme bitti (0.1 ms bloke kaldi)
+[     30 ms] [C2  ] A kilidini aldi
+[     31 ms] [C2  ] A tamponundan 3 tuketti (doluluk 3/5)
+[     31 ms] [C2  ] A kilidini birakti
+[     31 ms] [P2  ] A tamponunda bekleme bitti (5.2 ms bloke kaldi)
+[     31 ms] [P2  ] A kilidini aldi
+[     31 ms] [P2  ] A tamponuna 5 uretti (doluluk 4/5)
+[     31 ms] [P2  ] A kilidini birakti
+[     31 ms] [P1  ] A kilidini aldi
+[     31 ms] [P1  ] A tamponuna 6 uretti (doluluk 5/5)
+[     31 ms] [P1  ] A kilidini birakti
+[     36 ms] [P2  ] A tamponu dolu, bekliyor
+[     36 ms] [P1  ] A tamponu dolu, bekliyor
+[     41 ms] [C1  ] A kilidini aldi
+[     41 ms] [C1  ] A tamponundan 4 tuketti (doluluk 4/5)
+[     41 ms] [C1  ] A kilidini birakti
+[     41 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[     41 ms] [C2  ] A kilidini aldi
+[     41 ms] [C2  ] A tamponundan 4 tuketti (doluluk 3/5)
+[     41 ms] [C2  ] A kilidini birakti
+[     41 ms] [P2  ] A kilidini aldi
+[     41 ms] [P2  ] A tamponuna 6 uretti (doluluk 4/5)
+[     41 ms] [P2  ] A kilidini birakti
+[     41 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[     41 ms] [P1  ] A kilidini aldi
+[     41 ms] [P1  ] A tamponuna 7 uretti (doluluk 5/5)
+[     41 ms] [P1  ] A kilidini birakti
+[     46 ms] [P2  ] A tamponu dolu, bekliyor
+[     46 ms] [P1  ] A tamponu dolu, bekliyor
+[     51 ms] [C1  ] A kilidini aldi
+[     51 ms] [C1  ] A tamponundan 5 tuketti (doluluk 4/5)
+[     51 ms] [C1  ] A kilidini birakti
+[     51 ms] [P2  ] A tamponunda bekleme bitti (4.9 ms bloke kaldi)
+[     51 ms] [P2  ] A kilidini aldi
+[     51 ms] [P2  ] A tamponuna 7 uretti (doluluk 5/5)
+[     51 ms] [P2  ] A kilidini birakti
+[     51 ms] [C2  ] A kilidini aldi
+[     51 ms] [C2  ] A tamponundan 5 tuketti (doluluk 4/5)
+[     51 ms] [C2  ] A kilidini birakti
+[     51 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[     51 ms] [P1  ] A kilidini aldi
+[     51 ms] [P1  ] A tamponuna 8 uretti (doluluk 5/5)
+[     51 ms] [P1  ] A kilidini birakti
+[     56 ms] [P2  ] A tamponu dolu, bekliyor
+[     56 ms] [P1  ] A tamponu dolu, bekliyor
+[     61 ms] [C1  ] A kilidini aldi
+[     61 ms] [C1  ] A tamponundan 6 tuketti (doluluk 4/5)
+[     61 ms] [C1  ] A kilidini birakti
+[     61 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[     61 ms] [P2  ] A kilidini aldi
+[     61 ms] [P2  ] A tamponuna 8 uretti (doluluk 5/5)
+[     61 ms] [P2  ] A kilidini birakti
+[     61 ms] [C2  ] A kilidini aldi
+[     61 ms] [C2  ] A tamponundan 6 tuketti (doluluk 4/5)
+[     61 ms] [C2  ] A kilidini birakti
+[     61 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[     61 ms] [P1  ] A kilidini aldi
+[     61 ms] [P1  ] A tamponuna 9 uretti (doluluk 5/5)
+[     61 ms] [P1  ] A kilidini birakti
+[     66 ms] [P2  ] A tamponu dolu, bekliyor
+[     66 ms] [P1  ] A tamponu dolu, bekliyor
+[     71 ms] [C1  ] A kilidini aldi
+[     71 ms] [C1  ] A tamponundan 7 tuketti (doluluk 4/5)
+[     71 ms] [C1  ] A kilidini birakti
+[     71 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[     71 ms] [P2  ] A kilidini aldi
+[     71 ms] [P2  ] A tamponuna 9 uretti (doluluk 5/5)
+[     71 ms] [P2  ] A kilidini birakti
+[     71 ms] [C2  ] A kilidini aldi
+[     71 ms] [C2  ] A tamponundan 7 tuketti (doluluk 4/5)
+[     71 ms] [C2  ] A kilidini birakti
+[     71 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[     71 ms] [P1  ] A kilidini aldi
+[     71 ms] [P1  ] A tamponuna 10 uretti (doluluk 5/5)
+[     71 ms] [P1  ] A kilidini birakti
+[     76 ms] [P2  ] A tamponu dolu, bekliyor
+[     76 ms] [P1  ] A tamponu dolu, bekliyor
+[     81 ms] [C1  ] A kilidini aldi
+[     81 ms] [C1  ] A tamponundan 8 tuketti (doluluk 4/5)
+[     81 ms] [C1  ] A kilidini birakti
+[     81 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[     81 ms] [P2  ] A kilidini aldi
+[     81 ms] [P2  ] A tamponuna 10 uretti (doluluk 5/5)
+[     81 ms] [P2  ] A kilidini birakti
+[     81 ms] [C2  ] A kilidini aldi
+[     81 ms] [C2  ] A tamponundan 8 tuketti (doluluk 4/5)
+[     81 ms] [C2  ] A kilidini birakti
+[     81 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[     81 ms] [P1  ] A kilidini aldi
+[     81 ms] [P1  ] A tamponuna 11 uretti (doluluk 5/5)
+[     81 ms] [P1  ] A kilidini birakti
+[     86 ms] [P2  ] A tamponu dolu, bekliyor
+[     86 ms] [P1  ] A tamponu dolu, bekliyor
+[     91 ms] [C1  ] A kilidini aldi
+[     91 ms] [C1  ] A tamponundan 9 tuketti (doluluk 4/5)
+[     91 ms] [C1  ] A kilidini birakti
+[     91 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[     91 ms] [P2  ] A kilidini aldi
+[     91 ms] [P2  ] A tamponuna 11 uretti (doluluk 5/5)
+[     91 ms] [P2  ] A kilidini birakti
+[     91 ms] [C2  ] A kilidini aldi
+[     91 ms] [C2  ] A tamponundan 9 tuketti (doluluk 4/5)
+[     91 ms] [C2  ] A kilidini birakti
+[     91 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[     91 ms] [P1  ] A kilidini aldi
+[     91 ms] [P1  ] A tamponuna 12 uretti (doluluk 5/5)
+[     91 ms] [P1  ] A kilidini birakti
+[     96 ms] [P2  ] A tamponu dolu, bekliyor
+[     97 ms] [P1  ] A tamponu dolu, bekliyor
+[    101 ms] [C1  ] A kilidini aldi
+[    101 ms] [C1  ] A tamponundan 10 tuketti (doluluk 4/5)
+[    101 ms] [C1  ] A kilidini birakti
+[    101 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    101 ms] [P2  ] A kilidini aldi
+[    101 ms] [P2  ] A tamponuna 12 uretti (doluluk 5/5)
+[    101 ms] [P2  ] A kilidini birakti
+[    102 ms] [C2  ] A kilidini aldi
+[    102 ms] [C2  ] A tamponundan 10 tuketti (doluluk 4/5)
+[    102 ms] [C2  ] A kilidini birakti
+[    102 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    102 ms] [P1  ] A kilidini aldi
+[    102 ms] [P1  ] A tamponuna 13 uretti (doluluk 5/5)
+[    102 ms] [P1  ] A kilidini birakti
+[    107 ms] [P2  ] A tamponu dolu, bekliyor
+[    107 ms] [P1  ] A tamponu dolu, bekliyor
+[    112 ms] [C1  ] A kilidini aldi
+[    112 ms] [C1  ] A tamponundan 11 tuketti (doluluk 4/5)
+[    112 ms] [C1  ] A kilidini birakti
+[    112 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    112 ms] [C2  ] A kilidini aldi
+[    112 ms] [C2  ] A tamponundan 11 tuketti (doluluk 3/5)
+[    112 ms] [C2  ] A kilidini birakti
+[    112 ms] [P2  ] A kilidini aldi
+[    112 ms] [P2  ] A tamponuna 13 uretti (doluluk 4/5)
+[    112 ms] [P2  ] A kilidini birakti
+[    112 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    112 ms] [P1  ] A kilidini aldi
+[    112 ms] [P1  ] A tamponuna 14 uretti (doluluk 5/5)
+[    112 ms] [P1  ] A kilidini birakti
+[    117 ms] [P2  ] A tamponu dolu, bekliyor
+[    117 ms] [P1  ] A tamponu dolu, bekliyor
+[    122 ms] [C1  ] A kilidini aldi
+[    122 ms] [C1  ] A tamponundan 12 tuketti (doluluk 4/5)
+[    122 ms] [C1  ] A kilidini birakti
+[    122 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    122 ms] [P2  ] A kilidini aldi
+[    122 ms] [P2  ] A tamponuna 14 uretti (doluluk 5/5)
+[    122 ms] [P2  ] A kilidini birakti
+[    122 ms] [C2  ] A kilidini aldi
+[    122 ms] [C2  ] A tamponundan 12 tuketti (doluluk 4/5)
+[    122 ms] [C2  ] A kilidini birakti
+[    122 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    122 ms] [P1  ] A kilidini aldi
+[    122 ms] [P1  ] A tamponuna 15 uretti (doluluk 5/5)
+[    122 ms] [P1  ] A kilidini birakti
+[    127 ms] [P2  ] A tamponu dolu, bekliyor
+[    127 ms] [P1  ] A tamponu dolu, bekliyor
+[    132 ms] [C1  ] A kilidini aldi
+[    132 ms] [C1  ] A tamponundan 13 tuketti (doluluk 4/5)
+[    132 ms] [C1  ] A kilidini birakti
+[    132 ms] [C2  ] A kilidini aldi
+[    132 ms] [C2  ] A tamponundan 13 tuketti (doluluk 3/5)
+[    132 ms] [C2  ] A kilidini birakti
+[    132 ms] [P2  ] A tamponunda bekleme bitti (5.2 ms bloke kaldi)
+[    132 ms] [P2  ] A kilidini aldi
+[    132 ms] [P2  ] A tamponuna 15 uretti (doluluk 4/5)
+[    132 ms] [P2  ] A kilidini birakti
+[    132 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    132 ms] [P1  ] A kilidini aldi
+[    132 ms] [P1  ] A tamponuna 16 uretti (doluluk 5/5)
+[    132 ms] [P1  ] A kilidini birakti
+[    137 ms] [P2  ] A tamponu dolu, bekliyor
+[    137 ms] [P1  ] A tamponu dolu, bekliyor
+[    142 ms] [C2  ] A kilidini aldi
+[    142 ms] [C2  ] A tamponundan 14 tuketti (doluluk 4/5)
+[    142 ms] [C2  ] A kilidini birakti
+[    142 ms] [C1  ] A kilidini aldi
+[    142 ms] [C1  ] A tamponundan 14 tuketti (doluluk 3/5)
+[    142 ms] [C1  ] A kilidini birakti
+[    142 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    142 ms] [P2  ] A kilidini aldi
+[    142 ms] [P2  ] A tamponuna 16 uretti (doluluk 4/5)
+[    142 ms] [P2  ] A kilidini birakti
+[    142 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    142 ms] [P1  ] A kilidini aldi
+[    142 ms] [P1  ] A tamponuna 17 uretti (doluluk 5/5)
+[    142 ms] [P1  ] A kilidini birakti
+[    147 ms] [P2  ] A tamponu dolu, bekliyor
+[    147 ms] [P1  ] A tamponu dolu, bekliyor
+[    152 ms] [C2  ] A kilidini aldi
+[    152 ms] [C2  ] A tamponundan 15 tuketti (doluluk 4/5)
+[    152 ms] [C2  ] A kilidini birakti
+[    152 ms] [C1  ] A kilidini aldi
+[    152 ms] [C1  ] A tamponundan 15 tuketti (doluluk 3/5)
+[    152 ms] [C1  ] A kilidini birakti
+[    153 ms] [P2  ] A tamponunda bekleme bitti (5.2 ms bloke kaldi)
+[    153 ms] [P2  ] A kilidini aldi
+[    153 ms] [P2  ] A tamponuna 17 uretti (doluluk 4/5)
+[    153 ms] [P2  ] A kilidini birakti
+[    153 ms] [P1  ] A tamponunda bekleme bitti (5.2 ms bloke kaldi)
+[    153 ms] [P1  ] A kilidini aldi
+[    153 ms] [P1  ] A tamponuna 18 uretti (doluluk 5/5)
+[    153 ms] [P1  ] A kilidini birakti
+[    158 ms] [P1  ] A tamponu dolu, bekliyor
+[    158 ms] [P2  ] A tamponu dolu, bekliyor
+[    163 ms] [C2  ] A kilidini aldi
+[    163 ms] [C2  ] A tamponundan 16 tuketti (doluluk 4/5)
+[    163 ms] [C2  ] A kilidini birakti
+[    163 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    163 ms] [P1  ] A kilidini aldi
+[    163 ms] [P1  ] A tamponuna 19 uretti (doluluk 5/5)
+[    163 ms] [P1  ] A kilidini birakti
+[    164 ms] [C1  ] A kilidini aldi
+[    164 ms] [C1  ] A tamponundan 16 tuketti (doluluk 4/5)
+[    164 ms] [C1  ] A kilidini birakti
+[    164 ms] [P2  ] A tamponunda bekleme bitti (6.3 ms bloke kaldi)
+[    164 ms] [P2  ] A kilidini aldi
+[    164 ms] [P2  ] A tamponuna 18 uretti (doluluk 5/5)
+[    164 ms] [P2  ] A kilidini birakti
+[    168 ms] [P1  ] A tamponu dolu, bekliyor
+[    169 ms] [P2  ] A tamponu dolu, bekliyor
+[    173 ms] [C2  ] A kilidini aldi
+[    173 ms] [C2  ] A tamponundan 17 tuketti (doluluk 4/5)
+[    173 ms] [C2  ] A kilidini birakti
+[    173 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    173 ms] [P1  ] A kilidini aldi
+[    173 ms] [P1  ] A tamponuna 20 uretti (doluluk 5/5)
+[    173 ms] [P1  ] A kilidini birakti
+[    174 ms] [C1  ] A kilidini aldi
+[    174 ms] [C1  ] A tamponundan 17 tuketti (doluluk 4/5)
+[    174 ms] [C1  ] A kilidini birakti
+[    174 ms] [P2  ] A tamponunda bekleme bitti (4.6 ms bloke kaldi)
+[    174 ms] [P2  ] A kilidini aldi
+[    174 ms] [P2  ] A tamponuna 19 uretti (doluluk 5/5)
+[    174 ms] [P2  ] A kilidini birakti
+[    178 ms] [P1  ] A tamponu dolu, bekliyor
+[    179 ms] [P2  ] A tamponu dolu, bekliyor
+[    183 ms] [C2  ] A kilidini aldi
+[    183 ms] [C2  ] A tamponundan 18 tuketti (doluluk 4/5)
+[    183 ms] [C2  ] A kilidini birakti
+[    183 ms] [P1  ] A tamponunda bekleme bitti (4.9 ms bloke kaldi)
+[    183 ms] [P1  ] A kilidini aldi
+[    183 ms] [P1  ] A tamponuna 21 uretti (doluluk 5/5)
+[    183 ms] [P1  ] A kilidini birakti
+[    184 ms] [C1  ] A kilidini aldi
+[    184 ms] [C1  ] A tamponundan 19 tuketti (doluluk 4/5)
+[    184 ms] [C1  ] A kilidini birakti
+[    184 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    184 ms] [P2  ] A kilidini aldi
+[    184 ms] [P2  ] A tamponuna 20 uretti (doluluk 5/5)
+[    184 ms] [P2  ] A kilidini birakti
+[    188 ms] [P1  ] A tamponu dolu, bekliyor
+[    189 ms] [P2  ] A tamponu dolu, bekliyor
+[    193 ms] [C2  ] A kilidini aldi
+[    193 ms] [C2  ] A tamponundan 18 tuketti (doluluk 4/5)
+[    193 ms] [C2  ] A kilidini birakti
+[    193 ms] [P1  ] A tamponunda bekleme bitti (5.2 ms bloke kaldi)
+[    193 ms] [P1  ] A kilidini aldi
+[    193 ms] [P1  ] A tamponuna 22 uretti (doluluk 5/5)
+[    193 ms] [P1  ] A kilidini birakti
+[    194 ms] [C1  ] A kilidini aldi
+[    194 ms] [C1  ] A tamponundan 20 tuketti (doluluk 4/5)
+[    194 ms] [C1  ] A kilidini birakti
+[    194 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    194 ms] [P2  ] A kilidini aldi
+[    194 ms] [P2  ] A tamponuna 21 uretti (doluluk 5/5)
+[    194 ms] [P2  ] A kilidini birakti
+[    198 ms] [P1  ] A tamponu dolu, bekliyor
+[    199 ms] [P2  ] A tamponu dolu, bekliyor
+[    203 ms] [C2  ] A kilidini aldi
+[    203 ms] [C2  ] A tamponundan 19 tuketti (doluluk 4/5)
+[    203 ms] [C2  ] A kilidini birakti
+[    203 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    203 ms] [P1  ] A kilidini aldi
+[    203 ms] [P1  ] A tamponuna 23 uretti (doluluk 5/5)
+[    203 ms] [P1  ] A kilidini birakti
+[    204 ms] [C1  ] A kilidini aldi
+[    204 ms] [C1  ] A tamponundan 21 tuketti (doluluk 4/5)
+[    204 ms] [C1  ] A kilidini birakti
+[    204 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    204 ms] [P2  ] A kilidini aldi
+[    204 ms] [P2  ] A tamponuna 22 uretti (doluluk 5/5)
+[    204 ms] [P2  ] A kilidini birakti
+[    209 ms] [P1  ] A tamponu dolu, bekliyor
+[    209 ms] [P2  ] A tamponu dolu, bekliyor
+[    213 ms] [C2  ] A kilidini aldi
+[    213 ms] [C2  ] A tamponundan 20 tuketti (doluluk 4/5)
+[    213 ms] [C2  ] A kilidini birakti
+[    213 ms] [P1  ] A tamponunda bekleme bitti (4.7 ms bloke kaldi)
+[    214 ms] [P1  ] A kilidini aldi
+[    214 ms] [P1  ] A tamponuna 24 uretti (doluluk 5/5)
+[    214 ms] [P1  ] A kilidini birakti
+[    214 ms] [C1  ] A kilidini aldi
+[    214 ms] [C1  ] A tamponundan 22 tuketti (doluluk 4/5)
+[    214 ms] [C1  ] A kilidini birakti
+[    214 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    214 ms] [P2  ] A kilidini aldi
+[    214 ms] [P2  ] A tamponuna 23 uretti (doluluk 5/5)
+[    214 ms] [P2  ] A kilidini birakti
+[    219 ms] [P1  ] A tamponu dolu, bekliyor
+[    219 ms] [P2  ] A tamponu dolu, bekliyor
+[    224 ms] [C2  ] A kilidini aldi
+[    224 ms] [C2  ] A tamponundan 21 tuketti (doluluk 4/5)
+[    224 ms] [C2  ] A kilidini birakti
+[    224 ms] [P1  ] A tamponunda bekleme bitti (4.8 ms bloke kaldi)
+[    224 ms] [P1  ] A kilidini aldi
+[    224 ms] [P1  ] A tamponuna 25 uretti (doluluk 5/5)
+[    224 ms] [P1  ] A kilidini birakti
+[    224 ms] [C1  ] A kilidini aldi
+[    224 ms] [C1  ] A tamponundan 23 tuketti (doluluk 4/5)
+[    224 ms] [C1  ] A kilidini birakti
+[    224 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    224 ms] [P2  ] A kilidini aldi
+[    224 ms] [P2  ] A tamponuna 24 uretti (doluluk 5/5)
+[    224 ms] [P2  ] A kilidini birakti
+[    229 ms] [P1  ] A tamponu dolu, bekliyor
+[    229 ms] [P2  ] A tamponu dolu, bekliyor
+[    234 ms] [C2  ] A kilidini aldi
+[    234 ms] [C2  ] A tamponundan 22 tuketti (doluluk 4/5)
+[    234 ms] [C2  ] A kilidini birakti
+[    234 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    234 ms] [P1  ] A kilidini aldi
+[    234 ms] [P1  ] A tamponuna 26 uretti (doluluk 5/5)
+[    234 ms] [P1  ] A kilidini birakti
+[    234 ms] [C1  ] A kilidini aldi
+[    234 ms] [C1  ] A tamponundan 24 tuketti (doluluk 4/5)
+[    234 ms] [C1  ] A kilidini birakti
+[    234 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    234 ms] [P2  ] A kilidini aldi
+[    234 ms] [P2  ] A tamponuna 25 uretti (doluluk 5/5)
+[    234 ms] [P2  ] A kilidini birakti
+[    239 ms] [P1  ] A tamponu dolu, bekliyor
+[    240 ms] [P2  ] A tamponu dolu, bekliyor
+[    244 ms] [C2  ] A kilidini aldi
+[    244 ms] [C2  ] A tamponundan 23 tuketti (doluluk 4/5)
+[    244 ms] [C2  ] A kilidini birakti
+[    244 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    244 ms] [P1  ] A kilidini aldi
+[    244 ms] [P1  ] A tamponuna 27 uretti (doluluk 5/5)
+[    244 ms] [P1  ] A kilidini birakti
+[    245 ms] [C1  ] A kilidini aldi
+[    245 ms] [C1  ] A tamponundan 25 tuketti (doluluk 4/5)
+[    245 ms] [C1  ] A kilidini birakti
+[    245 ms] [P2  ] A tamponunda bekleme bitti (5.2 ms bloke kaldi)
+[    245 ms] [P2  ] A kilidini aldi
+[    245 ms] [P2  ] A tamponuna 26 uretti (doluluk 5/5)
+[    245 ms] [P2  ] A kilidini birakti
+[    249 ms] [P1  ] A tamponu dolu, bekliyor
+[    250 ms] [P2  ] A tamponu dolu, bekliyor
+[    254 ms] [C2  ] A kilidini aldi
+[    254 ms] [C2  ] A tamponundan 24 tuketti (doluluk 4/5)
+[    254 ms] [C2  ] A kilidini birakti
+[    255 ms] [P1  ] A tamponunda bekleme bitti (5.5 ms bloke kaldi)
+[    255 ms] [P1  ] A kilidini aldi
+[    255 ms] [P1  ] A tamponuna 28 uretti (doluluk 5/5)
+[    255 ms] [P1  ] A kilidini birakti
+[    255 ms] [C1  ] A kilidini aldi
+[    255 ms] [C1  ] A tamponundan 26 tuketti (doluluk 4/5)
+[    255 ms] [C1  ] A kilidini birakti
+[    255 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    255 ms] [P2  ] A kilidini aldi
+[    255 ms] [P2  ] A tamponuna 27 uretti (doluluk 5/5)
+[    255 ms] [P2  ] A kilidini birakti
+[    260 ms] [P1  ] A tamponu dolu, bekliyor
+[    260 ms] [P2  ] A tamponu dolu, bekliyor
+[    265 ms] [C2  ] A kilidini aldi
+[    265 ms] [C2  ] A tamponundan 25 tuketti (doluluk 4/5)
+[    265 ms] [C2  ] A kilidini birakti
+[    265 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    265 ms] [P1  ] A kilidini aldi
+[    265 ms] [P1  ] A tamponuna 29 uretti (doluluk 5/5)
+[    265 ms] [P1  ] A kilidini birakti
+[    265 ms] [C1  ] A kilidini aldi
+[    265 ms] [C1  ] A tamponundan 27 tuketti (doluluk 4/5)
+[    265 ms] [C1  ] A kilidini birakti
+[    265 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    265 ms] [P2  ] A kilidini aldi
+[    265 ms] [P2  ] A tamponuna 28 uretti (doluluk 5/5)
+[    265 ms] [P2  ] A kilidini birakti
+[    270 ms] [P1  ] A tamponu dolu, bekliyor
+[    270 ms] [P2  ] A tamponu dolu, bekliyor
+[    275 ms] [C2  ] A kilidini aldi
+[    275 ms] [C2  ] A tamponundan 26 tuketti (doluluk 4/5)
+[    275 ms] [C2  ] A kilidini birakti
+[    275 ms] [P1  ] A tamponunda bekleme bitti (5.2 ms bloke kaldi)
+[    275 ms] [P1  ] A kilidini aldi
+[    275 ms] [P1  ] A tamponuna 30 uretti (doluluk 5/5)
+[    275 ms] [P1  ] A kilidini birakti
+[    275 ms] [C1  ] A kilidini aldi
+[    275 ms] [C1  ] A tamponundan 28 tuketti (doluluk 4/5)
+[    275 ms] [C1  ] A kilidini birakti
+[    275 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    275 ms] [P2  ] A kilidini aldi
+[    275 ms] [P2  ] A tamponuna 29 uretti (doluluk 5/5)
+[    275 ms] [P2  ] A kilidini birakti
+[    280 ms] [P1  ] A tamponu dolu, bekliyor
+[    280 ms] [P2  ] A tamponu dolu, bekliyor
+[    285 ms] [C2  ] A kilidini aldi
+[    285 ms] [C2  ] A tamponundan 27 tuketti (doluluk 4/5)
+[    285 ms] [C2  ] A kilidini birakti
+[    285 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    285 ms] [P1  ] A kilidini aldi
+[    285 ms] [P1  ] A tamponuna 31 uretti (doluluk 5/5)
+[    285 ms] [P1  ] A kilidini birakti
+[    285 ms] [C1  ] A kilidini aldi
+[    285 ms] [C1  ] A tamponundan 29 tuketti (doluluk 4/5)
+[    285 ms] [C1  ] A kilidini birakti
+[    285 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    285 ms] [P2  ] A kilidini aldi
+[    285 ms] [P2  ] A tamponuna 30 uretti (doluluk 5/5)
+[    285 ms] [P2  ] A kilidini birakti
+[    290 ms] [P1  ] A tamponu dolu, bekliyor
+[    290 ms] [P2  ] A tamponu dolu, bekliyor
+[    295 ms] [C2  ] A kilidini aldi
+[    295 ms] [C2  ] A tamponundan 28 tuketti (doluluk 4/5)
+[    295 ms] [C2  ] A kilidini birakti
+[    295 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    295 ms] [P1  ] A kilidini aldi
+[    295 ms] [P1  ] A tamponuna 32 uretti (doluluk 5/5)
+[    295 ms] [P1  ] A kilidini birakti
+[    295 ms] [C1  ] A kilidini aldi
+[    295 ms] [C1  ] A tamponundan 30 tuketti (doluluk 4/5)
+[    295 ms] [C1  ] A kilidini birakti
+[    295 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    295 ms] [P2  ] A kilidini aldi
+[    295 ms] [P2  ] A tamponuna 31 uretti (doluluk 5/5)
+[    295 ms] [P2  ] A kilidini birakti
+[    300 ms] [P1  ] A tamponu dolu, bekliyor
+[    300 ms] [P2  ] A tamponu dolu, bekliyor
+[    305 ms] [C2  ] A kilidini aldi
+[    305 ms] [C2  ] A tamponundan 29 tuketti (doluluk 4/5)
+[    305 ms] [C2  ] A kilidini birakti
+[    305 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    305 ms] [P1  ] A kilidini aldi
+[    305 ms] [P1  ] A tamponuna 33 uretti (doluluk 5/5)
+[    305 ms] [P1  ] A kilidini birakti
+[    305 ms] [C1  ] A kilidini aldi
+[    305 ms] [C1  ] A tamponundan 31 tuketti (doluluk 4/5)
+[    305 ms] [C1  ] A kilidini birakti
+[    306 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    306 ms] [P2  ] A kilidini aldi
+[    306 ms] [P2  ] A tamponuna 32 uretti (doluluk 5/5)
+[    306 ms] [P2  ] A kilidini birakti
+[    311 ms] [P1  ] A tamponu dolu, bekliyor
+[    311 ms] [P2  ] A tamponu dolu, bekliyor
+[    315 ms] [C2  ] A kilidini aldi
+[    316 ms] [C2  ] A tamponundan 30 tuketti (doluluk 4/5)
+[    316 ms] [C2  ] A kilidini birakti
+[    316 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    316 ms] [P1  ] A kilidini aldi
+[    316 ms] [P1  ] A tamponuna 34 uretti (doluluk 5/5)
+[    316 ms] [P1  ] A kilidini birakti
+[    316 ms] [C1  ] A kilidini aldi
+[    316 ms] [C1  ] A tamponundan 32 tuketti (doluluk 4/5)
+[    316 ms] [C1  ] A kilidini birakti
+[    316 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    316 ms] [P2  ] A kilidini aldi
+[    316 ms] [P2  ] A tamponuna 33 uretti (doluluk 5/5)
+[    316 ms] [P2  ] A kilidini birakti
+[    321 ms] [P1  ] A tamponu dolu, bekliyor
+[    321 ms] [P2  ] A tamponu dolu, bekliyor
+[    326 ms] [C2  ] A kilidini aldi
+[    326 ms] [C2  ] A tamponundan 31 tuketti (doluluk 4/5)
+[    326 ms] [C2  ] A kilidini birakti
+[    326 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    326 ms] [C1  ] A kilidini aldi
+[    326 ms] [C1  ] A tamponundan 33 tuketti (doluluk 3/5)
+[    326 ms] [C1  ] A kilidini birakti
+[    326 ms] [P1  ] A kilidini aldi
+[    326 ms] [P1  ] A tamponuna 35 uretti (doluluk 4/5)
+[    326 ms] [P1  ] A kilidini birakti
+[    326 ms] [P2  ] A tamponunda bekleme bitti (5.2 ms bloke kaldi)
+[    326 ms] [P2  ] A kilidini aldi
+[    326 ms] [P2  ] A tamponuna 34 uretti (doluluk 5/5)
+[    326 ms] [P2  ] A kilidini birakti
+[    331 ms] [P1  ] A tamponu dolu, bekliyor
+[    331 ms] [P2  ] A tamponu dolu, bekliyor
+[    336 ms] [C2  ] A kilidini aldi
+[    336 ms] [C2  ] A tamponundan 32 tuketti (doluluk 4/5)
+[    336 ms] [C2  ] A kilidini birakti
+[    336 ms] [P1  ] A tamponunda bekleme bitti (4.9 ms bloke kaldi)
+[    336 ms] [P1  ] A kilidini aldi
+[    336 ms] [P1  ] A tamponuna 36 uretti (doluluk 5/5)
+[    336 ms] [P1  ] A kilidini birakti
+[    336 ms] [C1  ] A kilidini aldi
+[    336 ms] [C1  ] A tamponundan 34 tuketti (doluluk 4/5)
+[    336 ms] [C1  ] A kilidini birakti
+[    336 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    336 ms] [P2  ] A kilidini aldi
+[    336 ms] [P2  ] A tamponuna 35 uretti (doluluk 5/5)
+[    336 ms] [P2  ] A kilidini birakti
+[    341 ms] [P1  ] A tamponu dolu, bekliyor
+[    341 ms] [P2  ] A tamponu dolu, bekliyor
+[    346 ms] [C2  ] A kilidini aldi
+[    346 ms] [C2  ] A tamponundan 33 tuketti (doluluk 4/5)
+[    346 ms] [C2  ] A kilidini birakti
+[    346 ms] [C1  ] A kilidini aldi
+[    346 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    346 ms] [C1  ] A tamponundan 35 tuketti (doluluk 3/5)
+[    346 ms] [C1  ] A kilidini birakti
+[    346 ms] [P1  ] A kilidini aldi
+[    346 ms] [P1  ] A tamponuna 37 uretti (doluluk 4/5)
+[    346 ms] [P1  ] A kilidini birakti
+[    346 ms] [P2  ] A tamponunda bekleme bitti (5.2 ms bloke kaldi)
+[    346 ms] [P2  ] A kilidini aldi
+[    346 ms] [P2  ] A tamponuna 36 uretti (doluluk 5/5)
+[    346 ms] [P2  ] A kilidini birakti
+[    351 ms] [P1  ] A tamponu dolu, bekliyor
+[    351 ms] [P2  ] A tamponu dolu, bekliyor
+[    356 ms] [C2  ] A kilidini aldi
+[    356 ms] [C2  ] A tamponundan 34 tuketti (doluluk 4/5)
+[    356 ms] [C2  ] A kilidini birakti
+[    356 ms] [C1  ] A kilidini aldi
+[    356 ms] [C1  ] A tamponundan 36 tuketti (doluluk 3/5)
+[    356 ms] [C1  ] A kilidini birakti
+[    356 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    356 ms] [P1  ] A kilidini aldi
+[    356 ms] [P1  ] A tamponuna 38 uretti (doluluk 4/5)
+[    356 ms] [P1  ] A kilidini birakti
+[    356 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    356 ms] [P2  ] A kilidini aldi
+[    356 ms] [P2  ] A tamponuna 37 uretti (doluluk 5/5)
+[    356 ms] [P2  ] A kilidini birakti
+[    362 ms] [P2  ] A tamponu dolu, bekliyor
+[    362 ms] [P1  ] A tamponu dolu, bekliyor
+[    366 ms] [C2  ] A kilidini aldi
+[    366 ms] [C2  ] A tamponundan 35 tuketti (doluluk 4/5)
+[    366 ms] [C2  ] A kilidini birakti
+[    366 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    367 ms] [P2  ] A kilidini aldi
+[    367 ms] [P2  ] A tamponuna 38 uretti (doluluk 5/5)
+[    367 ms] [P2  ] A kilidini birakti
+[    367 ms] [C1  ] A kilidini aldi
+[    367 ms] [C1  ] A tamponundan 37 tuketti (doluluk 4/5)
+[    367 ms] [C1  ] A kilidini birakti
+[    367 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    367 ms] [P1  ] A kilidini aldi
+[    367 ms] [P1  ] A tamponuna 39 uretti (doluluk 5/5)
+[    367 ms] [P1  ] A kilidini birakti
+[    372 ms] [P2  ] A tamponu dolu, bekliyor
+[    372 ms] [P1  ] A tamponu dolu, bekliyor
+[    377 ms] [C2  ] A kilidini aldi
+[    377 ms] [C2  ] A tamponundan 36 tuketti (doluluk 4/5)
+[    377 ms] [C2  ] A kilidini birakti
+[    377 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    377 ms] [P2  ] A kilidini aldi
+[    377 ms] [P2  ] A tamponuna 39 uretti (doluluk 5/5)
+[    377 ms] [P2  ] A kilidini birakti
+[    377 ms] [C1  ] A kilidini aldi
+[    377 ms] [C1  ] A tamponundan 38 tuketti (doluluk 4/5)
+[    377 ms] [C1  ] A kilidini birakti
+[    377 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    377 ms] [P1  ] A kilidini aldi
+[    377 ms] [P1  ] A tamponuna 40 uretti (doluluk 5/5)
+[    377 ms] [P1  ] A kilidini birakti
+[    382 ms] [P2  ] A tamponu dolu, bekliyor
+[    382 ms] [P1  ] A tamponu dolu, bekliyor
+[    387 ms] [C2  ] A kilidini aldi
+[    387 ms] [C2  ] A tamponundan 37 tuketti (doluluk 4/5)
+[    387 ms] [C2  ] A kilidini birakti
+[    387 ms] [C1  ] A kilidini aldi
+[    387 ms] [C1  ] A tamponundan 38 tuketti (doluluk 3/5)
+[    387 ms] [C1  ] A kilidini birakti
+[    387 ms] [P2  ] A tamponunda bekleme bitti (4.7 ms bloke kaldi)
+[    387 ms] [P2  ] A kilidini aldi
+[    387 ms] [P2  ] A tamponuna 40 uretti (doluluk 4/5)
+[    387 ms] [P2  ] A kilidini birakti
+[    387 ms] [P1  ] A tamponunda bekleme bitti (4.8 ms bloke kaldi)
+[    387 ms] [P1  ] A kilidini aldi
+[    387 ms] [P1  ] A tamponuna 41 uretti (doluluk 5/5)
+[    387 ms] [P1  ] A kilidini birakti
+[    393 ms] [P1  ] A tamponu dolu, bekliyor
+[    393 ms] [P2  ] A tamponu dolu, bekliyor
+[    397 ms] [C2  ] A kilidini aldi
+[    397 ms] [C2  ] A tamponundan 39 tuketti (doluluk 4/5)
+[    397 ms] [C2  ] A kilidini birakti
+[    397 ms] [C1  ] A kilidini aldi
+[    397 ms] [C1  ] A tamponundan 39 tuketti (doluluk 3/5)
+[    397 ms] [C1  ] A kilidini birakti
+[    397 ms] [P1  ] A tamponunda bekleme bitti (4.0 ms bloke kaldi)
+[    397 ms] [P1  ] A kilidini aldi
+[    397 ms] [P1  ] A tamponuna 42 uretti (doluluk 4/5)
+[    397 ms] [P1  ] A kilidini birakti
+[    397 ms] [P2  ] A tamponunda bekleme bitti (4.0 ms bloke kaldi)
+[    397 ms] [P2  ] A kilidini aldi
+[    397 ms] [P2  ] A tamponuna 41 uretti (doluluk 5/5)
+[    397 ms] [P2  ] A kilidini birakti
+[    402 ms] [P1  ] A tamponu dolu, bekliyor
+[    402 ms] [P2  ] A tamponu dolu, bekliyor
+[    407 ms] [C2  ] A kilidini aldi
+[    407 ms] [C2  ] A tamponundan 40 tuketti (doluluk 4/5)
+[    407 ms] [C2  ] A kilidini birakti
+[    407 ms] [C1  ] A kilidini aldi
+[    407 ms] [C1  ] A tamponundan 40 tuketti (doluluk 3/5)
+[    407 ms] [C1  ] A kilidini birakti
+[    407 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    407 ms] [P1  ] A kilidini aldi
+[    407 ms] [P1  ] A tamponuna 43 uretti (doluluk 4/5)
+[    407 ms] [P1  ] A kilidini birakti
+[    407 ms] [P2  ] A tamponunda bekleme bitti (5.2 ms bloke kaldi)
+[    407 ms] [P2  ] A kilidini aldi
+[    407 ms] [P2  ] A tamponuna 42 uretti (doluluk 5/5)
+[    407 ms] [P2  ] A kilidini birakti
+[    412 ms] [P1  ] A tamponu dolu, bekliyor
+[    412 ms] [P2  ] A tamponu dolu, bekliyor
+[    417 ms] [C2  ] A kilidini aldi
+[    417 ms] [C2  ] A tamponundan 41 tuketti (doluluk 4/5)
+[    417 ms] [C2  ] A kilidini birakti
+[    417 ms] [P2  ] A tamponunda bekleme bitti (4.9 ms bloke kaldi)
+[    417 ms] [P2  ] A kilidini aldi
+[    417 ms] [P2  ] A tamponuna 43 uretti (doluluk 5/5)
+[    417 ms] [P2  ] A kilidini birakti
+[    417 ms] [C1  ] A kilidini aldi
+[    417 ms] [C1  ] A tamponundan 42 tuketti (doluluk 4/5)
+[    417 ms] [C1  ] A kilidini birakti
+[    417 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    417 ms] [P1  ] A kilidini aldi
+[    417 ms] [P1  ] A tamponuna 44 uretti (doluluk 5/5)
+[    417 ms] [P1  ] A kilidini birakti
+[    422 ms] [P2  ] A tamponu dolu, bekliyor
+[    422 ms] [P1  ] A tamponu dolu, bekliyor
+[    427 ms] [C2  ] A kilidini aldi
+[    427 ms] [C2  ] A tamponundan 41 tuketti (doluluk 4/5)
+[    427 ms] [C2  ] A kilidini birakti
+[    427 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    427 ms] [P2  ] A kilidini aldi
+[    427 ms] [P2  ] A tamponuna 44 uretti (doluluk 5/5)
+[    427 ms] [P2  ] A kilidini birakti
+[    427 ms] [C1  ] A kilidini aldi
+[    427 ms] [C1  ] A tamponundan 43 tuketti (doluluk 4/5)
+[    427 ms] [C1  ] A kilidini birakti
+[    427 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    427 ms] [P1  ] A kilidini aldi
+[    427 ms] [P1  ] A tamponuna 45 uretti (doluluk 5/5)
+[    427 ms] [P1  ] A kilidini birakti
+[    432 ms] [P2  ] A tamponu dolu, bekliyor
+[    433 ms] [P1  ] A tamponu dolu, bekliyor
+[    437 ms] [C2  ] A kilidini aldi
+[    437 ms] [C2  ] A tamponundan 42 tuketti (doluluk 4/5)
+[    437 ms] [C2  ] A kilidini birakti
+[    438 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    438 ms] [C1  ] A kilidini aldi
+[    438 ms] [C1  ] A tamponundan 43 tuketti (doluluk 3/5)
+[    438 ms] [C1  ] A kilidini birakti
+[    438 ms] [P2  ] A kilidini aldi
+[    438 ms] [P2  ] A tamponuna 45 uretti (doluluk 4/5)
+[    438 ms] [P2  ] A kilidini birakti
+[    438 ms] [P1  ] A tamponunda bekleme bitti (5.2 ms bloke kaldi)
+[    438 ms] [P1  ] A kilidini aldi
+[    438 ms] [P1  ] A tamponuna 46 uretti (doluluk 5/5)
+[    438 ms] [P1  ] A kilidini birakti
+[    443 ms] [P2  ] A tamponu dolu, bekliyor
+[    443 ms] [P1  ] A tamponu dolu, bekliyor
+[    448 ms] [C2  ] A kilidini aldi
+[    448 ms] [C2  ] A tamponundan 44 tuketti (doluluk 4/5)
+[    448 ms] [C2  ] A kilidini birakti
+[    448 ms] [P2  ] A tamponunda bekleme bitti (4.9 ms bloke kaldi)
+[    448 ms] [P2  ] A kilidini aldi
+[    448 ms] [P2  ] A tamponuna 46 uretti (doluluk 5/5)
+[    448 ms] [P2  ] A kilidini birakti
+[    448 ms] [C1  ] A kilidini aldi
+[    448 ms] [C1  ] A tamponundan 44 tuketti (doluluk 4/5)
+[    448 ms] [C1  ] A kilidini birakti
+[    448 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    448 ms] [P1  ] A kilidini aldi
+[    448 ms] [P1  ] A tamponuna 47 uretti (doluluk 5/5)
+[    448 ms] [P1  ] A kilidini birakti
+[    453 ms] [P2  ] A tamponu dolu, bekliyor
+[    453 ms] [P1  ] A tamponu dolu, bekliyor
+[    458 ms] [C2  ] A kilidini aldi
+[    458 ms] [C2  ] A tamponundan 45 tuketti (doluluk 4/5)
+[    458 ms] [C2  ] A kilidini birakti
+[    458 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    458 ms] [P2  ] A kilidini aldi
+[    458 ms] [P2  ] A tamponuna 47 uretti (doluluk 5/5)
+[    458 ms] [P2  ] A kilidini birakti
+[    458 ms] [C1  ] A kilidini aldi
+[    458 ms] [C1  ] A tamponundan 45 tuketti (doluluk 4/5)
+[    458 ms] [C1  ] A kilidini birakti
+[    458 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    458 ms] [P1  ] A kilidini aldi
+[    458 ms] [P1  ] A tamponuna 48 uretti (doluluk 5/5)
+[    458 ms] [P1  ] A kilidini birakti
+[    463 ms] [P2  ] A tamponu dolu, bekliyor
+[    463 ms] [P1  ] A tamponu dolu, bekliyor
+[    468 ms] [C2  ] A kilidini aldi
+[    468 ms] [C2  ] A tamponundan 46 tuketti (doluluk 4/5)
+[    468 ms] [C2  ] A kilidini birakti
+[    468 ms] [C1  ] A kilidini aldi
+[    468 ms] [C1  ] A tamponundan 46 tuketti (doluluk 3/5)
+[    468 ms] [C1  ] A kilidini birakti
+[    468 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    468 ms] [P2  ] A kilidini aldi
+[    468 ms] [P2  ] A tamponuna 48 uretti (doluluk 4/5)
+[    468 ms] [P2  ] A kilidini birakti
+[    468 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    468 ms] [P1  ] A kilidini aldi
+[    468 ms] [P1  ] A tamponuna 49 uretti (doluluk 5/5)
+[    468 ms] [P1  ] A kilidini birakti
+[    473 ms] [P2  ] A tamponu dolu, bekliyor
+[    473 ms] [P1  ] A tamponu dolu, bekliyor
+[    478 ms] [C2  ] A kilidini aldi
+[    478 ms] [C2  ] A tamponundan 47 tuketti (doluluk 4/5)
+[    478 ms] [C2  ] A kilidini birakti
+[    478 ms] [C1  ] A kilidini aldi
+[    478 ms] [C1  ] A tamponundan 47 tuketti (doluluk 3/5)
+[    478 ms] [C1  ] A kilidini birakti
+[    478 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    478 ms] [P2  ] A kilidini aldi
+[    478 ms] [P2  ] A tamponuna 49 uretti (doluluk 4/5)
+[    478 ms] [P2  ] A kilidini birakti
+[    478 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    478 ms] [P1  ] A kilidini aldi
+[    478 ms] [P1  ] A tamponuna 50 uretti (doluluk 5/5)
+[    478 ms] [P1  ] A kilidini birakti
+[    483 ms] [P2  ] A tamponu dolu, bekliyor
+[    483 ms] [P1  ] A tamponu dolu, bekliyor
+[    488 ms] [C2  ] A kilidini aldi
+[    488 ms] [C2  ] A tamponundan 48 tuketti (doluluk 4/5)
+[    488 ms] [C2  ] A kilidini birakti
+[    488 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    488 ms] [C1  ] A kilidini aldi
+[    488 ms] [C1  ] A tamponundan 48 tuketti (doluluk 3/5)
+[    488 ms] [C1  ] A kilidini birakti
+[    488 ms] [P2  ] A kilidini aldi
+[    488 ms] [P2  ] A tamponuna 50 uretti (doluluk 4/5)
+[    488 ms] [P2  ] A kilidini birakti
+[    488 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    488 ms] [P1  ] A kilidini aldi
+[    488 ms] [P1  ] A tamponuna 51 uretti (doluluk 5/5)
+[    488 ms] [P1  ] A kilidini birakti
+[    493 ms] [P2  ] A tamponu dolu, bekliyor
+[    493 ms] [P1  ] A tamponu dolu, bekliyor
+[    498 ms] [C2  ] A kilidini aldi
+[    498 ms] [C2  ] A tamponundan 49 tuketti (doluluk 4/5)
+[    498 ms] [C2  ] A kilidini birakti
+[    498 ms] [C1  ] A kilidini aldi
+[    498 ms] [C1  ] A tamponundan 49 tuketti (doluluk 3/5)
+[    498 ms] [C1  ] A kilidini birakti
+[    498 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    498 ms] [P2  ] A kilidini aldi
+[    498 ms] [P2  ] A tamponuna 51 uretti (doluluk 4/5)
+[    499 ms] [P2  ] A kilidini birakti
+[    498 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    499 ms] [P1  ] A kilidini aldi
+[    499 ms] [P1  ] A tamponuna 52 uretti (doluluk 5/5)
+[    499 ms] [P1  ] A kilidini birakti
+[    504 ms] [P2  ] A tamponu dolu, bekliyor
+[    504 ms] [P1  ] A tamponu dolu, bekliyor
+[    509 ms] [C2  ] A kilidini aldi
+[    509 ms] [C2  ] A tamponundan 50 tuketti (doluluk 4/5)
+[    509 ms] [C2  ] A kilidini birakti
+[    509 ms] [C1  ] A kilidini aldi
+[    509 ms] [C1  ] A tamponundan 50 tuketti (doluluk 3/5)
+[    509 ms] [C1  ] A kilidini birakti
+[    509 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    509 ms] [P1  ] A kilidini aldi
+[    509 ms] [P1  ] A tamponuna 53 uretti (doluluk 4/5)
+[    509 ms] [P1  ] A kilidini birakti
+[    509 ms] [P2  ] A tamponunda bekleme bitti (5.3 ms bloke kaldi)
+[    509 ms] [P2  ] A kilidini aldi
+[    509 ms] [P2  ] A tamponuna 52 uretti (doluluk 5/5)
+[    509 ms] [P2  ] A kilidini birakti
+[    514 ms] [P1  ] A tamponu dolu, bekliyor
+[    514 ms] [P2  ] A tamponu dolu, bekliyor
+[    519 ms] [C2  ] A kilidini aldi
+[    519 ms] [C2  ] A tamponundan 51 tuketti (doluluk 4/5)
+[    519 ms] [C2  ] A kilidini birakti
+[    519 ms] [C1  ] A kilidini aldi
+[    519 ms] [C1  ] A tamponundan 51 tuketti (doluluk 3/5)
+[    519 ms] [C1  ] A kilidini birakti
+[    519 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    519 ms] [P1  ] A kilidini aldi
+[    519 ms] [P1  ] A tamponuna 54 uretti (doluluk 4/5)
+[    519 ms] [P1  ] A kilidini birakti
+[    519 ms] [P2  ] A tamponunda bekleme bitti (4.9 ms bloke kaldi)
+[    519 ms] [P2  ] A kilidini aldi
+[    519 ms] [P2  ] A tamponuna 53 uretti (doluluk 5/5)
+[    519 ms] [P2  ] A kilidini birakti
+[    524 ms] [P2  ] A tamponu dolu, bekliyor
+[    524 ms] [P1  ] A tamponu dolu, bekliyor
+[    529 ms] [C2  ] A kilidini aldi
+[    529 ms] [C2  ] A tamponundan 52 tuketti (doluluk 4/5)
+[    529 ms] [C2  ] A kilidini birakti
+[    529 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    529 ms] [C1  ] A kilidini aldi
+[    529 ms] [C1  ] A tamponundan 53 tuketti (doluluk 3/5)
+[    529 ms] [C1  ] A kilidini birakti
+[    529 ms] [P2  ] A kilidini aldi
+[    529 ms] [P2  ] A tamponuna 54 uretti (doluluk 4/5)
+[    529 ms] [P2  ] A kilidini birakti
+[    529 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    529 ms] [P1  ] A kilidini aldi
+[    529 ms] [P1  ] A tamponuna 55 uretti (doluluk 5/5)
+[    529 ms] [P1  ] A kilidini birakti
+[    534 ms] [P2  ] A tamponu dolu, bekliyor
+[    534 ms] [P1  ] A tamponu dolu, bekliyor
+[    539 ms] [C2  ] A kilidini aldi
+[    539 ms] [C2  ] A tamponundan 52 tuketti (doluluk 4/5)
+[    539 ms] [C2  ] A kilidini birakti
+[    539 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    539 ms] [P2  ] A kilidini aldi
+[    539 ms] [P2  ] A tamponuna 55 uretti (doluluk 5/5)
+[    539 ms] [P2  ] A kilidini birakti
+[    539 ms] [C1  ] A kilidini aldi
+[    539 ms] [C1  ] A tamponundan 54 tuketti (doluluk 4/5)
+[    539 ms] [C1  ] A kilidini birakti
+[    539 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    539 ms] [P1  ] A kilidini aldi
+[    539 ms] [P1  ] A tamponuna 56 uretti (doluluk 5/5)
+[    539 ms] [P1  ] A kilidini birakti
+[    544 ms] [P2  ] A tamponu dolu, bekliyor
+[    544 ms] [P1  ] A tamponu dolu, bekliyor
+[    549 ms] [C2  ] A kilidini aldi
+[    549 ms] [C2  ] A tamponundan 53 tuketti (doluluk 4/5)
+[    549 ms] [C2  ] A kilidini birakti
+[    549 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    549 ms] [P2  ] A kilidini aldi
+[    549 ms] [P2  ] A tamponuna 56 uretti (doluluk 5/5)
+[    549 ms] [P2  ] A kilidini birakti
+[    549 ms] [C1  ] A kilidini aldi
+[    549 ms] [C1  ] A tamponundan 54 tuketti (doluluk 4/5)
+[    549 ms] [C1  ] A kilidini birakti
+[    549 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    549 ms] [P1  ] A kilidini aldi
+[    549 ms] [P1  ] A tamponuna 57 uretti (doluluk 5/5)
+[    549 ms] [P1  ] A kilidini birakti
+[    554 ms] [P2  ] A tamponu dolu, bekliyor
+[    554 ms] [P1  ] A tamponu dolu, bekliyor
+[    559 ms] [C2  ] A kilidini aldi
+[    559 ms] [C2  ] A tamponundan 55 tuketti (doluluk 4/5)
+[    559 ms] [C2  ] A kilidini birakti
+[    559 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    559 ms] [P2  ] A kilidini aldi
+[    559 ms] [P2  ] A tamponuna 57 uretti (doluluk 5/5)
+[    559 ms] [P2  ] A kilidini birakti
+[    559 ms] [C1  ] A kilidini aldi
+[    559 ms] [C1  ] A tamponundan 55 tuketti (doluluk 4/5)
+[    559 ms] [C1  ] A kilidini birakti
+[    559 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    559 ms] [P1  ] A kilidini aldi
+[    559 ms] [P1  ] A tamponuna 58 uretti (doluluk 5/5)
+[    559 ms] [P1  ] A kilidini birakti
+[    564 ms] [P2  ] A tamponu dolu, bekliyor
+[    564 ms] [P1  ] A tamponu dolu, bekliyor
+[    569 ms] [C2  ] A kilidini aldi
+[    569 ms] [C2  ] A tamponundan 56 tuketti (doluluk 4/5)
+[    569 ms] [C2  ] A kilidini birakti
+[    570 ms] [C1  ] A kilidini aldi
+[    570 ms] [C1  ] A tamponundan 56 tuketti (doluluk 3/5)
+[    570 ms] [C1  ] A kilidini birakti
+[    570 ms] [P2  ] A tamponunda bekleme bitti (5.2 ms bloke kaldi)
+[    570 ms] [P2  ] A kilidini aldi
+[    570 ms] [P2  ] A tamponuna 58 uretti (doluluk 4/5)
+[    570 ms] [P2  ] A kilidini birakti
+[    570 ms] [P1  ] A tamponunda bekleme bitti (5.2 ms bloke kaldi)
+[    570 ms] [P1  ] A kilidini aldi
+[    570 ms] [P1  ] A tamponuna 59 uretti (doluluk 5/5)
+[    570 ms] [P1  ] A kilidini birakti
+[    575 ms] [P2  ] A tamponu dolu, bekliyor
+[    575 ms] [P1  ] A tamponu dolu, bekliyor
+[    580 ms] [C2  ] A kilidini aldi
+[    580 ms] [C2  ] A tamponundan 57 tuketti (doluluk 4/5)
+[    580 ms] [C2  ] A kilidini birakti
+[    580 ms] [P2  ] A tamponunda bekleme bitti (4.9 ms bloke kaldi)
+[    580 ms] [P2  ] A kilidini aldi
+[    580 ms] [P2  ] A tamponuna 59 uretti (doluluk 5/5)
+[    580 ms] [P2  ] A kilidini birakti
+[    580 ms] [C1  ] A kilidini aldi
+[    580 ms] [C1  ] A tamponundan 57 tuketti (doluluk 4/5)
+[    580 ms] [C1  ] A kilidini birakti
+[    580 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    580 ms] [P1  ] A kilidini aldi
+[    580 ms] [P1  ] A tamponuna 60 uretti (doluluk 5/5)
+[    580 ms] [P1  ] A kilidini birakti
+[    585 ms] [P2  ] A tamponu dolu, bekliyor
+[    585 ms] [P1  ] A tamponu dolu, bekliyor
+[    590 ms] [C2  ] A kilidini aldi
+[    590 ms] [C2  ] A tamponundan 58 tuketti (doluluk 4/5)
+[    590 ms] [C2  ] A kilidini birakti
+[    590 ms] [P2  ] A tamponunda bekleme bitti (4.7 ms bloke kaldi)
+[    590 ms] [P2  ] A kilidini aldi
+[    590 ms] [P2  ] A tamponuna 60 uretti (doluluk 5/5)
+[    590 ms] [P2  ] A kilidini birakti
+[    590 ms] [C1  ] A kilidini aldi
+[    590 ms] [C1  ] A tamponundan 58 tuketti (doluluk 4/5)
+[    590 ms] [C1  ] A kilidini birakti
+[    590 ms] [P1  ] A tamponunda bekleme bitti (4.7 ms bloke kaldi)
+[    590 ms] [P1  ] A kilidini aldi
+[    590 ms] [P1  ] A tamponuna 61 uretti (doluluk 5/5)
+[    590 ms] [P1  ] A kilidini birakti
+[    595 ms] [P2  ] A tamponu dolu, bekliyor
+[    595 ms] [P1  ] A tamponu dolu, bekliyor
+[    600 ms] [C1  ] A kilidini aldi
+[    600 ms] [C1  ] A tamponundan 59 tuketti (doluluk 4/5)
+[    600 ms] [C1  ] A kilidini birakti
+[    600 ms] [C2  ] A kilidini aldi
+[    600 ms] [C2  ] A tamponundan 59 tuketti (doluluk 3/5)
+[    600 ms] [P2  ] A tamponunda bekleme bitti (5.2 ms bloke kaldi)
+[    600 ms] [C2  ] A kilidini birakti
+[    600 ms] [P2  ] A kilidini aldi
+[    600 ms] [P2  ] A tamponuna 61 uretti (doluluk 4/5)
+[    600 ms] [P2  ] A kilidini birakti
+[    600 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    600 ms] [P1  ] A kilidini aldi
+[    600 ms] [P1  ] A tamponuna 62 uretti (doluluk 5/5)
+[    600 ms] [P1  ] A kilidini birakti
+[    605 ms] [P2  ] A tamponu dolu, bekliyor
+[    605 ms] [P1  ] A tamponu dolu, bekliyor
+[    610 ms] [C1  ] A kilidini aldi
+[    610 ms] [C1  ] A tamponundan 60 tuketti (doluluk 4/5)
+[    610 ms] [C1  ] A kilidini birakti
+[    610 ms] [C2  ] A kilidini aldi
+[    610 ms] [C2  ] A tamponundan 60 tuketti (doluluk 3/5)
+[    610 ms] [C2  ] A kilidini birakti
+[    610 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    610 ms] [P2  ] A kilidini aldi
+[    610 ms] [P2  ] A tamponuna 62 uretti (doluluk 4/5)
+[    610 ms] [P2  ] A kilidini birakti
+[    610 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    610 ms] [P1  ] A kilidini aldi
+[    610 ms] [P1  ] A tamponuna 63 uretti (doluluk 5/5)
+[    610 ms] [P1  ] A kilidini birakti
+[    615 ms] [P2  ] A tamponu dolu, bekliyor
+[    615 ms] [P1  ] A tamponu dolu, bekliyor
+[    620 ms] [C1  ] A kilidini aldi
+[    620 ms] [C1  ] A tamponundan 61 tuketti (doluluk 4/5)
+[    620 ms] [C1  ] A kilidini birakti
+[    620 ms] [C2  ] A kilidini aldi
+[    620 ms] [C2  ] A tamponundan 61 tuketti (doluluk 3/5)
+[    620 ms] [C2  ] A kilidini birakti
+[    620 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    620 ms] [P2  ] A kilidini aldi
+[    620 ms] [P2  ] A tamponuna 63 uretti (doluluk 4/5)
+[    620 ms] [P2  ] A kilidini birakti
+[    621 ms] [P1  ] A tamponunda bekleme bitti (5.2 ms bloke kaldi)
+[    621 ms] [P1  ] A kilidini aldi
+[    621 ms] [P1  ] A tamponuna 64 uretti (doluluk 5/5)
+[    621 ms] [P1  ] A kilidini birakti
+[    626 ms] [P2  ] A tamponu dolu, bekliyor
+[    626 ms] [P1  ] A tamponu dolu, bekliyor
+[    630 ms] [C1  ] A kilidini aldi
+[    630 ms] [C1  ] A tamponundan 62 tuketti (doluluk 4/5)
+[    630 ms] [C1  ] A kilidini birakti
+[    631 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    631 ms] [P2  ] A kilidini aldi
+[    631 ms] [P2  ] A tamponuna 64 uretti (doluluk 5/5)
+[    631 ms] [P2  ] A kilidini birakti
+[    631 ms] [C2  ] A kilidini aldi
+[    631 ms] [C2  ] A tamponundan 62 tuketti (doluluk 4/5)
+[    631 ms] [C2  ] A kilidini birakti
+[    631 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    631 ms] [P1  ] A kilidini aldi
+[    631 ms] [P1  ] A tamponuna 65 uretti (doluluk 5/5)
+[    631 ms] [P1  ] A kilidini birakti
+[    636 ms] [P2  ] A tamponu dolu, bekliyor
+[    636 ms] [P1  ] A tamponu dolu, bekliyor
+[    641 ms] [C1  ] A kilidini aldi
+[    641 ms] [C1  ] A tamponundan 63 tuketti (doluluk 4/5)
+[    641 ms] [C1  ] A kilidini birakti
+[    641 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    641 ms] [P2  ] A kilidini aldi
+[    641 ms] [P2  ] A tamponuna 65 uretti (doluluk 5/5)
+[    641 ms] [P2  ] A kilidini birakti
+[    641 ms] [C2  ] A kilidini aldi
+[    641 ms] [C2  ] A tamponundan 63 tuketti (doluluk 4/5)
+[    641 ms] [C2  ] A kilidini birakti
+[    641 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    641 ms] [P1  ] A kilidini aldi
+[    641 ms] [P1  ] A tamponuna 66 uretti (doluluk 5/5)
+[    641 ms] [P1  ] A kilidini birakti
+[    646 ms] [P2  ] A tamponu dolu, bekliyor
+[    646 ms] [P1  ] A tamponu dolu, bekliyor
+[    651 ms] [C1  ] A kilidini aldi
+[    651 ms] [C1  ] A tamponundan 64 tuketti (doluluk 4/5)
+[    651 ms] [C1  ] A kilidini birakti
+[    651 ms] [C2  ] A kilidini aldi
+[    651 ms] [C2  ] A tamponundan 64 tuketti (doluluk 3/5)
+[    651 ms] [C2  ] A kilidini birakti
+[    651 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    651 ms] [P2  ] A kilidini aldi
+[    651 ms] [P2  ] A tamponuna 66 uretti (doluluk 4/5)
+[    651 ms] [P2  ] A kilidini birakti
+[    651 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    651 ms] [P1  ] A kilidini aldi
+[    651 ms] [P1  ] A tamponuna 67 uretti (doluluk 5/5)
+[    651 ms] [P1  ] A kilidini birakti
+[    656 ms] [P2  ] A tamponu dolu, bekliyor
+[    656 ms] [P1  ] A tamponu dolu, bekliyor
+[    661 ms] [C1  ] A kilidini aldi
+[    661 ms] [C1  ] A tamponundan 65 tuketti (doluluk 4/5)
+[    661 ms] [C1  ] A kilidini birakti
+[    661 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    661 ms] [C2  ] A kilidini aldi
+[    661 ms] [C2  ] A tamponundan 65 tuketti (doluluk 3/5)
+[    661 ms] [C2  ] A kilidini birakti
+[    661 ms] [P2  ] A kilidini aldi
+[    661 ms] [P2  ] A tamponuna 67 uretti (doluluk 4/5)
+[    661 ms] [P2  ] A kilidini birakti
+[    661 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    661 ms] [P1  ] A kilidini aldi
+[    661 ms] [P1  ] A tamponuna 68 uretti (doluluk 5/5)
+[    661 ms] [P1  ] A kilidini birakti
+[    666 ms] [P2  ] A tamponu dolu, bekliyor
+[    666 ms] [P1  ] A tamponu dolu, bekliyor
+[    671 ms] [C1  ] A kilidini aldi
+[    671 ms] [C1  ] A tamponundan 66 tuketti (doluluk 4/5)
+[    671 ms] [C1  ] A kilidini birakti
+[    671 ms] [C2  ] A kilidini aldi
+[    671 ms] [C2  ] A tamponundan 66 tuketti (doluluk 3/5)
+[    671 ms] [C2  ] A kilidini birakti
+[    671 ms] [P2  ] A tamponunda bekleme bitti (5.3 ms bloke kaldi)
+[    671 ms] [P2  ] A kilidini aldi
+[    671 ms] [P2  ] A tamponuna 68 uretti (doluluk 4/5)
+[    671 ms] [P2  ] A kilidini birakti
+[    671 ms] [P1  ] A tamponunda bekleme bitti (5.2 ms bloke kaldi)
+[    671 ms] [P1  ] A kilidini aldi
+[    671 ms] [P1  ] A tamponuna 69 uretti (doluluk 5/5)
+[    671 ms] [P1  ] A kilidini birakti
+[    677 ms] [P2  ] A tamponu dolu, bekliyor
+[    677 ms] [P1  ] A tamponu dolu, bekliyor
+[    682 ms] [C1  ] A kilidini aldi
+[    682 ms] [C1  ] A tamponundan 67 tuketti (doluluk 4/5)
+[    682 ms] [C1  ] A kilidini birakti
+[    682 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    682 ms] [C2  ] A kilidini aldi
+[    682 ms] [C2  ] A tamponundan 67 tuketti (doluluk 3/5)
+[    682 ms] [C2  ] A kilidini birakti
+[    683 ms] [P2  ] A kilidini aldi
+[    683 ms] [P2  ] A tamponuna 69 uretti (doluluk 4/5)
+[    683 ms] [P2  ] A kilidini birakti
+[    683 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    683 ms] [P1  ] A kilidini aldi
+[    683 ms] [P1  ] A tamponuna 70 uretti (doluluk 5/5)
+[    683 ms] [P1  ] A kilidini birakti
+[    688 ms] [P2  ] A tamponu dolu, bekliyor
+[    688 ms] [P1  ] A tamponu dolu, bekliyor
+[    693 ms] [C1  ] A kilidini aldi
+[    693 ms] [C1  ] A tamponundan 68 tuketti (doluluk 4/5)
+[    693 ms] [C1  ] A kilidini birakti
+[    693 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    693 ms] [P2  ] A kilidini aldi
+[    693 ms] [P2  ] A tamponuna 70 uretti (doluluk 5/5)
+[    693 ms] [P2  ] A kilidini birakti
+[    693 ms] [C2  ] A kilidini aldi
+[    693 ms] [C2  ] A tamponundan 68 tuketti (doluluk 4/5)
+[    693 ms] [C2  ] A kilidini birakti
+[    693 ms] [P1  ] A tamponunda bekleme bitti (4.3 ms bloke kaldi)
+[    693 ms] [P1  ] A kilidini aldi
+[    693 ms] [P1  ] A tamponuna 71 uretti (doluluk 5/5)
+[    693 ms] [P1  ] A kilidini birakti
+[    698 ms] [P2  ] A tamponu dolu, bekliyor
+[    698 ms] [P1  ] A tamponu dolu, bekliyor
+[    703 ms] [C1  ] A kilidini aldi
+[    703 ms] [C1  ] A tamponundan 69 tuketti (doluluk 4/5)
+[    703 ms] [C1  ] A kilidini birakti
+[    703 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    703 ms] [C2  ] A kilidini aldi
+[    703 ms] [C2  ] A tamponundan 69 tuketti (doluluk 3/5)
+[    703 ms] [C2  ] A kilidini birakti
+[    703 ms] [P2  ] A kilidini aldi
+[    703 ms] [P2  ] A tamponuna 71 uretti (doluluk 4/5)
+[    703 ms] [P2  ] A kilidini birakti
+[    703 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    703 ms] [P1  ] A kilidini aldi
+[    703 ms] [P1  ] A tamponuna 72 uretti (doluluk 5/5)
+[    703 ms] [P1  ] A kilidini birakti
+[    708 ms] [P2  ] A tamponu dolu, bekliyor
+[    708 ms] [P1  ] A tamponu dolu, bekliyor
+[    713 ms] [C1  ] A kilidini aldi
+[    713 ms] [C1  ] A tamponundan 70 tuketti (doluluk 4/5)
+[    713 ms] [C1  ] A kilidini birakti
+[    713 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    713 ms] [C2  ] A kilidini aldi
+[    713 ms] [C2  ] A tamponundan 70 tuketti (doluluk 3/5)
+[    713 ms] [C2  ] A kilidini birakti
+[    713 ms] [P2  ] A kilidini aldi
+[    713 ms] [P2  ] A tamponuna 72 uretti (doluluk 4/5)
+[    713 ms] [P2  ] A kilidini birakti
+[    713 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    713 ms] [P1  ] A kilidini aldi
+[    713 ms] [P1  ] A tamponuna 73 uretti (doluluk 5/5)
+[    713 ms] [P1  ] A kilidini birakti
+[    718 ms] [P2  ] A tamponu dolu, bekliyor
+[    718 ms] [P1  ] A tamponu dolu, bekliyor
+[    723 ms] [C1  ] A kilidini aldi
+[    723 ms] [C1  ] A tamponundan 71 tuketti (doluluk 4/5)
+[    723 ms] [C1  ] A kilidini birakti
+[    723 ms] [P2  ] A tamponunda bekleme bitti (4.9 ms bloke kaldi)
+[    723 ms] [P2  ] A kilidini aldi
+[    723 ms] [P2  ] A tamponuna 73 uretti (doluluk 5/5)
+[    723 ms] [P2  ] A kilidini birakti
+[    723 ms] [C2  ] A kilidini aldi
+[    723 ms] [C2  ] A tamponundan 71 tuketti (doluluk 4/5)
+[    723 ms] [C2  ] A kilidini birakti
+[    723 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    723 ms] [P1  ] A kilidini aldi
+[    723 ms] [P1  ] A tamponuna 74 uretti (doluluk 5/5)
+[    723 ms] [P1  ] A kilidini birakti
+[    728 ms] [P2  ] A tamponu dolu, bekliyor
+[    728 ms] [P1  ] A tamponu dolu, bekliyor
+[    733 ms] [C1  ] A kilidini aldi
+[    733 ms] [C1  ] A tamponundan 72 tuketti (doluluk 4/5)
+[    733 ms] [C1  ] A kilidini birakti
+[    733 ms] [C2  ] A kilidini aldi
+[    733 ms] [C2  ] A tamponundan 72 tuketti (doluluk 3/5)
+[    733 ms] [C2  ] A kilidini birakti
+[    733 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    733 ms] [P2  ] A kilidini aldi
+[    733 ms] [P2  ] A tamponuna 74 uretti (doluluk 4/5)
+[    733 ms] [P2  ] A kilidini birakti
+[    733 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    733 ms] [P1  ] A kilidini aldi
+[    733 ms] [P1  ] A tamponuna 75 uretti (doluluk 5/5)
+[    733 ms] [P1  ] A kilidini birakti
+[    738 ms] [P2  ] A tamponu dolu, bekliyor
+[    738 ms] [P1  ] A tamponu dolu, bekliyor
+[    743 ms] [C1  ] A kilidini aldi
+[    743 ms] [C1  ] A tamponundan 73 tuketti (doluluk 4/5)
+[    743 ms] [C1  ] A kilidini birakti
+[    743 ms] [C2  ] A kilidini aldi
+[    744 ms] [C2  ] A tamponundan 73 tuketti (doluluk 3/5)
+[    744 ms] [C2  ] A kilidini birakti
+[    744 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    744 ms] [P2  ] A kilidini aldi
+[    744 ms] [P2  ] A tamponuna 75 uretti (doluluk 4/5)
+[    744 ms] [P2  ] A kilidini birakti
+[    744 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    744 ms] [P1  ] A kilidini aldi
+[    744 ms] [P1  ] A tamponuna 76 uretti (doluluk 5/5)
+[    744 ms] [P1  ] A kilidini birakti
+[    749 ms] [P2  ] A tamponu dolu, bekliyor
+[    749 ms] [P1  ] A tamponu dolu, bekliyor
+[    754 ms] [C1  ] A kilidini aldi
+[    754 ms] [C1  ] A tamponundan 74 tuketti (doluluk 4/5)
+[    754 ms] [C1  ] A kilidini birakti
+[    754 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    754 ms] [P2  ] A kilidini aldi
+[    754 ms] [P2  ] A tamponuna 76 uretti (doluluk 5/5)
+[    754 ms] [P2  ] A kilidini birakti
+[    754 ms] [C2  ] A kilidini aldi
+[    754 ms] [C2  ] A tamponundan 74 tuketti (doluluk 4/5)
+[    754 ms] [C2  ] A kilidini birakti
+[    754 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    754 ms] [P1  ] A kilidini aldi
+[    754 ms] [P1  ] A tamponuna 77 uretti (doluluk 5/5)
+[    754 ms] [P1  ] A kilidini birakti
+[    759 ms] [P1  ] A tamponu dolu, bekliyor
+[    760 ms] [P2  ] A tamponu dolu, bekliyor
+[    764 ms] [C1  ] A kilidini aldi
+[    764 ms] [C1  ] A tamponundan 75 tuketti (doluluk 4/5)
+[    764 ms] [C1  ] A kilidini birakti
+[    764 ms] [C2  ] A kilidini aldi
+[    764 ms] [C2  ] A tamponundan 75 tuketti (doluluk 3/5)
+[    764 ms] [C2  ] A kilidini birakti
+[    764 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    764 ms] [P1  ] A kilidini aldi
+[    764 ms] [P1  ] A tamponuna 78 uretti (doluluk 4/5)
+[    764 ms] [P1  ] A kilidini birakti
+[    764 ms] [P2  ] A tamponunda bekleme bitti (4.4 ms bloke kaldi)
+[    764 ms] [P2  ] A kilidini aldi
+[    764 ms] [P2  ] A tamponuna 77 uretti (doluluk 5/5)
+[    764 ms] [P2  ] A kilidini birakti
+[    769 ms] [P1  ] A tamponu dolu, bekliyor
+[    769 ms] [P2  ] A tamponu dolu, bekliyor
+[    774 ms] [C2  ] A kilidini aldi
+[    774 ms] [C2  ] A tamponundan 76 tuketti (doluluk 4/5)
+[    774 ms] [C2  ] A kilidini birakti
+[    774 ms] [C1  ] A kilidini aldi
+[    774 ms] [C1  ] A tamponundan 76 tuketti (doluluk 3/5)
+[    774 ms] [C1  ] A kilidini birakti
+[    774 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    774 ms] [P1  ] A kilidini aldi
+[    774 ms] [P1  ] A tamponuna 79 uretti (doluluk 4/5)
+[    774 ms] [P1  ] A kilidini birakti
+[    774 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    774 ms] [P2  ] A kilidini aldi
+[    774 ms] [P2  ] A tamponuna 78 uretti (doluluk 5/5)
+[    774 ms] [P2  ] A kilidini birakti
+[    779 ms] [P1  ] A tamponu dolu, bekliyor
+[    779 ms] [P2  ] A tamponu dolu, bekliyor
+[    784 ms] [C2  ] A kilidini aldi
+[    784 ms] [C2  ] A tamponundan 77 tuketti (doluluk 4/5)
+[    784 ms] [C2  ] A kilidini birakti
+[    784 ms] [C1  ] A kilidini aldi
+[    784 ms] [C1  ] A tamponundan 78 tuketti (doluluk 3/5)
+[    784 ms] [C1  ] A kilidini birakti
+[    784 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    784 ms] [P1  ] A kilidini aldi
+[    784 ms] [P1  ] A tamponuna 80 uretti (doluluk 4/5)
+[    784 ms] [P1  ] A kilidini birakti
+[    784 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    784 ms] [P2  ] A kilidini aldi
+[    784 ms] [P2  ] A tamponuna 79 uretti (doluluk 5/5)
+[    784 ms] [P2  ] A kilidini birakti
+[    789 ms] [P1  ] A tamponu dolu, bekliyor
+[    789 ms] [P2  ] A tamponu dolu, bekliyor
+[    794 ms] [C2  ] A kilidini aldi
+[    794 ms] [C2  ] A tamponundan 77 tuketti (doluluk 4/5)
+[    794 ms] [C2  ] A kilidini birakti
+[    794 ms] [C1  ] A kilidini aldi
+[    794 ms] [C1  ] A tamponundan 79 tuketti (doluluk 3/5)
+[    794 ms] [C1  ] A kilidini birakti
+[    794 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    794 ms] [P2  ] A kilidini aldi
+[    794 ms] [P2  ] A tamponuna 80 uretti (doluluk 4/5)
+[    794 ms] [P2  ] A kilidini birakti
+[    794 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    794 ms] [P1  ] A kilidini aldi
+[    794 ms] [P1  ] A tamponuna 81 uretti (doluluk 5/5)
+[    794 ms] [P1  ] A kilidini birakti
+[    799 ms] [P2  ] A tamponu dolu, bekliyor
+[    799 ms] [P1  ] A tamponu dolu, bekliyor
+[    804 ms] [C2  ] A kilidini aldi
+[    804 ms] [C2  ] A tamponundan 78 tuketti (doluluk 4/5)
+[    804 ms] [C2  ] A kilidini birakti
+[    804 ms] [C1  ] A kilidini aldi
+[    804 ms] [C1  ] A tamponundan 80 tuketti (doluluk 3/5)
+[    804 ms] [C1  ] A kilidini birakti
+[    804 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    805 ms] [P2  ] A kilidini aldi
+[    805 ms] [P2  ] A tamponuna 81 uretti (doluluk 4/5)
+[    805 ms] [P2  ] A kilidini birakti
+[    805 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    805 ms] [P1  ] A kilidini aldi
+[    805 ms] [P1  ] A tamponuna 82 uretti (doluluk 5/5)
+[    805 ms] [P1  ] A kilidini birakti
+[    810 ms] [P2  ] A tamponu dolu, bekliyor
+[    810 ms] [P1  ] A tamponu dolu, bekliyor
+[    815 ms] [C2  ] A kilidini aldi
+[    815 ms] [C2  ] A tamponundan 79 tuketti (doluluk 4/5)
+[    815 ms] [C2  ] A kilidini birakti
+[    815 ms] [C1  ] A kilidini aldi
+[    815 ms] [C1  ] A tamponundan 80 tuketti (doluluk 3/5)
+[    815 ms] [C1  ] A kilidini birakti
+[    815 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    815 ms] [P2  ] A kilidini aldi
+[    815 ms] [P2  ] A tamponuna 82 uretti (doluluk 4/5)
+[    815 ms] [P2  ] A kilidini birakti
+[    815 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    815 ms] [P1  ] A kilidini aldi
+[    815 ms] [P1  ] A tamponuna 83 uretti (doluluk 5/5)
+[    815 ms] [P1  ] A kilidini birakti
+[    820 ms] [P2  ] A tamponu dolu, bekliyor
+[    820 ms] [P1  ] A tamponu dolu, bekliyor
+[    825 ms] [C2  ] A kilidini aldi
+[    825 ms] [C2  ] A tamponundan 81 tuketti (doluluk 4/5)
+[    825 ms] [C2  ] A kilidini birakti
+[    825 ms] [C1  ] A kilidini aldi
+[    825 ms] [C1  ] A tamponundan 81 tuketti (doluluk 3/5)
+[    825 ms] [C1  ] A kilidini birakti
+[    825 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    825 ms] [P2  ] A kilidini aldi
+[    825 ms] [P2  ] A tamponuna 83 uretti (doluluk 4/5)
+[    825 ms] [P2  ] A kilidini birakti
+[    825 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    825 ms] [P1  ] A kilidini aldi
+[    825 ms] [P1  ] A tamponuna 84 uretti (doluluk 5/5)
+[    825 ms] [P1  ] A kilidini birakti
+[    830 ms] [P2  ] A tamponu dolu, bekliyor
+[    830 ms] [P1  ] A tamponu dolu, bekliyor
+[    835 ms] [C2  ] A kilidini aldi
+[    835 ms] [C2  ] A tamponundan 82 tuketti (doluluk 4/5)
+[    835 ms] [C2  ] A kilidini birakti
+[    835 ms] [C1  ] A kilidini aldi
+[    835 ms] [C1  ] A tamponundan 82 tuketti (doluluk 3/5)
+[    835 ms] [C1  ] A kilidini birakti
+[    835 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    835 ms] [P2  ] A kilidini aldi
+[    835 ms] [P2  ] A tamponuna 84 uretti (doluluk 4/5)
+[    835 ms] [P2  ] A kilidini birakti
+[    835 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    835 ms] [P1  ] A kilidini aldi
+[    835 ms] [P1  ] A tamponuna 85 uretti (doluluk 5/5)
+[    835 ms] [P1  ] A kilidini birakti
+[    840 ms] [P2  ] A tamponu dolu, bekliyor
+[    840 ms] [P1  ] A tamponu dolu, bekliyor
+[    845 ms] [C1  ] A kilidini aldi
+[    845 ms] [C1  ] A tamponundan 83 tuketti (doluluk 4/5)
+[    845 ms] [C1  ] A kilidini birakti
+[    845 ms] [C2  ] A kilidini aldi
+[    845 ms] [C2  ] A tamponundan 83 tuketti (doluluk 3/5)
+[    845 ms] [C2  ] A kilidini birakti
+[    845 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    845 ms] [P2  ] A kilidini aldi
+[    845 ms] [P2  ] A tamponuna 85 uretti (doluluk 4/5)
+[    845 ms] [P2  ] A kilidini birakti
+[    845 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    845 ms] [P1  ] A kilidini aldi
+[    845 ms] [P1  ] A tamponuna 86 uretti (doluluk 5/5)
+[    845 ms] [P1  ] A kilidini birakti
+[    850 ms] [P2  ] A tamponu dolu, bekliyor
+[    850 ms] [P1  ] A tamponu dolu, bekliyor
+[    855 ms] [C1  ] A kilidini aldi
+[    855 ms] [C1  ] A tamponundan 84 tuketti (doluluk 4/5)
+[    855 ms] [C1  ] A kilidini birakti
+[    855 ms] [C2  ] A kilidini aldi
+[    855 ms] [C2  ] A tamponundan 84 tuketti (doluluk 3/5)
+[    855 ms] [C2  ] A kilidini birakti
+[    855 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    855 ms] [P2  ] A kilidini aldi
+[    855 ms] [P2  ] A tamponuna 86 uretti (doluluk 4/5)
+[    855 ms] [P2  ] A kilidini birakti
+[    855 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    855 ms] [P1  ] A kilidini aldi
+[    855 ms] [P1  ] A tamponuna 87 uretti (doluluk 5/5)
+[    855 ms] [P1  ] A kilidini birakti
+[    860 ms] [P1  ] A tamponu dolu, bekliyor
+[    860 ms] [P2  ] A tamponu dolu, bekliyor
+[    865 ms] [C1  ] A kilidini aldi
+[    865 ms] [C1  ] A tamponundan 85 tuketti (doluluk 4/5)
+[    865 ms] [C1  ] A kilidini birakti
+[    865 ms] [C2  ] A kilidini aldi
+[    865 ms] [C2  ] A tamponundan 85 tuketti (doluluk 3/5)
+[    865 ms] [C2  ] A kilidini birakti
+[    865 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    866 ms] [P1  ] A kilidini aldi
+[    866 ms] [P1  ] A tamponuna 88 uretti (doluluk 4/5)
+[    866 ms] [P1  ] A kilidini birakti
+[    866 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    866 ms] [P2  ] A kilidini aldi
+[    866 ms] [P2  ] A tamponuna 87 uretti (doluluk 5/5)
+[    866 ms] [P2  ] A kilidini birakti
+[    871 ms] [P1  ] A tamponu dolu, bekliyor
+[    871 ms] [P2  ] A tamponu dolu, bekliyor
+[    876 ms] [C1  ] A kilidini aldi
+[    876 ms] [C1  ] A tamponundan 86 tuketti (doluluk 4/5)
+[    876 ms] [C1  ] A kilidini birakti
+[    876 ms] [C2  ] A kilidini aldi
+[    876 ms] [C2  ] A tamponundan 86 tuketti (doluluk 3/5)
+[    876 ms] [C2  ] A kilidini birakti
+[    876 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    876 ms] [P1  ] A kilidini aldi
+[    876 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    876 ms] [P1  ] A tamponuna 89 uretti (doluluk 4/5)
+[    876 ms] [P1  ] A kilidini birakti
+[    876 ms] [P2  ] A kilidini aldi
+[    876 ms] [P2  ] A tamponuna 88 uretti (doluluk 5/5)
+[    876 ms] [P2  ] A kilidini birakti
+[    881 ms] [P1  ] A tamponu dolu, bekliyor
+[    881 ms] [P2  ] A tamponu dolu, bekliyor
+[    886 ms] [C1  ] A kilidini aldi
+[    886 ms] [C1  ] A tamponundan 87 tuketti (doluluk 4/5)
+[    886 ms] [C1  ] A kilidini birakti
+[    886 ms] [C2  ] A kilidini aldi
+[    886 ms] [C2  ] A tamponundan 88 tuketti (doluluk 3/5)
+[    886 ms] [C2  ] A kilidini birakti
+[    886 ms] [P1  ] A tamponunda bekleme bitti (4.9 ms bloke kaldi)
+[    886 ms] [P1  ] A kilidini aldi
+[    886 ms] [P1  ] A tamponuna 90 uretti (doluluk 4/5)
+[    886 ms] [P1  ] A kilidini birakti
+[    886 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    886 ms] [P2  ] A kilidini aldi
+[    886 ms] [P2  ] A tamponuna 89 uretti (doluluk 5/5)
+[    886 ms] [P2  ] A kilidini birakti
+[    891 ms] [P1  ] A tamponu dolu, bekliyor
+[    891 ms] [P2  ] A tamponu dolu, bekliyor
+[    896 ms] [C1  ] A kilidini aldi
+[    896 ms] [C1  ] A tamponundan 87 tuketti (doluluk 4/5)
+[    896 ms] [C1  ] A kilidini birakti
+[    896 ms] [C2  ] A kilidini aldi
+[    896 ms] [C2  ] A tamponundan 89 tuketti (doluluk 3/5)
+[    896 ms] [C2  ] A kilidini birakti
+[    896 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    896 ms] [P1  ] A kilidini aldi
+[    896 ms] [P1  ] A tamponuna 91 uretti (doluluk 4/5)
+[    896 ms] [P1  ] A kilidini birakti
+[    896 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    896 ms] [P2  ] A kilidini aldi
+[    896 ms] [P2  ] A tamponuna 90 uretti (doluluk 5/5)
+[    896 ms] [P2  ] A kilidini birakti
+[    901 ms] [P1  ] A tamponu dolu, bekliyor
+[    901 ms] [P2  ] A tamponu dolu, bekliyor
+[    906 ms] [C1  ] A kilidini aldi
+[    906 ms] [C1  ] A tamponundan 88 tuketti (doluluk 4/5)
+[    906 ms] [C1  ] A kilidini birakti
+[    906 ms] [C2  ] A kilidini aldi
+[    906 ms] [C2  ] A tamponundan 90 tuketti (doluluk 3/5)
+[    906 ms] [C2  ] A kilidini birakti
+[    906 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    906 ms] [P1  ] A kilidini aldi
+[    906 ms] [P1  ] A tamponuna 92 uretti (doluluk 4/5)
+[    906 ms] [P1  ] A kilidini birakti
+[    906 ms] [P2  ] A tamponunda bekleme bitti (4.9 ms bloke kaldi)
+[    906 ms] [P2  ] A kilidini aldi
+[    906 ms] [P2  ] A tamponuna 91 uretti (doluluk 5/5)
+[    906 ms] [P2  ] A kilidini birakti
+[    911 ms] [P1  ] A tamponu dolu, bekliyor
+[    911 ms] [P2  ] A tamponu dolu, bekliyor
+[    916 ms] [C1  ] A kilidini aldi
+[    916 ms] [C1  ] A tamponundan 89 tuketti (doluluk 4/5)
+[    916 ms] [C1  ] A kilidini birakti
+[    916 ms] [C2  ] A kilidini aldi
+[    916 ms] [C2  ] A tamponundan 91 tuketti (doluluk 3/5)
+[    916 ms] [C2  ] A kilidini birakti
+[    916 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    916 ms] [P1  ] A kilidini aldi
+[    916 ms] [P1  ] A tamponuna 93 uretti (doluluk 4/5)
+[    916 ms] [P1  ] A kilidini birakti
+[    916 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    916 ms] [P2  ] A kilidini aldi
+[    916 ms] [P2  ] A tamponuna 92 uretti (doluluk 5/5)
+[    916 ms] [P2  ] A kilidini birakti
+[    921 ms] [P1  ] A tamponu dolu, bekliyor
+[    921 ms] [P2  ] A tamponu dolu, bekliyor
+[    926 ms] [C1  ] A kilidini aldi
+[    926 ms] [C1  ] A tamponundan 90 tuketti (doluluk 4/5)
+[    926 ms] [C1  ] A kilidini birakti
+[    926 ms] [C2  ] A kilidini aldi
+[    926 ms] [C2  ] A tamponundan 92 tuketti (doluluk 3/5)
+[    926 ms] [C2  ] A kilidini birakti
+[    926 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    926 ms] [P1  ] A kilidini aldi
+[    926 ms] [P1  ] A tamponuna 94 uretti (doluluk 4/5)
+[    926 ms] [P1  ] A kilidini birakti
+[    926 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    926 ms] [P2  ] A kilidini aldi
+[    926 ms] [P2  ] A tamponuna 93 uretti (doluluk 5/5)
+[    926 ms] [P2  ] A kilidini birakti
+[    931 ms] [P2  ] A tamponu dolu, bekliyor
+[    932 ms] [P1  ] A tamponu dolu, bekliyor
+[    936 ms] [C1  ] A kilidini aldi
+[    936 ms] [C1  ] A tamponundan 91 tuketti (doluluk 4/5)
+[    936 ms] [C1  ] A kilidini birakti
+[    937 ms] [C2  ] A kilidini aldi
+[    937 ms] [C2  ] A tamponundan 93 tuketti (doluluk 3/5)
+[    937 ms] [C2  ] A kilidini birakti
+[    937 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    937 ms] [P2  ] A kilidini aldi
+[    937 ms] [P2  ] A tamponuna 94 uretti (doluluk 4/5)
+[    937 ms] [P2  ] A kilidini birakti
+[    937 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    937 ms] [P1  ] A kilidini aldi
+[    937 ms] [P1  ] A tamponuna 95 uretti (doluluk 5/5)
+[    937 ms] [P1  ] A kilidini birakti
+[    942 ms] [P1  ] A tamponu dolu, bekliyor
+[    942 ms] [P2  ] A tamponu dolu, bekliyor
+[    947 ms] [C1  ] A kilidini aldi
+[    947 ms] [C1  ] A tamponundan 92 tuketti (doluluk 4/5)
+[    947 ms] [C1  ] A kilidini birakti
+[    947 ms] [C2  ] A kilidini aldi
+[    947 ms] [C2  ] A tamponundan 94 tuketti (doluluk 3/5)
+[    947 ms] [C2  ] A kilidini birakti
+[    947 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    947 ms] [P1  ] A kilidini aldi
+[    947 ms] [P1  ] A tamponuna 96 uretti (doluluk 4/5)
+[    947 ms] [P1  ] A kilidini birakti
+[    947 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    947 ms] [P2  ] A kilidini aldi
+[    947 ms] [P2  ] A tamponuna 95 uretti (doluluk 5/5)
+[    947 ms] [P2  ] A kilidini birakti
+[    952 ms] [P1  ] A tamponu dolu, bekliyor
+[    952 ms] [P2  ] A tamponu dolu, bekliyor
+[    957 ms] [C1  ] A kilidini aldi
+[    957 ms] [C1  ] A tamponundan 93 tuketti (doluluk 4/5)
+[    957 ms] [C1  ] A kilidini birakti
+[    957 ms] [C2  ] A kilidini aldi
+[    957 ms] [C2  ] A tamponundan 94 tuketti (doluluk 3/5)
+[    957 ms] [C2  ] A kilidini birakti
+[    957 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    957 ms] [P1  ] A kilidini aldi
+[    957 ms] [P1  ] A tamponuna 97 uretti (doluluk 4/5)
+[    957 ms] [P1  ] A kilidini birakti
+[    957 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    957 ms] [P2  ] A kilidini aldi
+[    957 ms] [P2  ] A tamponuna 96 uretti (doluluk 5/5)
+[    957 ms] [P2  ] A kilidini birakti
+[    962 ms] [P2  ] A tamponu dolu, bekliyor
+[    962 ms] [P1  ] A tamponu dolu, bekliyor
+[    967 ms] [C2  ] A kilidini aldi
+[    967 ms] [C2  ] A tamponundan 95 tuketti (doluluk 4/5)
+[    967 ms] [C2  ] A kilidini birakti
+[    967 ms] [C1  ] A kilidini aldi
+[    967 ms] [C1  ] A tamponundan 96 tuketti (doluluk 3/5)
+[    967 ms] [C1  ] A kilidini birakti
+[    967 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    967 ms] [P2  ] A kilidini aldi
+[    967 ms] [P2  ] A tamponuna 97 uretti (doluluk 4/5)
+[    967 ms] [P2  ] A kilidini birakti
+[    967 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    967 ms] [P1  ] A kilidini aldi
+[    967 ms] [P1  ] A tamponuna 98 uretti (doluluk 5/5)
+[    967 ms] [P1  ] A kilidini birakti
+[    972 ms] [P2  ] A tamponu dolu, bekliyor
+[    972 ms] [P1  ] A tamponu dolu, bekliyor
+[    977 ms] [C2  ] A kilidini aldi
+[    977 ms] [C2  ] A tamponundan 95 tuketti (doluluk 4/5)
+[    977 ms] [C2  ] A kilidini birakti
+[    977 ms] [C1  ] A kilidini aldi
+[    977 ms] [C1  ] A tamponundan 97 tuketti (doluluk 3/5)
+[    977 ms] [C1  ] A kilidini birakti
+[    977 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    977 ms] [P2  ] A kilidini aldi
+[    977 ms] [P2  ] A tamponuna 98 uretti (doluluk 4/5)
+[    977 ms] [P2  ] A kilidini birakti
+[    977 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    977 ms] [P1  ] A kilidini aldi
+[    977 ms] [P1  ] A tamponuna 99 uretti (doluluk 5/5)
+[    977 ms] [P1  ] A kilidini birakti
+[    982 ms] [P2  ] A tamponu dolu, bekliyor
+[    982 ms] [P1  ] A tamponu dolu, bekliyor
+[    987 ms] [C2  ] A kilidini aldi
+[    987 ms] [C2  ] A tamponundan 96 tuketti (doluluk 4/5)
+[    987 ms] [C2  ] A kilidini birakti
+[    987 ms] [C1  ] A kilidini aldi
+[    987 ms] [C1  ] A tamponundan 97 tuketti (doluluk 3/5)
+[    987 ms] [C1  ] A kilidini birakti
+[    987 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    987 ms] [P2  ] A kilidini aldi
+[    987 ms] [P2  ] A tamponuna 99 uretti (doluluk 4/5)
+[    987 ms] [P2  ] A kilidini birakti
+[    987 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[    987 ms] [P1  ] A kilidini aldi
+[    987 ms] [P1  ] A tamponuna 100 uretti (doluluk 5/5)
+[    987 ms] [P1  ] A kilidini birakti
+[    992 ms] [P2  ] A tamponu dolu, bekliyor
+[    992 ms] [P1  ] A tamponu dolu, bekliyor
+[    997 ms] [C2  ] A kilidini aldi
+[    997 ms] [C2  ] A tamponundan 98 tuketti (doluluk 4/5)
+[    997 ms] [C2  ] A kilidini birakti
+[    997 ms] [C1  ] A kilidini aldi
+[    997 ms] [C1  ] A tamponundan 98 tuketti (doluluk 3/5)
+[    997 ms] [C1  ] A kilidini birakti
+[    997 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    998 ms] [P2  ] A kilidini aldi
+[    998 ms] [P2  ] A tamponuna 100 uretti (doluluk 4/5)
+[    998 ms] [P2  ] A kilidini birakti
+[    998 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[    998 ms] [P1  ] A kilidini aldi
+[    998 ms] [P1  ] A tamponuna 101 uretti (doluluk 5/5)
+[    998 ms] [P1  ] A kilidini birakti
+[   1002 ms] [P2  ] A tamponu dolu, bekliyor
+[   1002 ms] [P1  ] A tamponu dolu, bekliyor
+[   1007 ms] [C2  ] A kilidini aldi
+[   1007 ms] [C2  ] A tamponundan 99 tuketti (doluluk 4/5)
+[   1007 ms] [C2  ] A kilidini birakti
+[   1007 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1007 ms] [P2  ] A kilidini aldi
+[   1007 ms] [P2  ] A tamponuna 101 uretti (doluluk 5/5)
+[   1007 ms] [P2  ] A kilidini birakti
+[   1007 ms] [C1  ] A kilidini aldi
+[   1007 ms] [C1  ] A tamponundan 99 tuketti (doluluk 4/5)
+[   1007 ms] [C1  ] A kilidini birakti
+[   1007 ms] [P1  ] A tamponunda bekleme bitti (5.2 ms bloke kaldi)
+[   1007 ms] [P1  ] A kilidini aldi
+[   1007 ms] [P1  ] A tamponuna 102 uretti (doluluk 5/5)
+[   1007 ms] [P1  ] A kilidini birakti
+[   1012 ms] [P2  ] A tamponu dolu, bekliyor
+[   1012 ms] [P1  ] A tamponu dolu, bekliyor
+[   1017 ms] [C2  ] A kilidini aldi
+[   1017 ms] [C2  ] A tamponundan 100 tuketti (doluluk 4/5)
+[   1017 ms] [C2  ] A kilidini birakti
+[   1017 ms] [C1  ] A kilidini aldi
+[   1017 ms] [C1  ] A tamponundan 100 tuketti (doluluk 3/5)
+[   1017 ms] [C1  ] A kilidini birakti
+[   1017 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1017 ms] [P2  ] A kilidini aldi
+[   1017 ms] [P2  ] A tamponuna 102 uretti (doluluk 4/5)
+[   1017 ms] [P2  ] A kilidini birakti
+[   1017 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1017 ms] [P1  ] A kilidini aldi
+[   1017 ms] [P1  ] A tamponuna 103 uretti (doluluk 5/5)
+[   1017 ms] [P1  ] A kilidini birakti
+[   1022 ms] [P1  ] A tamponu dolu, bekliyor
+[   1022 ms] [P2  ] A tamponu dolu, bekliyor
+[   1027 ms] [C2  ] A kilidini aldi
+[   1027 ms] [C2  ] A tamponundan 101 tuketti (doluluk 4/5)
+[   1027 ms] [C2  ] A kilidini birakti
+[   1027 ms] [C1  ] A kilidini aldi
+[   1027 ms] [C1  ] A tamponundan 101 tuketti (doluluk 3/5)
+[   1027 ms] [C1  ] A kilidini birakti
+[   1027 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1027 ms] [P1  ] A kilidini aldi
+[   1027 ms] [P1  ] A tamponuna 104 uretti (doluluk 4/5)
+[   1027 ms] [P1  ] A kilidini birakti
+[   1027 ms] [P2  ] A tamponunda bekleme bitti (4.7 ms bloke kaldi)
+[   1027 ms] [P2  ] A kilidini aldi
+[   1027 ms] [P2  ] A tamponuna 103 uretti (doluluk 5/5)
+[   1027 ms] [P2  ] A kilidini birakti
+[   1032 ms] [P1  ] A tamponu dolu, bekliyor
+[   1032 ms] [P2  ] A tamponu dolu, bekliyor
+[   1037 ms] [C2  ] A kilidini aldi
+[   1037 ms] [C2  ] A tamponundan 102 tuketti (doluluk 4/5)
+[   1037 ms] [C2  ] A kilidini birakti
+[   1037 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1037 ms] [P1  ] A kilidini aldi
+[   1037 ms] [P1  ] A tamponuna 105 uretti (doluluk 5/5)
+[   1037 ms] [P1  ] A kilidini birakti
+[   1037 ms] [C1  ] A kilidini aldi
+[   1037 ms] [C1  ] A tamponundan 102 tuketti (doluluk 4/5)
+[   1037 ms] [C1  ] A kilidini birakti
+[   1037 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1037 ms] [P2  ] A kilidini aldi
+[   1037 ms] [P2  ] A tamponuna 104 uretti (doluluk 5/5)
+[   1037 ms] [P2  ] A kilidini birakti
+[   1042 ms] [P1  ] A tamponu dolu, bekliyor
+[   1042 ms] [P2  ] A tamponu dolu, bekliyor
+[   1047 ms] [C2  ] A kilidini aldi
+[   1047 ms] [C2  ] A tamponundan 103 tuketti (doluluk 4/5)
+[   1047 ms] [C2  ] A kilidini birakti
+[   1047 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1047 ms] [P1  ] A kilidini aldi
+[   1047 ms] [P1  ] A tamponuna 106 uretti (doluluk 5/5)
+[   1047 ms] [P1  ] A kilidini birakti
+[   1047 ms] [C1  ] A kilidini aldi
+[   1047 ms] [C1  ] A tamponundan 104 tuketti (doluluk 4/5)
+[   1047 ms] [C1  ] A kilidini birakti
+[   1047 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1047 ms] [P2  ] A kilidini aldi
+[   1047 ms] [P2  ] A tamponuna 105 uretti (doluluk 5/5)
+[   1047 ms] [P2  ] A kilidini birakti
+[   1052 ms] [P1  ] A tamponu dolu, bekliyor
+[   1052 ms] [P2  ] A tamponu dolu, bekliyor
+[   1057 ms] [C2  ] A kilidini aldi
+[   1057 ms] [C2  ] A tamponundan 103 tuketti (doluluk 4/5)
+[   1057 ms] [C2  ] A kilidini birakti
+[   1057 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1057 ms] [P1  ] A kilidini aldi
+[   1057 ms] [P1  ] A tamponuna 107 uretti (doluluk 5/5)
+[   1057 ms] [P1  ] A kilidini birakti
+[   1057 ms] [C1  ] A kilidini aldi
+[   1057 ms] [C1  ] A tamponundan 105 tuketti (doluluk 4/5)
+[   1057 ms] [C1  ] A kilidini birakti
+[   1057 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1057 ms] [P2  ] A kilidini aldi
+[   1057 ms] [P2  ] A tamponuna 106 uretti (doluluk 5/5)
+[   1057 ms] [P2  ] A kilidini birakti
+[   1062 ms] [P1  ] A tamponu dolu, bekliyor
+[   1063 ms] [P2  ] A tamponu dolu, bekliyor
+[   1067 ms] [C2  ] A kilidini aldi
+[   1067 ms] [C2  ] A tamponundan 104 tuketti (doluluk 4/5)
+[   1068 ms] [C2  ] A kilidini birakti
+[   1068 ms] [C1  ] A kilidini aldi
+[   1068 ms] [C1  ] A tamponundan 106 tuketti (doluluk 3/5)
+[   1068 ms] [C1  ] A kilidini birakti
+[   1068 ms] [P1  ] A tamponunda bekleme bitti (5.2 ms bloke kaldi)
+[   1068 ms] [P1  ] A kilidini aldi
+[   1068 ms] [P1  ] A tamponuna 108 uretti (doluluk 4/5)
+[   1068 ms] [P1  ] A kilidini birakti
+[   1068 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1068 ms] [P2  ] A kilidini aldi
+[   1068 ms] [P2  ] A tamponuna 107 uretti (doluluk 5/5)
+[   1068 ms] [P2  ] A kilidini birakti
+[   1073 ms] [P1  ] A tamponu dolu, bekliyor
+[   1073 ms] [P2  ] A tamponu dolu, bekliyor
+[   1078 ms] [C2  ] A kilidini aldi
+[   1078 ms] [C2  ] A tamponundan 105 tuketti (doluluk 4/5)
+[   1078 ms] [C2  ] A kilidini birakti
+[   1078 ms] [C1  ] A kilidini aldi
+[   1078 ms] [C1  ] A tamponundan 107 tuketti (doluluk 3/5)
+[   1078 ms] [C1  ] A kilidini birakti
+[   1078 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1078 ms] [P1  ] A kilidini aldi
+[   1078 ms] [P1  ] A tamponuna 109 uretti (doluluk 4/5)
+[   1078 ms] [P1  ] A kilidini birakti
+[   1078 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1078 ms] [P2  ] A kilidini aldi
+[   1078 ms] [P2  ] A tamponuna 108 uretti (doluluk 5/5)
+[   1078 ms] [P2  ] A kilidini birakti
+[   1083 ms] [P2  ] A tamponu dolu, bekliyor
+[   1083 ms] [P1  ] A tamponu dolu, bekliyor
+[   1088 ms] [C2  ] A kilidini aldi
+[   1088 ms] [C2  ] A tamponundan 106 tuketti (doluluk 4/5)
+[   1088 ms] [C2  ] A kilidini birakti
+[   1088 ms] [P2  ] A tamponunda bekleme bitti (4.9 ms bloke kaldi)
+[   1088 ms] [C1  ] A kilidini aldi
+[   1088 ms] [C1  ] A tamponundan 108 tuketti (doluluk 3/5)
+[   1088 ms] [C1  ] A kilidini birakti
+[   1088 ms] [P2  ] A kilidini aldi
+[   1088 ms] [P2  ] A tamponuna 109 uretti (doluluk 4/5)
+[   1088 ms] [P2  ] A kilidini birakti
+[   1088 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1088 ms] [P1  ] A kilidini aldi
+[   1088 ms] [P1  ] A tamponuna 110 uretti (doluluk 5/5)
+[   1088 ms] [P1  ] A kilidini birakti
+[   1093 ms] [P1  ] A tamponu dolu, bekliyor
+[   1093 ms] [P2  ] A tamponu dolu, bekliyor
+[   1098 ms] [C2  ] A kilidini aldi
+[   1098 ms] [C2  ] A tamponundan 107 tuketti (doluluk 4/5)
+[   1098 ms] [C2  ] A kilidini birakti
+[   1098 ms] [C1  ] A kilidini aldi
+[   1098 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1098 ms] [C1  ] A tamponundan 109 tuketti (doluluk 3/5)
+[   1098 ms] [C1  ] A kilidini birakti
+[   1098 ms] [P1  ] A kilidini aldi
+[   1098 ms] [P1  ] A tamponuna 111 uretti (doluluk 4/5)
+[   1098 ms] [P1  ] A kilidini birakti
+[   1098 ms] [P2  ] A tamponunda bekleme bitti (5.3 ms bloke kaldi)
+[   1098 ms] [P2  ] A kilidini aldi
+[   1098 ms] [P2  ] A tamponuna 110 uretti (doluluk 5/5)
+[   1098 ms] [P2  ] A kilidini birakti
+[   1103 ms] [P1  ] A tamponu dolu, bekliyor
+[   1103 ms] [P2  ] A tamponu dolu, bekliyor
+[   1108 ms] [C2  ] A kilidini aldi
+[   1108 ms] [C2  ] A tamponundan 108 tuketti (doluluk 4/5)
+[   1108 ms] [C2  ] A kilidini birakti
+[   1108 ms] [P1  ] A tamponunda bekleme bitti (4.8 ms bloke kaldi)
+[   1108 ms] [P1  ] A kilidini aldi
+[   1108 ms] [P1  ] A tamponuna 112 uretti (doluluk 5/5)
+[   1108 ms] [P1  ] A kilidini birakti
+[   1108 ms] [C1  ] A kilidini aldi
+[   1108 ms] [C1  ] A tamponundan 109 tuketti (doluluk 4/5)
+[   1108 ms] [C1  ] A kilidini birakti
+[   1108 ms] [P2  ] A tamponunda bekleme bitti (4.9 ms bloke kaldi)
+[   1108 ms] [P2  ] A kilidini aldi
+[   1108 ms] [P2  ] A tamponuna 111 uretti (doluluk 5/5)
+[   1108 ms] [P2  ] A kilidini birakti
+[   1113 ms] [P1  ] A tamponu dolu, bekliyor
+[   1114 ms] [P2  ] A tamponu dolu, bekliyor
+[   1118 ms] [C2  ] A kilidini aldi
+[   1118 ms] [C2  ] A tamponundan 110 tuketti (doluluk 4/5)
+[   1118 ms] [C2  ] A kilidini birakti
+[   1118 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1118 ms] [P1  ] A kilidini aldi
+[   1118 ms] [P1  ] A tamponuna 113 uretti (doluluk 5/5)
+[   1118 ms] [P1  ] A kilidini birakti
+[   1118 ms] [C1  ] A kilidini aldi
+[   1118 ms] [C1  ] A tamponundan 111 tuketti (doluluk 4/5)
+[   1118 ms] [C1  ] A kilidini birakti
+[   1119 ms] [P2  ] A tamponunda bekleme bitti (4.9 ms bloke kaldi)
+[   1119 ms] [P2  ] A kilidini aldi
+[   1119 ms] [P2  ] A tamponuna 112 uretti (doluluk 5/5)
+[   1119 ms] [P2  ] A kilidini birakti
+[   1123 ms] [P1  ] A tamponu dolu, bekliyor
+[   1124 ms] [P2  ] A tamponu dolu, bekliyor
+[   1128 ms] [C2  ] A kilidini aldi
+[   1128 ms] [C2  ] A tamponundan 110 tuketti (doluluk 4/5)
+[   1128 ms] [C2  ] A kilidini birakti
+[   1129 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1129 ms] [P1  ] A kilidini aldi
+[   1129 ms] [P1  ] A tamponuna 114 uretti (doluluk 5/5)
+[   1129 ms] [P1  ] A kilidini birakti
+[   1129 ms] [C1  ] A kilidini aldi
+[   1129 ms] [C1  ] A tamponundan 112 tuketti (doluluk 4/5)
+[   1129 ms] [C1  ] A kilidini birakti
+[   1129 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1129 ms] [P2  ] A kilidini aldi
+[   1129 ms] [P2  ] A tamponuna 113 uretti (doluluk 5/5)
+[   1129 ms] [P2  ] A kilidini birakti
+[   1134 ms] [P2  ] A tamponu dolu, bekliyor
+[   1134 ms] [P1  ] A tamponu dolu, bekliyor
+[   1139 ms] [C2  ] A kilidini aldi
+[   1139 ms] [C2  ] A tamponundan 111 tuketti (doluluk 4/5)
+[   1139 ms] [C2  ] A kilidini birakti
+[   1139 ms] [P2  ] A tamponunda bekleme bitti (4.6 ms bloke kaldi)
+[   1139 ms] [P2  ] A kilidini aldi
+[   1139 ms] [P2  ] A tamponuna 114 uretti (doluluk 5/5)
+[   1139 ms] [P2  ] A kilidini birakti
+[   1139 ms] [C1  ] A kilidini aldi
+[   1139 ms] [C1  ] A tamponundan 113 tuketti (doluluk 4/5)
+[   1139 ms] [C1  ] A kilidini birakti
+[   1139 ms] [P1  ] A tamponunda bekleme bitti (4.5 ms bloke kaldi)
+[   1139 ms] [P1  ] A kilidini aldi
+[   1139 ms] [P1  ] A tamponuna 115 uretti (doluluk 5/5)
+[   1139 ms] [P1  ] A kilidini birakti
+[   1144 ms] [P2  ] A tamponu dolu, bekliyor
+[   1144 ms] [P1  ] A tamponu dolu, bekliyor
+[   1149 ms] [C2  ] A kilidini aldi
+[   1149 ms] [C2  ] A tamponundan 112 tuketti (doluluk 4/5)
+[   1149 ms] [C2  ] A kilidini birakti
+[   1149 ms] [C1  ] A kilidini aldi
+[   1149 ms] [C1  ] A tamponundan 114 tuketti (doluluk 3/5)
+[   1149 ms] [C1  ] A kilidini birakti
+[   1149 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1149 ms] [P2  ] A kilidini aldi
+[   1149 ms] [P2  ] A tamponuna 115 uretti (doluluk 4/5)
+[   1149 ms] [P2  ] A kilidini birakti
+[   1149 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1149 ms] [P1  ] A kilidini aldi
+[   1149 ms] [P1  ] A tamponuna 116 uretti (doluluk 5/5)
+[   1149 ms] [P1  ] A kilidini birakti
+[   1154 ms] [P1  ] A tamponu dolu, bekliyor
+[   1154 ms] [P2  ] A tamponu dolu, bekliyor
+[   1159 ms] [C2  ] A kilidini aldi
+[   1159 ms] [C2  ] A tamponundan 113 tuketti (doluluk 4/5)
+[   1159 ms] [C2  ] A kilidini birakti
+[   1159 ms] [C1  ] A kilidini aldi
+[   1159 ms] [C1  ] A tamponundan 114 tuketti (doluluk 3/5)
+[   1159 ms] [C1  ] A kilidini birakti
+[   1159 ms] [P1  ] A tamponunda bekleme bitti (4.9 ms bloke kaldi)
+[   1159 ms] [P1  ] A kilidini aldi
+[   1159 ms] [P1  ] A tamponuna 117 uretti (doluluk 4/5)
+[   1159 ms] [P1  ] A kilidini birakti
+[   1159 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1159 ms] [P2  ] A kilidini aldi
+[   1159 ms] [P2  ] A tamponuna 116 uretti (doluluk 5/5)
+[   1159 ms] [P2  ] A kilidini birakti
+[   1164 ms] [P1  ] A tamponu dolu, bekliyor
+[   1164 ms] [P2  ] A tamponu dolu, bekliyor
+[   1169 ms] [C2  ] A kilidini aldi
+[   1169 ms] [C2  ] A tamponundan 115 tuketti (doluluk 4/5)
+[   1169 ms] [C2  ] A kilidini birakti
+[   1169 ms] [C1  ] A kilidini aldi
+[   1169 ms] [C1  ] A tamponundan 115 tuketti (doluluk 3/5)
+[   1169 ms] [C1  ] A kilidini birakti
+[   1169 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1169 ms] [P1  ] A kilidini aldi
+[   1169 ms] [P1  ] A tamponuna 118 uretti (doluluk 4/5)
+[   1169 ms] [P1  ] A kilidini birakti
+[   1169 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1169 ms] [P2  ] A kilidini aldi
+[   1169 ms] [P2  ] A tamponuna 117 uretti (doluluk 5/5)
+[   1169 ms] [P2  ] A kilidini birakti
+[   1174 ms] [P1  ] A tamponu dolu, bekliyor
+[   1175 ms] [P2  ] A tamponu dolu, bekliyor
+[   1179 ms] [C2  ] A kilidini aldi
+[   1179 ms] [C2  ] A tamponundan 116 tuketti (doluluk 4/5)
+[   1179 ms] [C2  ] A kilidini birakti
+[   1179 ms] [C1  ] A kilidini aldi
+[   1179 ms] [C1  ] A tamponundan 117 tuketti (doluluk 3/5)
+[   1179 ms] [C1  ] A kilidini birakti
+[   1179 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1179 ms] [P1  ] A kilidini aldi
+[   1179 ms] [P1  ] A tamponuna 119 uretti (doluluk 4/5)
+[   1179 ms] [P1  ] A kilidini birakti
+[   1179 ms] [P2  ] A tamponunda bekleme bitti (4.8 ms bloke kaldi)
+[   1179 ms] [P2  ] A kilidini aldi
+[   1179 ms] [P2  ] A tamponuna 118 uretti (doluluk 5/5)
+[   1179 ms] [P2  ] A kilidini birakti
+[   1184 ms] [P2  ] A tamponu dolu, bekliyor
+[   1184 ms] [P1  ] A tamponu dolu, bekliyor
+[   1189 ms] [C2  ] A kilidini aldi
+[   1189 ms] [C2  ] A tamponundan 116 tuketti (doluluk 4/5)
+[   1189 ms] [C2  ] A kilidini birakti
+[   1189 ms] [C1  ] A kilidini aldi
+[   1189 ms] [C1  ] A tamponundan 118 tuketti (doluluk 3/5)
+[   1189 ms] [C1  ] A kilidini birakti
+[   1189 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1189 ms] [P2  ] A kilidini aldi
+[   1189 ms] [P2  ] A tamponuna 119 uretti (doluluk 4/5)
+[   1189 ms] [P2  ] A kilidini birakti
+[   1189 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1190 ms] [P1  ] A kilidini aldi
+[   1190 ms] [P1  ] A tamponuna 120 uretti (doluluk 5/5)
+[   1190 ms] [P1  ] A kilidini birakti
+[   1195 ms] [P2  ] A tamponu dolu, bekliyor
+[   1195 ms] [P1  ] A tamponu dolu, bekliyor
+[   1200 ms] [C2  ] A kilidini aldi
+[   1200 ms] [C2  ] A tamponundan 117 tuketti (doluluk 4/5)
+[   1200 ms] [C2  ] A kilidini birakti
+[   1200 ms] [C1  ] A kilidini aldi
+[   1200 ms] [C1  ] A tamponundan 119 tuketti (doluluk 3/5)
+[   1200 ms] [C1  ] A kilidini birakti
+[   1200 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1200 ms] [P2  ] A kilidini aldi
+[   1200 ms] [P2  ] A tamponuna 120 uretti (doluluk 4/5)
+[   1200 ms] [P2  ] A kilidini birakti
+[   1200 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1200 ms] [P1  ] A kilidini aldi
+[   1200 ms] [P1  ] A tamponuna 121 uretti (doluluk 5/5)
+[   1200 ms] [P1  ] A kilidini birakti
+[   1205 ms] [P2  ] A tamponu dolu, bekliyor
+[   1205 ms] [P1  ] A tamponu dolu, bekliyor
+[   1210 ms] [C2  ] A kilidini aldi
+[   1210 ms] [C2  ] A tamponundan 118 tuketti (doluluk 4/5)
+[   1210 ms] [C2  ] A kilidini birakti
+[   1210 ms] [C1  ] A kilidini aldi
+[   1210 ms] [C1  ] A tamponundan 119 tuketti (doluluk 3/5)
+[   1210 ms] [C1  ] A kilidini birakti
+[   1210 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1210 ms] [P2  ] A kilidini aldi
+[   1210 ms] [P2  ] A tamponuna 121 uretti (doluluk 4/5)
+[   1210 ms] [P2  ] A kilidini birakti
+[   1210 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1210 ms] [P1  ] A kilidini aldi
+[   1210 ms] [P1  ] A tamponuna 122 uretti (doluluk 5/5)
+[   1210 ms] [P1  ] A kilidini birakti
+[   1215 ms] [P1  ] A tamponu dolu, bekliyor
+[   1215 ms] [P2  ] A tamponu dolu, bekliyor
+[   1220 ms] [C2  ] A kilidini aldi
+[   1220 ms] [C2  ] A tamponundan 120 tuketti (doluluk 4/5)
+[   1220 ms] [C2  ] A kilidini birakti
+[   1220 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1220 ms] [C1  ] A kilidini aldi
+[   1220 ms] [C1  ] A tamponundan 120 tuketti (doluluk 3/5)
+[   1220 ms] [C1  ] A kilidini birakti
+[   1220 ms] [P1  ] A kilidini aldi
+[   1220 ms] [P1  ] A tamponuna 123 uretti (doluluk 4/5)
+[   1220 ms] [P1  ] A kilidini birakti
+[   1220 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1220 ms] [P2  ] A kilidini aldi
+[   1220 ms] [P2  ] A tamponuna 122 uretti (doluluk 5/5)
+[   1220 ms] [P2  ] A kilidini birakti
+[   1225 ms] [P1  ] A tamponu dolu, bekliyor
+[   1225 ms] [P2  ] A tamponu dolu, bekliyor
+[   1230 ms] [C2  ] A kilidini aldi
+[   1230 ms] [C2  ] A tamponundan 121 tuketti (doluluk 4/5)
+[   1230 ms] [C2  ] A kilidini birakti
+[   1230 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1230 ms] [P1  ] A kilidini aldi
+[   1230 ms] [P1  ] A tamponuna 124 uretti (doluluk 5/5)
+[   1230 ms] [P1  ] A kilidini birakti
+[   1230 ms] [C1  ] A kilidini aldi
+[   1230 ms] [C1  ] A tamponundan 121 tuketti (doluluk 4/5)
+[   1230 ms] [C1  ] A kilidini birakti
+[   1230 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1230 ms] [P2  ] A kilidini aldi
+[   1230 ms] [P2  ] A tamponuna 123 uretti (doluluk 5/5)
+[   1230 ms] [P2  ] A kilidini birakti
+[   1235 ms] [P1  ] A tamponu dolu, bekliyor
+[   1235 ms] [P2  ] A tamponu dolu, bekliyor
+[   1240 ms] [C2  ] A kilidini aldi
+[   1240 ms] [C2  ] A tamponundan 122 tuketti (doluluk 4/5)
+[   1240 ms] [C2  ] A kilidini birakti
+[   1240 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1240 ms] [P1  ] A kilidini aldi
+[   1240 ms] [P1  ] A tamponuna 125 uretti (doluluk 5/5)
+[   1240 ms] [P1  ] A kilidini birakti
+[   1240 ms] [C1  ] A kilidini aldi
+[   1240 ms] [C1  ] A tamponundan 123 tuketti (doluluk 4/5)
+[   1240 ms] [C1  ] A kilidini birakti
+[   1240 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1240 ms] [P2  ] A kilidini aldi
+[   1240 ms] [P2  ] A tamponuna 124 uretti (doluluk 5/5)
+[   1240 ms] [P2  ] A kilidini birakti
+[   1245 ms] [P1  ] A tamponu dolu, bekliyor
+[   1245 ms] [P2  ] A tamponu dolu, bekliyor
+[   1250 ms] [C2  ] A kilidini aldi
+[   1250 ms] [C2  ] A tamponundan 122 tuketti (doluluk 4/5)
+[   1250 ms] [C2  ] A kilidini birakti
+[   1250 ms] [C1  ] A kilidini aldi
+[   1250 ms] [C1  ] A tamponundan 124 tuketti (doluluk 3/5)
+[   1250 ms] [C1  ] A kilidini birakti
+[   1250 ms] [P1  ] A tamponunda bekleme bitti (5.2 ms bloke kaldi)
+[   1250 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1250 ms] [P1  ] A kilidini aldi
+[   1250 ms] [P1  ] A tamponuna 126 uretti (doluluk 4/5)
+[   1250 ms] [P1  ] A kilidini birakti
+[   1251 ms] [P2  ] A kilidini aldi
+[   1251 ms] [P2  ] A tamponuna 125 uretti (doluluk 5/5)
+[   1251 ms] [P2  ] A kilidini birakti
+[   1256 ms] [P2  ] A tamponu dolu, bekliyor
+[   1256 ms] [P1  ] A tamponu dolu, bekliyor
+[   1260 ms] [C2  ] A kilidini aldi
+[   1261 ms] [C2  ] A tamponundan 123 tuketti (doluluk 4/5)
+[   1261 ms] [C2  ] A kilidini birakti
+[   1261 ms] [C1  ] A kilidini aldi
+[   1261 ms] [C1  ] A tamponundan 125 tuketti (doluluk 3/5)
+[   1261 ms] [C1  ] A kilidini birakti
+[   1261 ms] [P2  ] A tamponunda bekleme bitti (4.9 ms bloke kaldi)
+[   1261 ms] [P2  ] A kilidini aldi
+[   1261 ms] [P2  ] A tamponuna 126 uretti (doluluk 4/5)
+[   1261 ms] [P2  ] A kilidini birakti
+[   1261 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1261 ms] [P1  ] A kilidini aldi
+[   1261 ms] [P1  ] A tamponuna 127 uretti (doluluk 5/5)
+[   1261 ms] [P1  ] A kilidini birakti
+[   1266 ms] [P1  ] A tamponu dolu, bekliyor
+[   1266 ms] [P2  ] A tamponu dolu, bekliyor
+[   1271 ms] [C2  ] A kilidini aldi
+[   1271 ms] [C2  ] A tamponundan 124 tuketti (doluluk 4/5)
+[   1271 ms] [C2  ] A kilidini birakti
+[   1271 ms] [C1  ] A kilidini aldi
+[   1271 ms] [C1  ] A tamponundan 126 tuketti (doluluk 3/5)
+[   1271 ms] [C1  ] A kilidini birakti
+[   1271 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1271 ms] [P1  ] A kilidini aldi
+[   1271 ms] [P1  ] A tamponuna 128 uretti (doluluk 4/5)
+[   1271 ms] [P1  ] A kilidini birakti
+[   1271 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1271 ms] [P2  ] A kilidini aldi
+[   1271 ms] [P2  ] A tamponuna 127 uretti (doluluk 5/5)
+[   1271 ms] [P2  ] A kilidini birakti
+[   1276 ms] [P1  ] A tamponu dolu, bekliyor
+[   1276 ms] [P2  ] A tamponu dolu, bekliyor
+[   1281 ms] [C2  ] A kilidini aldi
+[   1281 ms] [C2  ] A tamponundan 125 tuketti (doluluk 4/5)
+[   1281 ms] [C2  ] A kilidini birakti
+[   1281 ms] [C1  ] A kilidini aldi
+[   1281 ms] [C1  ] A tamponundan 126 tuketti (doluluk 3/5)
+[   1281 ms] [C1  ] A kilidini birakti
+[   1281 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1281 ms] [P1  ] A kilidini aldi
+[   1281 ms] [P1  ] A tamponuna 129 uretti (doluluk 4/5)
+[   1281 ms] [P1  ] A kilidini birakti
+[   1281 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1281 ms] [P2  ] A kilidini aldi
+[   1281 ms] [P2  ] A tamponuna 128 uretti (doluluk 5/5)
+[   1281 ms] [P2  ] A kilidini birakti
+[   1286 ms] [P1  ] A tamponu dolu, bekliyor
+[   1286 ms] [P2  ] A tamponu dolu, bekliyor
+[   1291 ms] [C2  ] A kilidini aldi
+[   1291 ms] [C2  ] A tamponundan 127 tuketti (doluluk 4/5)
+[   1291 ms] [C2  ] A kilidini birakti
+[   1291 ms] [C1  ] A kilidini aldi
+[   1291 ms] [C1  ] A tamponundan 128 tuketti (doluluk 3/5)
+[   1291 ms] [C1  ] A kilidini birakti
+[   1291 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1291 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1291 ms] [P1  ] A kilidini aldi
+[   1291 ms] [P1  ] A tamponuna 130 uretti (doluluk 4/5)
+[   1291 ms] [P1  ] A kilidini birakti
+[   1291 ms] [P2  ] A kilidini aldi
+[   1291 ms] [P2  ] A tamponuna 129 uretti (doluluk 5/5)
+[   1291 ms] [P2  ] A kilidini birakti
+[   1296 ms] [P1  ] A tamponu dolu, bekliyor
+[   1296 ms] [P2  ] A tamponu dolu, bekliyor
+[   1301 ms] [C2  ] A kilidini aldi
+[   1301 ms] [C2  ] A tamponundan 127 tuketti (doluluk 4/5)
+[   1301 ms] [C2  ] A kilidini birakti
+[   1301 ms] [C1  ] A kilidini aldi
+[   1301 ms] [C1  ] A tamponundan 129 tuketti (doluluk 3/5)
+[   1301 ms] [C1  ] A kilidini birakti
+[   1301 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1301 ms] [P1  ] A kilidini aldi
+[   1301 ms] [P1  ] A tamponuna 131 uretti (doluluk 4/5)
+[   1301 ms] [P1  ] A kilidini birakti
+[   1301 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1301 ms] [P2  ] A kilidini aldi
+[   1301 ms] [P2  ] A tamponuna 130 uretti (doluluk 5/5)
+[   1301 ms] [P2  ] A kilidini birakti
+[   1306 ms] [P1  ] A tamponu dolu, bekliyor
+[   1306 ms] [P2  ] A tamponu dolu, bekliyor
+[   1311 ms] [C1  ] A kilidini aldi
+[   1311 ms] [C1  ] A tamponundan 128 tuketti (doluluk 4/5)
+[   1311 ms] [C1  ] A kilidini birakti
+[   1311 ms] [C2  ] A kilidini aldi
+[   1311 ms] [C2  ] A tamponundan 130 tuketti (doluluk 3/5)
+[   1311 ms] [C2  ] A kilidini birakti
+[   1311 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1311 ms] [P1  ] A kilidini aldi
+[   1311 ms] [P1  ] A tamponuna 132 uretti (doluluk 4/5)
+[   1311 ms] [P1  ] A kilidini birakti
+[   1311 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1311 ms] [P2  ] A kilidini aldi
+[   1311 ms] [P2  ] A tamponuna 131 uretti (doluluk 5/5)
+[   1311 ms] [P2  ] A kilidini birakti
+[   1316 ms] [P1  ] A tamponu dolu, bekliyor
+[   1316 ms] [P2  ] A tamponu dolu, bekliyor
+[   1321 ms] [C1  ] A kilidini aldi
+[   1321 ms] [C1  ] A tamponundan 129 tuketti (doluluk 4/5)
+[   1321 ms] [C1  ] A kilidini birakti
+[   1321 ms] [C2  ] A kilidini aldi
+[   1321 ms] [C2  ] A tamponundan 131 tuketti (doluluk 3/5)
+[   1321 ms] [C2  ] A kilidini birakti
+[   1321 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1321 ms] [P1  ] A kilidini aldi
+[   1321 ms] [P1  ] A tamponuna 133 uretti (doluluk 4/5)
+[   1321 ms] [P1  ] A kilidini birakti
+[   1321 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1321 ms] [P2  ] A kilidini aldi
+[   1321 ms] [P2  ] A tamponuna 132 uretti (doluluk 5/5)
+[   1321 ms] [P2  ] A kilidini birakti
+[   1327 ms] [P1  ] A tamponu dolu, bekliyor
+[   1327 ms] [P2  ] A tamponu dolu, bekliyor
+[   1331 ms] [C1  ] A kilidini aldi
+[   1331 ms] [C1  ] A tamponundan 130 tuketti (doluluk 4/5)
+[   1331 ms] [C1  ] A kilidini birakti
+[   1332 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1332 ms] [C2  ] A kilidini aldi
+[   1332 ms] [C2  ] A tamponundan 132 tuketti (doluluk 3/5)
+[   1332 ms] [C2  ] A kilidini birakti
+[   1332 ms] [P1  ] A kilidini aldi
+[   1332 ms] [P1  ] A tamponuna 134 uretti (doluluk 4/5)
+[   1332 ms] [P1  ] A kilidini birakti
+[   1332 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1332 ms] [P2  ] A kilidini aldi
+[   1332 ms] [P2  ] A tamponuna 133 uretti (doluluk 5/5)
+[   1332 ms] [P2  ] A kilidini birakti
+[   1337 ms] [P1  ] A tamponu dolu, bekliyor
+[   1337 ms] [P2  ] A tamponu dolu, bekliyor
+[   1342 ms] [C1  ] A kilidini aldi
+[   1342 ms] [C1  ] A tamponundan 131 tuketti (doluluk 4/5)
+[   1342 ms] [C1  ] A kilidini birakti
+[   1342 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1342 ms] [P1  ] A kilidini aldi
+[   1342 ms] [P1  ] A tamponuna 135 uretti (doluluk 5/5)
+[   1342 ms] [P1  ] A kilidini birakti
+[   1342 ms] [C2  ] A kilidini aldi
+[   1342 ms] [C2  ] A tamponundan 133 tuketti (doluluk 4/5)
+[   1342 ms] [C2  ] A kilidini birakti
+[   1342 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1342 ms] [P2  ] A kilidini aldi
+[   1342 ms] [P2  ] A tamponuna 134 uretti (doluluk 5/5)
+[   1342 ms] [P2  ] A kilidini birakti
+[   1347 ms] [P1  ] A tamponu dolu, bekliyor
+[   1347 ms] [P2  ] A tamponu dolu, bekliyor
+[   1352 ms] [C1  ] A kilidini aldi
+[   1352 ms] [C1  ] A tamponundan 132 tuketti (doluluk 4/5)
+[   1352 ms] [C1  ] A kilidini birakti
+[   1352 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1352 ms] [P1  ] A kilidini aldi
+[   1352 ms] [P1  ] A tamponuna 136 uretti (doluluk 5/5)
+[   1352 ms] [P1  ] A kilidini birakti
+[   1352 ms] [C2  ] A kilidini aldi
+[   1352 ms] [C2  ] A tamponundan 134 tuketti (doluluk 4/5)
+[   1352 ms] [C2  ] A kilidini birakti
+[   1352 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1352 ms] [P2  ] A kilidini aldi
+[   1352 ms] [P2  ] A tamponuna 135 uretti (doluluk 5/5)
+[   1352 ms] [P2  ] A kilidini birakti
+[   1357 ms] [P1  ] A tamponu dolu, bekliyor
+[   1357 ms] [P2  ] A tamponu dolu, bekliyor
+[   1362 ms] [C1  ] A kilidini aldi
+[   1362 ms] [C1  ] A tamponundan 133 tuketti (doluluk 4/5)
+[   1362 ms] [C1  ] A kilidini birakti
+[   1362 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1362 ms] [P1  ] A kilidini aldi
+[   1362 ms] [P1  ] A tamponuna 137 uretti (doluluk 5/5)
+[   1362 ms] [P1  ] A kilidini birakti
+[   1362 ms] [C2  ] A kilidini aldi
+[   1362 ms] [C2  ] A tamponundan 135 tuketti (doluluk 4/5)
+[   1362 ms] [C2  ] A kilidini birakti
+[   1362 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1362 ms] [P2  ] A kilidini aldi
+[   1362 ms] [P2  ] A tamponuna 136 uretti (doluluk 5/5)
+[   1362 ms] [P2  ] A kilidini birakti
+[   1367 ms] [P1  ] A tamponu dolu, bekliyor
+[   1367 ms] [P2  ] A tamponu dolu, bekliyor
+[   1372 ms] [C1  ] A kilidini aldi
+[   1372 ms] [C1  ] A tamponundan 134 tuketti (doluluk 4/5)
+[   1372 ms] [C1  ] A kilidini birakti
+[   1372 ms] [C2  ] A kilidini aldi
+[   1372 ms] [C2  ] A tamponundan 136 tuketti (doluluk 3/5)
+[   1372 ms] [C2  ] A kilidini birakti
+[   1372 ms] [P1  ] A tamponunda bekleme bitti (5.2 ms bloke kaldi)
+[   1372 ms] [P1  ] A kilidini aldi
+[   1372 ms] [P1  ] A tamponuna 138 uretti (doluluk 4/5)
+[   1372 ms] [P1  ] A kilidini birakti
+[   1372 ms] [P2  ] A tamponunda bekleme bitti (4.7 ms bloke kaldi)
+[   1372 ms] [P2  ] A kilidini aldi
+[   1372 ms] [P2  ] A tamponuna 137 uretti (doluluk 5/5)
+[   1372 ms] [P2  ] A kilidini birakti
+[   1377 ms] [P1  ] A tamponu dolu, bekliyor
+[   1377 ms] [P2  ] A tamponu dolu, bekliyor
+[   1382 ms] [C1  ] A kilidini aldi
+[   1382 ms] [C1  ] A tamponundan 135 tuketti (doluluk 4/5)
+[   1382 ms] [C1  ] A kilidini birakti
+[   1382 ms] [C2  ] A kilidini aldi
+[   1382 ms] [C2  ] A tamponundan 137 tuketti (doluluk 3/5)
+[   1382 ms] [C2  ] A kilidini birakti
+[   1382 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1382 ms] [P1  ] A kilidini aldi
+[   1382 ms] [P1  ] A tamponuna 139 uretti (doluluk 4/5)
+[   1382 ms] [P1  ] A kilidini birakti
+[   1382 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1382 ms] [P2  ] A kilidini aldi
+[   1382 ms] [P2  ] A tamponuna 138 uretti (doluluk 5/5)
+[   1382 ms] [P2  ] A kilidini birakti
+[   1387 ms] [P1  ] A tamponu dolu, bekliyor
+[   1387 ms] [P2  ] A tamponu dolu, bekliyor
+[   1392 ms] [C1  ] A kilidini aldi
+[   1392 ms] [C1  ] A tamponundan 136 tuketti (doluluk 4/5)
+[   1392 ms] [C1  ] A kilidini birakti
+[   1392 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1392 ms] [P1  ] A kilidini aldi
+[   1392 ms] [P1  ] A tamponuna 140 uretti (doluluk 5/5)
+[   1392 ms] [P1  ] A kilidini birakti
+[   1392 ms] [C2  ] A kilidini aldi
+[   1392 ms] [C2  ] A tamponundan 138 tuketti (doluluk 4/5)
+[   1392 ms] [C2  ] A kilidini birakti
+[   1392 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1392 ms] [P2  ] A kilidini aldi
+[   1392 ms] [P2  ] A tamponuna 139 uretti (doluluk 5/5)
+[   1392 ms] [P2  ] A kilidini birakti
+[   1397 ms] [P1  ] A tamponu dolu, bekliyor
+[   1398 ms] [P2  ] A tamponu dolu, bekliyor
+[   1402 ms] [C1  ] A kilidini aldi
+[   1402 ms] [C1  ] A tamponundan 137 tuketti (doluluk 4/5)
+[   1402 ms] [C1  ] A kilidini birakti
+[   1403 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1403 ms] [P1  ] A kilidini aldi
+[   1403 ms] [P1  ] A tamponuna 141 uretti (doluluk 5/5)
+[   1403 ms] [P1  ] A kilidini birakti
+[   1403 ms] [C2  ] A kilidini aldi
+[   1403 ms] [C2  ] A tamponundan 139 tuketti (doluluk 4/5)
+[   1403 ms] [C2  ] A kilidini birakti
+[   1403 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1403 ms] [P2  ] A kilidini aldi
+[   1403 ms] [P2  ] A tamponuna 140 uretti (doluluk 5/5)
+[   1403 ms] [P2  ] A kilidini birakti
+[   1408 ms] [P1  ] A tamponu dolu, bekliyor
+[   1408 ms] [P2  ] A tamponu dolu, bekliyor
+[   1413 ms] [C1  ] A kilidini aldi
+[   1413 ms] [C1  ] A tamponundan 138 tuketti (doluluk 4/5)
+[   1413 ms] [C1  ] A kilidini birakti
+[   1413 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1413 ms] [P1  ] A kilidini aldi
+[   1413 ms] [P1  ] A tamponuna 142 uretti (doluluk 5/5)
+[   1413 ms] [P1  ] A kilidini birakti
+[   1413 ms] [C2  ] A kilidini aldi
+[   1413 ms] [C2  ] A tamponundan 140 tuketti (doluluk 4/5)
+[   1413 ms] [C2  ] A kilidini birakti
+[   1413 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1413 ms] [P2  ] A kilidini aldi
+[   1413 ms] [P2  ] A tamponuna 141 uretti (doluluk 5/5)
+[   1413 ms] [P2  ] A kilidini birakti
+[   1418 ms] [P1  ] A tamponu dolu, bekliyor
+[   1418 ms] [P2  ] A tamponu dolu, bekliyor
+[   1423 ms] [C1  ] A kilidini aldi
+[   1423 ms] [C1  ] A tamponundan 139 tuketti (doluluk 4/5)
+[   1423 ms] [C1  ] A kilidini birakti
+[   1423 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1423 ms] [P1  ] A kilidini aldi
+[   1423 ms] [P1  ] A tamponuna 143 uretti (doluluk 5/5)
+[   1423 ms] [P1  ] A kilidini birakti
+[   1423 ms] [C2  ] A kilidini aldi
+[   1423 ms] [C2  ] A tamponundan 141 tuketti (doluluk 4/5)
+[   1423 ms] [C2  ] A kilidini birakti
+[   1423 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1423 ms] [P2  ] A kilidini aldi
+[   1423 ms] [P2  ] A tamponuna 142 uretti (doluluk 5/5)
+[   1423 ms] [P2  ] A kilidini birakti
+[   1428 ms] [P1  ] A tamponu dolu, bekliyor
+[   1428 ms] [P2  ] A tamponu dolu, bekliyor
+[   1433 ms] [C1  ] A kilidini aldi
+[   1433 ms] [C1  ] A tamponundan 140 tuketti (doluluk 4/5)
+[   1433 ms] [C1  ] A kilidini birakti
+[   1433 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1433 ms] [C2  ] A kilidini aldi
+[   1433 ms] [C2  ] A tamponundan 142 tuketti (doluluk 3/5)
+[   1433 ms] [C2  ] A kilidini birakti
+[   1433 ms] [P1  ] A kilidini aldi
+[   1433 ms] [P1  ] A tamponuna 144 uretti (doluluk 4/5)
+[   1433 ms] [P1  ] A kilidini birakti
+[   1433 ms] [P2  ] A tamponunda bekleme bitti (5.2 ms bloke kaldi)
+[   1433 ms] [P2  ] A kilidini aldi
+[   1433 ms] [P2  ] A tamponuna 143 uretti (doluluk 5/5)
+[   1433 ms] [P2  ] A kilidini birakti
+[   1438 ms] [P1  ] A tamponu dolu, bekliyor
+[   1438 ms] [P2  ] A tamponu dolu, bekliyor
+[   1443 ms] [C1  ] A kilidini aldi
+[   1443 ms] [C1  ] A tamponundan 141 tuketti (doluluk 4/5)
+[   1443 ms] [C1  ] A kilidini birakti
+[   1443 ms] [P1  ] A tamponunda bekleme bitti (4.9 ms bloke kaldi)
+[   1443 ms] [P1  ] A kilidini aldi
+[   1443 ms] [P1  ] A tamponuna 145 uretti (doluluk 5/5)
+[   1443 ms] [P1  ] A kilidini birakti
+[   1443 ms] [C2  ] A kilidini aldi
+[   1443 ms] [C2  ] A tamponundan 143 tuketti (doluluk 4/5)
+[   1443 ms] [C2  ] A kilidini birakti
+[   1443 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1443 ms] [P2  ] A kilidini aldi
+[   1443 ms] [P2  ] A tamponuna 144 uretti (doluluk 5/5)
+[   1443 ms] [P2  ] A kilidini birakti
+[   1448 ms] [P1  ] A tamponu dolu, bekliyor
+[   1448 ms] [P2  ] A tamponu dolu, bekliyor
+[   1453 ms] [C1  ] A kilidini aldi
+[   1453 ms] [C1  ] A tamponundan 142 tuketti (doluluk 4/5)
+[   1453 ms] [C1  ] A kilidini birakti
+[   1453 ms] [C2  ] A kilidini aldi
+[   1453 ms] [C2  ] A tamponundan 144 tuketti (doluluk 3/5)
+[   1453 ms] [C2  ] A kilidini birakti
+[   1453 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1453 ms] [P1  ] A kilidini aldi
+[   1453 ms] [P1  ] A tamponuna 146 uretti (doluluk 4/5)
+[   1453 ms] [P1  ] A kilidini birakti
+[   1453 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1453 ms] [P2  ] A kilidini aldi
+[   1453 ms] [P2  ] A tamponuna 145 uretti (doluluk 5/5)
+[   1453 ms] [P2  ] A kilidini birakti
+[   1458 ms] [P1  ] A tamponu dolu, bekliyor
+[   1458 ms] [P2  ] A tamponu dolu, bekliyor
+[   1463 ms] [C1  ] A kilidini aldi
+[   1463 ms] [C1  ] A tamponundan 143 tuketti (doluluk 4/5)
+[   1463 ms] [C1  ] A kilidini birakti
+[   1464 ms] [C2  ] A kilidini aldi
+[   1464 ms] [C2  ] A tamponundan 145 tuketti (doluluk 3/5)
+[   1464 ms] [C2  ] A kilidini birakti
+[   1464 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1464 ms] [P1  ] A kilidini aldi
+[   1464 ms] [P1  ] A tamponuna 147 uretti (doluluk 4/5)
+[   1464 ms] [P1  ] A kilidini birakti
+[   1464 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1464 ms] [P2  ] A kilidini aldi
+[   1464 ms] [P2  ] A tamponuna 146 uretti (doluluk 5/5)
+[   1464 ms] [P2  ] A kilidini birakti
+[   1469 ms] [P1  ] A tamponu dolu, bekliyor
+[   1469 ms] [P2  ] A tamponu dolu, bekliyor
+[   1474 ms] [C1  ] A kilidini aldi
+[   1474 ms] [C1  ] A tamponundan 144 tuketti (doluluk 4/5)
+[   1474 ms] [C1  ] A kilidini birakti
+[   1474 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1474 ms] [C2  ] A kilidini aldi
+[   1474 ms] [C2  ] A tamponundan 146 tuketti (doluluk 3/5)
+[   1474 ms] [C2  ] A kilidini birakti
+[   1474 ms] [P1  ] A kilidini aldi
+[   1474 ms] [P1  ] A tamponuna 148 uretti (doluluk 4/5)
+[   1474 ms] [P1  ] A kilidini birakti
+[   1474 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1474 ms] [P2  ] A kilidini aldi
+[   1474 ms] [P2  ] A tamponuna 147 uretti (doluluk 5/5)
+[   1474 ms] [P2  ] A kilidini birakti
+[   1479 ms] [P1  ] A tamponu dolu, bekliyor
+[   1479 ms] [P2  ] A tamponu dolu, bekliyor
+[   1484 ms] [C1  ] A kilidini aldi
+[   1484 ms] [C1  ] A tamponundan 145 tuketti (doluluk 4/5)
+[   1484 ms] [C1  ] A kilidini birakti
+[   1484 ms] [P1  ] A tamponunda bekleme bitti (4.9 ms bloke kaldi)
+[   1484 ms] [P1  ] A kilidini aldi
+[   1484 ms] [P1  ] A tamponuna 149 uretti (doluluk 5/5)
+[   1484 ms] [P1  ] A kilidini birakti
+[   1484 ms] [C2  ] A kilidini aldi
+[   1484 ms] [C2  ] A tamponundan 147 tuketti (doluluk 4/5)
+[   1484 ms] [C2  ] A kilidini birakti
+[   1484 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1484 ms] [P2  ] A kilidini aldi
+[   1484 ms] [P2  ] A tamponuna 148 uretti (doluluk 5/5)
+[   1484 ms] [P2  ] A kilidini birakti
+[   1489 ms] [P1  ] A tamponu dolu, bekliyor
+[   1489 ms] [P2  ] A tamponu dolu, bekliyor
+[   1494 ms] [C1  ] A kilidini aldi
+[   1494 ms] [C1  ] A tamponundan 146 tuketti (doluluk 4/5)
+[   1494 ms] [C1  ] A kilidini birakti
+[   1494 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1494 ms] [P1  ] A kilidini aldi
+[   1494 ms] [P1  ] A tamponuna 150 uretti (doluluk 5/5)
+[   1494 ms] [P1  ] A kilidini birakti
+[   1494 ms] [C2  ] A kilidini aldi
+[   1494 ms] [C2  ] A tamponundan 148 tuketti (doluluk 4/5)
+[   1494 ms] [C2  ] A kilidini birakti
+[   1494 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1494 ms] [P2  ] A kilidini aldi
+[   1494 ms] [P2  ] A tamponuna 149 uretti (doluluk 5/5)
+[   1494 ms] [P2  ] A kilidini birakti
+[   1499 ms] [P1  ] A tamponu dolu, bekliyor
+[   1499 ms] [P2  ] A tamponu dolu, bekliyor
+[   1504 ms] [C1  ] A kilidini aldi
+[   1504 ms] [C1  ] A tamponundan 147 tuketti (doluluk 4/5)
+[   1504 ms] [C1  ] A kilidini birakti
+[   1504 ms] [P1  ] A tamponunda bekleme bitti (4.9 ms bloke kaldi)
+[   1504 ms] [P1  ] A kilidini aldi
+[   1504 ms] [P1  ] A tamponuna 151 uretti (doluluk 5/5)
+[   1504 ms] [P1  ] A kilidini birakti
+[   1504 ms] [C2  ] A kilidini aldi
+[   1504 ms] [C2  ] A tamponundan 149 tuketti (doluluk 4/5)
+[   1504 ms] [C2  ] A kilidini birakti
+[   1504 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1504 ms] [P2  ] A kilidini aldi
+[   1504 ms] [P2  ] A tamponuna 150 uretti (doluluk 5/5)
+[   1504 ms] [P2  ] A kilidini birakti
+[   1509 ms] [P1  ] A tamponu dolu, bekliyor
+[   1509 ms] [P2  ] A tamponu dolu, bekliyor
+[   1514 ms] [C1  ] A kilidini aldi
+[   1514 ms] [C1  ] A tamponundan 148 tuketti (doluluk 4/5)
+[   1514 ms] [C1  ] A kilidini birakti
+[   1514 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1514 ms] [P1  ] A kilidini aldi
+[   1514 ms] [P1  ] A tamponuna 152 uretti (doluluk 5/5)
+[   1514 ms] [P1  ] A kilidini birakti
+[   1514 ms] [C2  ] A kilidini aldi
+[   1514 ms] [C2  ] A tamponundan 150 tuketti (doluluk 4/5)
+[   1514 ms] [C2  ] A kilidini birakti
+[   1514 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1514 ms] [P2  ] A kilidini aldi
+[   1514 ms] [P2  ] A tamponuna 151 uretti (doluluk 5/5)
+[   1514 ms] [P2  ] A kilidini birakti
+[   1519 ms] [P1  ] A tamponu dolu, bekliyor
+[   1519 ms] [P2  ] A tamponu dolu, bekliyor
+[   1524 ms] [C1  ] A kilidini aldi
+[   1524 ms] [C1  ] A tamponundan 149 tuketti (doluluk 4/5)
+[   1524 ms] [C1  ] A kilidini birakti
+[   1524 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1524 ms] [P1  ] A kilidini aldi
+[   1524 ms] [P1  ] A tamponuna 153 uretti (doluluk 5/5)
+[   1524 ms] [P1  ] A kilidini birakti
+[   1524 ms] [C2  ] A kilidini aldi
+[   1524 ms] [C2  ] A tamponundan 151 tuketti (doluluk 4/5)
+[   1524 ms] [C2  ] A kilidini birakti
+[   1524 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1524 ms] [P2  ] A kilidini aldi
+[   1524 ms] [P2  ] A tamponuna 152 uretti (doluluk 5/5)
+[   1524 ms] [P2  ] A kilidini birakti
+[   1529 ms] [P1  ] A tamponu dolu, bekliyor
+[   1530 ms] [P2  ] A tamponu dolu, bekliyor
+[   1534 ms] [C1  ] A kilidini aldi
+[   1534 ms] [C1  ] A tamponundan 150 tuketti (doluluk 4/5)
+[   1534 ms] [C1  ] A kilidini birakti
+[   1534 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1534 ms] [P1  ] A kilidini aldi
+[   1534 ms] [P1  ] A tamponuna 154 uretti (doluluk 5/5)
+[   1534 ms] [P1  ] A kilidini birakti
+[   1535 ms] [C2  ] A kilidini aldi
+[   1535 ms] [C2  ] A tamponundan 152 tuketti (doluluk 4/5)
+[   1535 ms] [C2  ] A kilidini birakti
+[   1535 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1535 ms] [P2  ] A kilidini aldi
+[   1535 ms] [P2  ] A tamponuna 153 uretti (doluluk 5/5)
+[   1535 ms] [P2  ] A kilidini birakti
+[   1540 ms] [P1  ] A tamponu dolu, bekliyor
+[   1540 ms] [P2  ] A tamponu dolu, bekliyor
+[   1545 ms] [C1  ] A kilidini aldi
+[   1545 ms] [C1  ] A tamponundan 151 tuketti (doluluk 4/5)
+[   1545 ms] [C1  ] A kilidini birakti
+[   1545 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1545 ms] [C2  ] A kilidini aldi
+[   1545 ms] [C2  ] A tamponundan 153 tuketti (doluluk 3/5)
+[   1545 ms] [C2  ] A kilidini birakti
+[   1545 ms] [P1  ] A kilidini aldi
+[   1545 ms] [P1  ] A tamponuna 155 uretti (doluluk 4/5)
+[   1545 ms] [P1  ] A kilidini birakti
+[   1545 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1545 ms] [P2  ] A kilidini aldi
+[   1545 ms] [P2  ] A tamponuna 154 uretti (doluluk 5/5)
+[   1545 ms] [P2  ] A kilidini birakti
+[   1550 ms] [P1  ] A tamponu dolu, bekliyor
+[   1550 ms] [P2  ] A tamponu dolu, bekliyor
+[   1555 ms] [C1  ] A kilidini aldi
+[   1555 ms] [C1  ] A tamponundan 152 tuketti (doluluk 4/5)
+[   1555 ms] [C1  ] A kilidini birakti
+[   1555 ms] [P1  ] A tamponunda bekleme bitti (4.9 ms bloke kaldi)
+[   1555 ms] [P1  ] A kilidini aldi
+[   1555 ms] [P1  ] A tamponuna 156 uretti (doluluk 5/5)
+[   1555 ms] [P1  ] A kilidini birakti
+[   1555 ms] [C2  ] A kilidini aldi
+[   1555 ms] [C2  ] A tamponundan 154 tuketti (doluluk 4/5)
+[   1555 ms] [C2  ] A kilidini birakti
+[   1555 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1555 ms] [P2  ] A kilidini aldi
+[   1555 ms] [P2  ] A tamponuna 155 uretti (doluluk 5/5)
+[   1555 ms] [P2  ] A kilidini birakti
+[   1560 ms] [P1  ] A tamponu dolu, bekliyor
+[   1560 ms] [P2  ] A tamponu dolu, bekliyor
+[   1565 ms] [C1  ] A kilidini aldi
+[   1565 ms] [C1  ] A tamponundan 153 tuketti (doluluk 4/5)
+[   1565 ms] [C1  ] A kilidini birakti
+[   1565 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1565 ms] [P1  ] A kilidini aldi
+[   1565 ms] [P1  ] A tamponuna 157 uretti (doluluk 5/5)
+[   1565 ms] [P1  ] A kilidini birakti
+[   1565 ms] [C2  ] A kilidini aldi
+[   1565 ms] [C2  ] A tamponundan 155 tuketti (doluluk 4/5)
+[   1565 ms] [C2  ] A kilidini birakti
+[   1565 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1565 ms] [P2  ] A kilidini aldi
+[   1565 ms] [P2  ] A tamponuna 156 uretti (doluluk 5/5)
+[   1565 ms] [P2  ] A kilidini birakti
+[   1570 ms] [P1  ] A tamponu dolu, bekliyor
+[   1570 ms] [P2  ] A tamponu dolu, bekliyor
+[   1575 ms] [C1  ] A kilidini aldi
+[   1575 ms] [C1  ] A tamponundan 154 tuketti (doluluk 4/5)
+[   1575 ms] [C1  ] A kilidini birakti
+[   1575 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1575 ms] [P1  ] A kilidini aldi
+[   1575 ms] [P1  ] A tamponuna 158 uretti (doluluk 5/5)
+[   1575 ms] [P1  ] A kilidini birakti
+[   1575 ms] [C2  ] A kilidini aldi
+[   1575 ms] [C2  ] A tamponundan 156 tuketti (doluluk 4/5)
+[   1575 ms] [C2  ] A kilidini birakti
+[   1575 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1575 ms] [P2  ] A kilidini aldi
+[   1575 ms] [P2  ] A tamponuna 157 uretti (doluluk 5/5)
+[   1575 ms] [P2  ] A kilidini birakti
+[   1580 ms] [P1  ] A tamponu dolu, bekliyor
+[   1580 ms] [P2  ] A tamponu dolu, bekliyor
+[   1585 ms] [C1  ] A kilidini aldi
+[   1585 ms] [C1  ] A tamponundan 155 tuketti (doluluk 4/5)
+[   1585 ms] [C1  ] A kilidini birakti
+[   1585 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1585 ms] [P1  ] A kilidini aldi
+[   1585 ms] [P1  ] A tamponuna 159 uretti (doluluk 5/5)
+[   1585 ms] [P1  ] A kilidini birakti
+[   1585 ms] [C2  ] A kilidini aldi
+[   1585 ms] [C2  ] A tamponundan 157 tuketti (doluluk 4/5)
+[   1585 ms] [C2  ] A kilidini birakti
+[   1585 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1585 ms] [P2  ] A kilidini aldi
+[   1585 ms] [P2  ] A tamponuna 158 uretti (doluluk 5/5)
+[   1585 ms] [P2  ] A kilidini birakti
+[   1590 ms] [P1  ] A tamponu dolu, bekliyor
+[   1590 ms] [P2  ] A tamponu dolu, bekliyor
+[   1595 ms] [C1  ] A kilidini aldi
+[   1595 ms] [C1  ] A tamponundan 156 tuketti (doluluk 4/5)
+[   1595 ms] [C1  ] A kilidini birakti
+[   1595 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1595 ms] [P1  ] A kilidini aldi
+[   1595 ms] [P1  ] A tamponuna 160 uretti (doluluk 5/5)
+[   1595 ms] [P1  ] A kilidini birakti
+[   1595 ms] [C2  ] A kilidini aldi
+[   1595 ms] [C2  ] A tamponundan 158 tuketti (doluluk 4/5)
+[   1595 ms] [C2  ] A kilidini birakti
+[   1595 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1595 ms] [P2  ] A kilidini aldi
+[   1595 ms] [P2  ] A tamponuna 159 uretti (doluluk 5/5)
+[   1595 ms] [P2  ] A kilidini birakti
+[   1600 ms] [P1  ] A tamponu dolu, bekliyor
+[   1600 ms] [P2  ] A tamponu dolu, bekliyor
+[   1605 ms] [C1  ] A kilidini aldi
+[   1605 ms] [C1  ] A tamponundan 157 tuketti (doluluk 4/5)
+[   1605 ms] [C1  ] A kilidini birakti
+[   1606 ms] [C2  ] A kilidini aldi
+[   1606 ms] [C2  ] A tamponundan 159 tuketti (doluluk 3/5)
+[   1606 ms] [C2  ] A kilidini birakti
+[   1606 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1606 ms] [P1  ] A kilidini aldi
+[   1606 ms] [P1  ] A tamponuna 161 uretti (doluluk 4/5)
+[   1606 ms] [P1  ] A kilidini birakti
+[   1606 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1606 ms] [P2  ] A kilidini aldi
+[   1606 ms] [P2  ] A tamponuna 160 uretti (doluluk 5/5)
+[   1606 ms] [P2  ] A kilidini birakti
+[   1611 ms] [P1  ] A tamponu dolu, bekliyor
+[   1611 ms] [P2  ] A tamponu dolu, bekliyor
+[   1616 ms] [C1  ] A kilidini aldi
+[   1616 ms] [C1  ] A tamponundan 158 tuketti (doluluk 4/5)
+[   1616 ms] [C1  ] A kilidini birakti
+[   1616 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1616 ms] [C2  ] A kilidini aldi
+[   1616 ms] [C2  ] A tamponundan 160 tuketti (doluluk 3/5)
+[   1616 ms] [C2  ] A kilidini birakti
+[   1616 ms] [P1  ] A kilidini aldi
+[   1616 ms] [P1  ] A tamponuna 162 uretti (doluluk 4/5)
+[   1616 ms] [P2  ] A tamponunda bekleme bitti (5.2 ms bloke kaldi)
+[   1616 ms] [P1  ] A kilidini birakti
+[   1616 ms] [P2  ] A kilidini aldi
+[   1616 ms] [P2  ] A tamponuna 161 uretti (doluluk 5/5)
+[   1616 ms] [P2  ] A kilidini birakti
+[   1621 ms] [P1  ] A tamponu dolu, bekliyor
+[   1621 ms] [P2  ] A tamponu dolu, bekliyor
+[   1626 ms] [C1  ] A kilidini aldi
+[   1626 ms] [C1  ] A tamponundan 159 tuketti (doluluk 4/5)
+[   1626 ms] [C1  ] A kilidini birakti
+[   1626 ms] [P1  ] A tamponunda bekleme bitti (4.9 ms bloke kaldi)
+[   1626 ms] [P1  ] A kilidini aldi
+[   1626 ms] [P1  ] A tamponuna 163 uretti (doluluk 5/5)
+[   1626 ms] [P1  ] A kilidini birakti
+[   1626 ms] [C2  ] A kilidini aldi
+[   1626 ms] [C2  ] A tamponundan 161 tuketti (doluluk 4/5)
+[   1626 ms] [C2  ] A kilidini birakti
+[   1626 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1626 ms] [P2  ] A kilidini aldi
+[   1626 ms] [P2  ] A tamponuna 162 uretti (doluluk 5/5)
+[   1626 ms] [P2  ] A kilidini birakti
+[   1631 ms] [P1  ] A tamponu dolu, bekliyor
+[   1631 ms] [P2  ] A tamponu dolu, bekliyor
+[   1636 ms] [C1  ] A kilidini aldi
+[   1636 ms] [C1  ] A tamponundan 160 tuketti (doluluk 4/5)
+[   1636 ms] [C1  ] A kilidini birakti
+[   1636 ms] [C2  ] A kilidini aldi
+[   1636 ms] [C2  ] A tamponundan 162 tuketti (doluluk 3/5)
+[   1636 ms] [C2  ] A kilidini birakti
+[   1636 ms] [P1  ] A tamponunda bekleme bitti (5.4 ms bloke kaldi)
+[   1636 ms] [P1  ] A kilidini aldi
+[   1636 ms] [P1  ] A tamponuna 164 uretti (doluluk 4/5)
+[   1636 ms] [P1  ] A kilidini birakti
+[   1636 ms] [P2  ] A tamponunda bekleme bitti (5.4 ms bloke kaldi)
+[   1636 ms] [P2  ] A kilidini aldi
+[   1636 ms] [P2  ] A tamponuna 163 uretti (doluluk 5/5)
+[   1636 ms] [P2  ] A kilidini birakti
+[   1641 ms] [P1  ] A tamponu dolu, bekliyor
+[   1642 ms] [P2  ] A tamponu dolu, bekliyor
+[   1646 ms] [C1  ] A kilidini aldi
+[   1646 ms] [C1  ] A tamponundan 161 tuketti (doluluk 4/5)
+[   1646 ms] [C1  ] A kilidini birakti
+[   1646 ms] [P1  ] A tamponunda bekleme bitti (4.9 ms bloke kaldi)
+[   1646 ms] [P1  ] A kilidini aldi
+[   1646 ms] [P1  ] A tamponuna 165 uretti (doluluk 5/5)
+[   1646 ms] [P1  ] A kilidini birakti
+[   1646 ms] [C2  ] A kilidini aldi
+[   1646 ms] [C2  ] A tamponundan 163 tuketti (doluluk 4/5)
+[   1646 ms] [C2  ] A kilidini birakti
+[   1646 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1646 ms] [P2  ] A kilidini aldi
+[   1646 ms] [P2  ] A tamponuna 164 uretti (doluluk 5/5)
+[   1646 ms] [P2  ] A kilidini birakti
+[   1651 ms] [P1  ] A tamponu dolu, bekliyor
+[   1652 ms] [P2  ] A tamponu dolu, bekliyor
+[   1656 ms] [C1  ] A kilidini aldi
+[   1656 ms] [C1  ] A tamponundan 162 tuketti (doluluk 4/5)
+[   1657 ms] [C1  ] A kilidini birakti
+[   1657 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1657 ms] [C2  ] A kilidini aldi
+[   1657 ms] [C2  ] A tamponundan 164 tuketti (doluluk 3/5)
+[   1657 ms] [C2  ] A kilidini birakti
+[   1657 ms] [P1  ] A kilidini aldi
+[   1657 ms] [P1  ] A tamponuna 166 uretti (doluluk 4/5)
+[   1657 ms] [P1  ] A kilidini birakti
+[   1657 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1657 ms] [P2  ] A kilidini aldi
+[   1657 ms] [P2  ] A tamponuna 165 uretti (doluluk 5/5)
+[   1657 ms] [P2  ] A kilidini birakti
+[   1662 ms] [P1  ] A tamponu dolu, bekliyor
+[   1662 ms] [P2  ] A tamponu dolu, bekliyor
+[   1667 ms] [C1  ] A kilidini aldi
+[   1667 ms] [C1  ] A tamponundan 163 tuketti (doluluk 4/5)
+[   1667 ms] [C1  ] A kilidini birakti
+[   1667 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1667 ms] [P1  ] A kilidini aldi
+[   1667 ms] [P1  ] A tamponuna 167 uretti (doluluk 5/5)
+[   1667 ms] [P1  ] A kilidini birakti
+[   1667 ms] [C2  ] A kilidini aldi
+[   1667 ms] [C2  ] A tamponundan 165 tuketti (doluluk 4/5)
+[   1667 ms] [C2  ] A kilidini birakti
+[   1667 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1667 ms] [P2  ] A kilidini aldi
+[   1667 ms] [P2  ] A tamponuna 166 uretti (doluluk 5/5)
+[   1667 ms] [P2  ] A kilidini birakti
+[   1672 ms] [P1  ] A tamponu dolu, bekliyor
+[   1672 ms] [P2  ] A tamponu dolu, bekliyor
+[   1678 ms] [C1  ] A kilidini aldi
+[   1678 ms] [C1  ] A tamponundan 164 tuketti (doluluk 4/5)
+[   1678 ms] [C1  ] A kilidini birakti
+[   1678 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1678 ms] [C2  ] A kilidini aldi
+[   1678 ms] [C2  ] A tamponundan 166 tuketti (doluluk 3/5)
+[   1678 ms] [C2  ] A kilidini birakti
+[   1678 ms] [P1  ] A kilidini aldi
+[   1678 ms] [P1  ] A tamponuna 168 uretti (doluluk 4/5)
+[   1678 ms] [P1  ] A kilidini birakti
+[   1678 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1678 ms] [P2  ] A kilidini aldi
+[   1678 ms] [P2  ] A tamponuna 167 uretti (doluluk 5/5)
+[   1678 ms] [P2  ] A kilidini birakti
+[   1683 ms] [P2  ] A tamponu dolu, bekliyor
+[   1683 ms] [P1  ] A tamponu dolu, bekliyor
+[   1688 ms] [C1  ] A kilidini aldi
+[   1688 ms] [C1  ] A tamponundan 165 tuketti (doluluk 4/5)
+[   1688 ms] [C1  ] A kilidini birakti
+[   1688 ms] [P2  ] A tamponunda bekleme bitti (4.9 ms bloke kaldi)
+[   1688 ms] [P2  ] A kilidini aldi
+[   1688 ms] [P2  ] A tamponuna 168 uretti (doluluk 5/5)
+[   1688 ms] [P2  ] A kilidini birakti
+[   1688 ms] [C2  ] A kilidini aldi
+[   1688 ms] [C2  ] A tamponundan 167 tuketti (doluluk 4/5)
+[   1688 ms] [C2  ] A kilidini birakti
+[   1688 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1688 ms] [P1  ] A kilidini aldi
+[   1688 ms] [P1  ] A tamponuna 169 uretti (doluluk 5/5)
+[   1688 ms] [P1  ] A kilidini birakti
+[   1693 ms] [P2  ] A tamponu dolu, bekliyor
+[   1693 ms] [P1  ] A tamponu dolu, bekliyor
+[   1698 ms] [C1  ] A kilidini aldi
+[   1698 ms] [C1  ] A tamponundan 166 tuketti (doluluk 4/5)
+[   1698 ms] [C1  ] A kilidini birakti
+[   1698 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1698 ms] [P2  ] A kilidini aldi
+[   1698 ms] [P2  ] A tamponuna 169 uretti (doluluk 5/5)
+[   1698 ms] [P2  ] A kilidini birakti
+[   1698 ms] [C2  ] A kilidini aldi
+[   1698 ms] [C2  ] A tamponundan 168 tuketti (doluluk 4/5)
+[   1698 ms] [C2  ] A kilidini birakti
+[   1698 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1698 ms] [P1  ] A kilidini aldi
+[   1698 ms] [P1  ] A tamponuna 170 uretti (doluluk 5/5)
+[   1698 ms] [P1  ] A kilidini birakti
+[   1703 ms] [P2  ] A tamponu dolu, bekliyor
+[   1703 ms] [P1  ] A tamponu dolu, bekliyor
+[   1708 ms] [C1  ] A kilidini aldi
+[   1708 ms] [C1  ] A tamponundan 167 tuketti (doluluk 4/5)
+[   1708 ms] [C1  ] A kilidini birakti
+[   1708 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1708 ms] [P2  ] A kilidini aldi
+[   1708 ms] [P2  ] A tamponuna 170 uretti (doluluk 5/5)
+[   1708 ms] [P2  ] A kilidini birakti
+[   1708 ms] [C2  ] A kilidini aldi
+[   1708 ms] [C2  ] A tamponundan 168 tuketti (doluluk 4/5)
+[   1708 ms] [C2  ] A kilidini birakti
+[   1708 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1708 ms] [P1  ] A kilidini aldi
+[   1708 ms] [P1  ] A tamponuna 171 uretti (doluluk 5/5)
+[   1708 ms] [P1  ] A kilidini birakti
+[   1713 ms] [P2  ] A tamponu dolu, bekliyor
+[   1713 ms] [P1  ] A tamponu dolu, bekliyor
+[   1718 ms] [C1  ] A kilidini aldi
+[   1718 ms] [C1  ] A tamponundan 169 tuketti (doluluk 4/5)
+[   1718 ms] [C1  ] A kilidini birakti
+[   1718 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1718 ms] [P2  ] A kilidini aldi
+[   1718 ms] [P2  ] A tamponuna 171 uretti (doluluk 5/5)
+[   1718 ms] [P2  ] A kilidini birakti
+[   1719 ms] [C2  ] A kilidini aldi
+[   1719 ms] [C2  ] A tamponundan 169 tuketti (doluluk 4/5)
+[   1719 ms] [C2  ] A kilidini birakti
+[   1719 ms] [P1  ] A tamponunda bekleme bitti (5.2 ms bloke kaldi)
+[   1719 ms] [P1  ] A kilidini aldi
+[   1719 ms] [P1  ] A tamponuna 172 uretti (doluluk 5/5)
+[   1719 ms] [P1  ] A kilidini birakti
+[   1723 ms] [P2  ] A tamponu dolu, bekliyor
+[   1724 ms] [P1  ] A tamponu dolu, bekliyor
+[   1728 ms] [C1  ] A kilidini aldi
+[   1729 ms] [C1  ] A tamponundan 170 tuketti (doluluk 4/5)
+[   1729 ms] [C1  ] A kilidini birakti
+[   1729 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1729 ms] [P2  ] A kilidini aldi
+[   1729 ms] [P2  ] A tamponuna 172 uretti (doluluk 5/5)
+[   1729 ms] [P2  ] A kilidini birakti
+[   1729 ms] [C2  ] A kilidini aldi
+[   1729 ms] [C2  ] A tamponundan 170 tuketti (doluluk 4/5)
+[   1729 ms] [C2  ] A kilidini birakti
+[   1729 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1729 ms] [P1  ] A kilidini aldi
+[   1729 ms] [P1  ] A tamponuna 173 uretti (doluluk 5/5)
+[   1729 ms] [P1  ] A kilidini birakti
+[   1734 ms] [P2  ] A tamponu dolu, bekliyor
+[   1734 ms] [P1  ] A tamponu dolu, bekliyor
+[   1739 ms] [C1  ] A kilidini aldi
+[   1739 ms] [C1  ] A tamponundan 171 tuketti (doluluk 4/5)
+[   1739 ms] [C1  ] A kilidini birakti
+[   1739 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1739 ms] [C2  ] A kilidini aldi
+[   1739 ms] [C2  ] A tamponundan 171 tuketti (doluluk 3/5)
+[   1739 ms] [C2  ] A kilidini birakti
+[   1739 ms] [P2  ] A kilidini aldi
+[   1739 ms] [P2  ] A tamponuna 173 uretti (doluluk 4/5)
+[   1739 ms] [P2  ] A kilidini birakti
+[   1739 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1739 ms] [P1  ] A kilidini aldi
+[   1739 ms] [P1  ] A tamponuna 174 uretti (doluluk 5/5)
+[   1739 ms] [P1  ] A kilidini birakti
+[   1744 ms] [P2  ] A tamponu dolu, bekliyor
+[   1744 ms] [P1  ] A tamponu dolu, bekliyor
+[   1749 ms] [C1  ] A kilidini aldi
+[   1749 ms] [C1  ] A tamponundan 172 tuketti (doluluk 4/5)
+[   1749 ms] [C1  ] A kilidini birakti
+[   1749 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1749 ms] [P2  ] A kilidini aldi
+[   1749 ms] [P2  ] A tamponuna 174 uretti (doluluk 5/5)
+[   1749 ms] [P2  ] A kilidini birakti
+[   1749 ms] [C2  ] A kilidini aldi
+[   1749 ms] [C2  ] A tamponundan 172 tuketti (doluluk 4/5)
+[   1749 ms] [C2  ] A kilidini birakti
+[   1749 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1749 ms] [P1  ] A kilidini aldi
+[   1749 ms] [P1  ] A tamponuna 175 uretti (doluluk 5/5)
+[   1749 ms] [P1  ] A kilidini birakti
+[   1754 ms] [P2  ] A tamponu dolu, bekliyor
+[   1754 ms] [P1  ] A tamponu dolu, bekliyor
+[   1759 ms] [C1  ] A kilidini aldi
+[   1759 ms] [C1  ] A tamponundan 173 tuketti (doluluk 4/5)
+[   1759 ms] [C1  ] A kilidini birakti
+[   1759 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1759 ms] [P2  ] A kilidini aldi
+[   1759 ms] [P2  ] A tamponuna 175 uretti (doluluk 5/5)
+[   1759 ms] [P2  ] A kilidini birakti
+[   1759 ms] [C2  ] A kilidini aldi
+[   1759 ms] [C2  ] A tamponundan 173 tuketti (doluluk 4/5)
+[   1759 ms] [C2  ] A kilidini birakti
+[   1759 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1759 ms] [P1  ] A kilidini aldi
+[   1759 ms] [P1  ] A tamponuna 176 uretti (doluluk 5/5)
+[   1759 ms] [P1  ] A kilidini birakti
+[   1764 ms] [P2  ] A tamponu dolu, bekliyor
+[   1764 ms] [P1  ] A tamponu dolu, bekliyor
+[   1769 ms] [C1  ] A kilidini aldi
+[   1769 ms] [C1  ] A tamponundan 174 tuketti (doluluk 4/5)
+[   1769 ms] [C1  ] A kilidini birakti
+[   1769 ms] [C2  ] A kilidini aldi
+[   1769 ms] [C2  ] A tamponundan 174 tuketti (doluluk 3/5)
+[   1769 ms] [C2  ] A kilidini birakti
+[   1770 ms] [P2  ] A tamponunda bekleme bitti (5.5 ms bloke kaldi)
+[   1770 ms] [P2  ] A kilidini aldi
+[   1770 ms] [P2  ] A tamponuna 176 uretti (doluluk 4/5)
+[   1770 ms] [P2  ] A kilidini birakti
+[   1770 ms] [P1  ] A tamponunda bekleme bitti (5.5 ms bloke kaldi)
+[   1770 ms] [P1  ] A kilidini aldi
+[   1770 ms] [P1  ] A tamponuna 177 uretti (doluluk 5/5)
+[   1770 ms] [P1  ] A kilidini birakti
+[   1775 ms] [P2  ] A tamponu dolu, bekliyor
+[   1775 ms] [P1  ] A tamponu dolu, bekliyor
+[   1780 ms] [C2  ] A kilidini aldi
+[   1780 ms] [C2  ] A tamponundan 175 tuketti (doluluk 4/5)
+[   1780 ms] [C2  ] A kilidini birakti
+[   1780 ms] [P2  ] A tamponunda bekleme bitti (4.9 ms bloke kaldi)
+[   1780 ms] [P2  ] A kilidini aldi
+[   1780 ms] [P2  ] A tamponuna 177 uretti (doluluk 5/5)
+[   1780 ms] [P2  ] A kilidini birakti
+[   1780 ms] [C1  ] A kilidini aldi
+[   1780 ms] [C1  ] A tamponundan 175 tuketti (doluluk 4/5)
+[   1780 ms] [C1  ] A kilidini birakti
+[   1780 ms] [P1  ] A tamponunda bekleme bitti (5.2 ms bloke kaldi)
+[   1780 ms] [P1  ] A kilidini aldi
+[   1780 ms] [P1  ] A tamponuna 178 uretti (doluluk 5/5)
+[   1780 ms] [P1  ] A kilidini birakti
+[   1785 ms] [P2  ] A tamponu dolu, bekliyor
+[   1785 ms] [P1  ] A tamponu dolu, bekliyor
+[   1790 ms] [C2  ] A kilidini aldi
+[   1790 ms] [C2  ] A tamponundan 176 tuketti (doluluk 4/5)
+[   1790 ms] [C2  ] A kilidini birakti
+[   1790 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1790 ms] [P2  ] A kilidini aldi
+[   1790 ms] [P2  ] A tamponuna 178 uretti (doluluk 5/5)
+[   1790 ms] [P2  ] A kilidini birakti
+[   1790 ms] [C1  ] A kilidini aldi
+[   1790 ms] [C1  ] A tamponundan 176 tuketti (doluluk 4/5)
+[   1790 ms] [C1  ] A kilidini birakti
+[   1790 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1790 ms] [P1  ] A kilidini aldi
+[   1790 ms] [P1  ] A tamponuna 179 uretti (doluluk 5/5)
+[   1790 ms] [P1  ] A kilidini birakti
+[   1795 ms] [P2  ] A tamponu dolu, bekliyor
+[   1795 ms] [P1  ] A tamponu dolu, bekliyor
+[   1800 ms] [C2  ] A kilidini aldi
+[   1800 ms] [C2  ] A tamponundan 177 tuketti (doluluk 4/5)
+[   1800 ms] [C2  ] A kilidini birakti
+[   1800 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1800 ms] [P2  ] A kilidini aldi
+[   1800 ms] [P2  ] A tamponuna 179 uretti (doluluk 5/5)
+[   1800 ms] [P2  ] A kilidini birakti
+[   1800 ms] [C1  ] A kilidini aldi
+[   1800 ms] [C1  ] A tamponundan 177 tuketti (doluluk 4/5)
+[   1800 ms] [C1  ] A kilidini birakti
+[   1800 ms] [P1  ] A tamponunda bekleme bitti (4.9 ms bloke kaldi)
+[   1800 ms] [P1  ] A kilidini aldi
+[   1800 ms] [P1  ] A tamponuna 180 uretti (doluluk 5/5)
+[   1800 ms] [P1  ] A kilidini birakti
+[   1805 ms] [P2  ] A tamponu dolu, bekliyor
+[   1805 ms] [P1  ] A tamponu dolu, bekliyor
+[   1810 ms] [C2  ] A kilidini aldi
+[   1810 ms] [C2  ] A tamponundan 178 tuketti (doluluk 4/5)
+[   1810 ms] [C2  ] A kilidini birakti
+[   1810 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1810 ms] [P2  ] A kilidini aldi
+[   1810 ms] [P2  ] A tamponuna 180 uretti (doluluk 5/5)
+[   1810 ms] [P2  ] A kilidini birakti
+[   1810 ms] [C1  ] A kilidini aldi
+[   1810 ms] [C1  ] A tamponundan 178 tuketti (doluluk 4/5)
+[   1810 ms] [C1  ] A kilidini birakti
+[   1810 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1810 ms] [P1  ] A kilidini aldi
+[   1810 ms] [P1  ] A tamponuna 181 uretti (doluluk 5/5)
+[   1810 ms] [P1  ] A kilidini birakti
+[   1815 ms] [P2  ] A tamponu dolu, bekliyor
+[   1815 ms] [P1  ] A tamponu dolu, bekliyor
+[   1820 ms] [C2  ] A kilidini aldi
+[   1820 ms] [C2  ] A tamponundan 179 tuketti (doluluk 4/5)
+[   1820 ms] [C2  ] A kilidini birakti
+[   1820 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1820 ms] [P2  ] A kilidini aldi
+[   1820 ms] [P2  ] A tamponuna 181 uretti (doluluk 5/5)
+[   1820 ms] [P2  ] A kilidini birakti
+[   1820 ms] [C1  ] A kilidini aldi
+[   1820 ms] [C1  ] A tamponundan 179 tuketti (doluluk 4/5)
+[   1820 ms] [C1  ] A kilidini birakti
+[   1820 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1820 ms] [P1  ] A kilidini aldi
+[   1820 ms] [P1  ] A tamponuna 182 uretti (doluluk 5/5)
+[   1820 ms] [P1  ] A kilidini birakti
+[   1825 ms] [P2  ] A tamponu dolu, bekliyor
+[   1825 ms] [P1  ] A tamponu dolu, bekliyor
+[   1830 ms] [C2  ] A kilidini aldi
+[   1830 ms] [C2  ] A tamponundan 180 tuketti (doluluk 4/5)
+[   1830 ms] [C2  ] A kilidini birakti
+[   1830 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1830 ms] [P2  ] A kilidini aldi
+[   1830 ms] [P2  ] A tamponuna 182 uretti (doluluk 5/5)
+[   1830 ms] [P2  ] A kilidini birakti
+[   1830 ms] [C1  ] A kilidini aldi
+[   1830 ms] [C1  ] A tamponundan 180 tuketti (doluluk 4/5)
+[   1830 ms] [C1  ] A kilidini birakti
+[   1830 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1831 ms] [P1  ] A kilidini aldi
+[   1831 ms] [P1  ] A tamponuna 183 uretti (doluluk 5/5)
+[   1831 ms] [P1  ] A kilidini birakti
+[   1835 ms] [P2  ] A tamponu dolu, bekliyor
+[   1836 ms] [P1  ] A tamponu dolu, bekliyor
+[   1840 ms] [C2  ] A kilidini aldi
+[   1840 ms] [C2  ] A tamponundan 181 tuketti (doluluk 4/5)
+[   1840 ms] [C2  ] A kilidini birakti
+[   1841 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1841 ms] [C1  ] A kilidini aldi
+[   1841 ms] [C1  ] A tamponundan 181 tuketti (doluluk 3/5)
+[   1841 ms] [C1  ] A kilidini birakti
+[   1841 ms] [P2  ] A kilidini aldi
+[   1841 ms] [P2  ] A tamponuna 183 uretti (doluluk 4/5)
+[   1841 ms] [P2  ] A kilidini birakti
+[   1841 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1841 ms] [P1  ] A kilidini aldi
+[   1841 ms] [P1  ] A tamponuna 184 uretti (doluluk 5/5)
+[   1841 ms] [P1  ] A kilidini birakti
+[   1846 ms] [P2  ] A tamponu dolu, bekliyor
+[   1846 ms] [P1  ] A tamponu dolu, bekliyor
+[   1851 ms] [C2  ] A kilidini aldi
+[   1851 ms] [C2  ] A tamponundan 182 tuketti (doluluk 4/5)
+[   1851 ms] [C2  ] A kilidini birakti
+[   1851 ms] [C1  ] A kilidini aldi
+[   1851 ms] [C1  ] A tamponundan 182 tuketti (doluluk 3/5)
+[   1851 ms] [C1  ] A kilidini birakti
+[   1851 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1851 ms] [P2  ] A kilidini aldi
+[   1851 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1851 ms] [P2  ] A tamponuna 184 uretti (doluluk 4/5)
+[   1851 ms] [P2  ] A kilidini birakti
+[   1851 ms] [P1  ] A kilidini aldi
+[   1851 ms] [P1  ] A tamponuna 185 uretti (doluluk 5/5)
+[   1851 ms] [P1  ] A kilidini birakti
+[   1856 ms] [P1  ] A tamponu dolu, bekliyor
+[   1856 ms] [P2  ] A tamponu dolu, bekliyor
+[   1861 ms] [C2  ] A kilidini aldi
+[   1861 ms] [C2  ] A tamponundan 183 tuketti (doluluk 4/5)
+[   1861 ms] [C2  ] A kilidini birakti
+[   1861 ms] [P1  ] A tamponunda bekleme bitti (4.5 ms bloke kaldi)
+[   1861 ms] [P1  ] A kilidini aldi
+[   1861 ms] [P1  ] A tamponuna 186 uretti (doluluk 5/5)
+[   1861 ms] [P1  ] A kilidini birakti
+[   1861 ms] [C1  ] A kilidini aldi
+[   1861 ms] [C1  ] A tamponundan 183 tuketti (doluluk 4/5)
+[   1861 ms] [C1  ] A kilidini birakti
+[   1861 ms] [P2  ] A tamponunda bekleme bitti (4.5 ms bloke kaldi)
+[   1861 ms] [P2  ] A kilidini aldi
+[   1861 ms] [P2  ] A tamponuna 185 uretti (doluluk 5/5)
+[   1861 ms] [P2  ] A kilidini birakti
+[   1866 ms] [P1  ] A tamponu dolu, bekliyor
+[   1866 ms] [P2  ] A tamponu dolu, bekliyor
+[   1871 ms] [C2  ] A kilidini aldi
+[   1871 ms] [C2  ] A tamponundan 184 tuketti (doluluk 4/5)
+[   1871 ms] [C2  ] A kilidini birakti
+[   1871 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1871 ms] [P1  ] A kilidini aldi
+[   1871 ms] [P1  ] A tamponuna 187 uretti (doluluk 5/5)
+[   1871 ms] [P1  ] A kilidini birakti
+[   1871 ms] [C1  ] A kilidini aldi
+[   1871 ms] [C1  ] A tamponundan 184 tuketti (doluluk 4/5)
+[   1871 ms] [C1  ] A kilidini birakti
+[   1871 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1871 ms] [P2  ] A kilidini aldi
+[   1871 ms] [P2  ] A tamponuna 186 uretti (doluluk 5/5)
+[   1871 ms] [P2  ] A kilidini birakti
+[   1876 ms] [P1  ] A tamponu dolu, bekliyor
+[   1876 ms] [P2  ] A tamponu dolu, bekliyor
+[   1881 ms] [C2  ] A kilidini aldi
+[   1881 ms] [C2  ] A tamponundan 185 tuketti (doluluk 4/5)
+[   1881 ms] [C2  ] A kilidini birakti
+[   1881 ms] [C1  ] A kilidini aldi
+[   1881 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1881 ms] [C1  ] A tamponundan 186 tuketti (doluluk 3/5)
+[   1881 ms] [C1  ] A kilidini birakti
+[   1881 ms] [P1  ] A kilidini aldi
+[   1881 ms] [P1  ] A tamponuna 188 uretti (doluluk 4/5)
+[   1881 ms] [P1  ] A kilidini birakti
+[   1881 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1881 ms] [P2  ] A kilidini aldi
+[   1881 ms] [P2  ] A tamponuna 187 uretti (doluluk 5/5)
+[   1881 ms] [P2  ] A kilidini birakti
+[   1886 ms] [P1  ] A tamponu dolu, bekliyor
+[   1886 ms] [P2  ] A tamponu dolu, bekliyor
+[   1891 ms] [C2  ] A kilidini aldi
+[   1891 ms] [C2  ] A tamponundan 185 tuketti (doluluk 4/5)
+[   1891 ms] [C2  ] A kilidini birakti
+[   1891 ms] [P1  ] A tamponunda bekleme bitti (4.9 ms bloke kaldi)
+[   1891 ms] [P1  ] A kilidini aldi
+[   1891 ms] [P1  ] A tamponuna 189 uretti (doluluk 5/5)
+[   1891 ms] [P1  ] A kilidini birakti
+[   1891 ms] [C1  ] A kilidini aldi
+[   1891 ms] [C1  ] A tamponundan 187 tuketti (doluluk 4/5)
+[   1891 ms] [C1  ] A kilidini birakti
+[   1892 ms] [P2  ] A tamponunda bekleme bitti (5.3 ms bloke kaldi)
+[   1892 ms] [P2  ] A kilidini aldi
+[   1892 ms] [P2  ] A tamponuna 188 uretti (doluluk 5/5)
+[   1892 ms] [P2  ] A kilidini birakti
+[   1896 ms] [P1  ] A tamponu dolu, bekliyor
+[   1897 ms] [P2  ] A tamponu dolu, bekliyor
+[   1901 ms] [C2  ] A kilidini aldi
+[   1901 ms] [C2  ] A tamponundan 186 tuketti (doluluk 4/5)
+[   1901 ms] [C2  ] A kilidini birakti
+[   1902 ms] [C1  ] A kilidini aldi
+[   1902 ms] [C1  ] A tamponundan 188 tuketti (doluluk 3/5)
+[   1902 ms] [C1  ] A kilidini birakti
+[   1902 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1902 ms] [P1  ] A kilidini aldi
+[   1902 ms] [P1  ] A tamponuna 190 uretti (doluluk 4/5)
+[   1902 ms] [P1  ] A kilidini birakti
+[   1902 ms] [P2  ] A tamponunda bekleme bitti (4.7 ms bloke kaldi)
+[   1902 ms] [P2  ] A kilidini aldi
+[   1902 ms] [P2  ] A tamponuna 189 uretti (doluluk 5/5)
+[   1902 ms] [P2  ] A kilidini birakti
+[   1907 ms] [P2  ] A tamponu dolu, bekliyor
+[   1907 ms] [P1  ] A tamponu dolu, bekliyor
+[   1912 ms] [C2  ] A kilidini aldi
+[   1912 ms] [C2  ] A tamponundan 187 tuketti (doluluk 4/5)
+[   1912 ms] [C2  ] A kilidini birakti
+[   1912 ms] [C1  ] A kilidini aldi
+[   1912 ms] [C1  ] A tamponundan 189 tuketti (doluluk 3/5)
+[   1912 ms] [C1  ] A kilidini birakti
+[   1912 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1912 ms] [P2  ] A kilidini aldi
+[   1912 ms] [P2  ] A tamponuna 190 uretti (doluluk 4/5)
+[   1912 ms] [P2  ] A kilidini birakti
+[   1912 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1912 ms] [P1  ] A kilidini aldi
+[   1912 ms] [P1  ] A tamponuna 191 uretti (doluluk 5/5)
+[   1912 ms] [P1  ] A kilidini birakti
+[   1917 ms] [P2  ] A tamponu dolu, bekliyor
+[   1917 ms] [P1  ] A tamponu dolu, bekliyor
+[   1922 ms] [C1  ] A kilidini aldi
+[   1922 ms] [C1  ] A tamponundan 188 tuketti (doluluk 4/5)
+[   1922 ms] [C1  ] A kilidini birakti
+[   1922 ms] [C2  ] A kilidini aldi
+[   1922 ms] [C2  ] A tamponundan 190 tuketti (doluluk 3/5)
+[   1922 ms] [C2  ] A kilidini birakti
+[   1922 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1922 ms] [P2  ] A kilidini aldi
+[   1922 ms] [P2  ] A tamponuna 191 uretti (doluluk 4/5)
+[   1922 ms] [P2  ] A kilidini birakti
+[   1922 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1922 ms] [P1  ] A kilidini aldi
+[   1922 ms] [P1  ] A tamponuna 192 uretti (doluluk 5/5)
+[   1922 ms] [P1  ] A kilidini birakti
+[   1927 ms] [P2  ] A tamponu dolu, bekliyor
+[   1927 ms] [P1  ] A tamponu dolu, bekliyor
+[   1932 ms] [C1  ] A kilidini aldi
+[   1932 ms] [C1  ] A tamponundan 189 tuketti (doluluk 4/5)
+[   1932 ms] [C1  ] A kilidini birakti
+[   1932 ms] [C2  ] A kilidini aldi
+[   1932 ms] [C2  ] A tamponundan 190 tuketti (doluluk 3/5)
+[   1932 ms] [C2  ] A kilidini birakti
+[   1932 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1932 ms] [P2  ] A kilidini aldi
+[   1932 ms] [P2  ] A tamponuna 192 uretti (doluluk 4/5)
+[   1932 ms] [P2  ] A kilidini birakti
+[   1932 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1932 ms] [P1  ] A kilidini aldi
+[   1932 ms] [P1  ] A tamponuna 193 uretti (doluluk 5/5)
+[   1932 ms] [P1  ] A kilidini birakti
+[   1937 ms] [P1  ] A tamponu dolu, bekliyor
+[   1938 ms] [P2  ] A tamponu dolu, bekliyor
+[   1942 ms] [C1  ] A kilidini aldi
+[   1942 ms] [C1  ] A tamponundan 191 tuketti (doluluk 4/5)
+[   1942 ms] [C1  ] A kilidini birakti
+[   1942 ms] [C2  ] A kilidini aldi
+[   1942 ms] [C2  ] A tamponundan 191 tuketti (doluluk 3/5)
+[   1942 ms] [C2  ] A kilidini birakti
+[   1942 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1942 ms] [P1  ] A kilidini aldi
+[   1942 ms] [P2  ] A tamponunda bekleme bitti (4.5 ms bloke kaldi)
+[   1942 ms] [P1  ] A tamponuna 194 uretti (doluluk 4/5)
+[   1942 ms] [P1  ] A kilidini birakti
+[   1942 ms] [P2  ] A kilidini aldi
+[   1942 ms] [P2  ] A tamponuna 193 uretti (doluluk 5/5)
+[   1942 ms] [P2  ] A kilidini birakti
+[   1947 ms] [P1  ] A tamponu dolu, bekliyor
+[   1947 ms] [P2  ] A tamponu dolu, bekliyor
+[   1952 ms] [C2  ] A kilidini aldi
+[   1952 ms] [C2  ] A tamponundan 192 tuketti (doluluk 4/5)
+[   1952 ms] [C2  ] A kilidini birakti
+[   1952 ms] [P1  ] A tamponunda bekleme bitti (5.2 ms bloke kaldi)
+[   1952 ms] [P1  ] A kilidini aldi
+[   1952 ms] [P1  ] A tamponuna 195 uretti (doluluk 5/5)
+[   1952 ms] [P1  ] A kilidini birakti
+[   1953 ms] [C1  ] A kilidini aldi
+[   1953 ms] [C1  ] A tamponundan 192 tuketti (doluluk 4/5)
+[   1953 ms] [C1  ] A kilidini birakti
+[   1953 ms] [P2  ] A tamponunda bekleme bitti (5.4 ms bloke kaldi)
+[   1953 ms] [P2  ] A kilidini aldi
+[   1953 ms] [P2  ] A tamponuna 194 uretti (doluluk 5/5)
+[   1953 ms] [P2  ] A kilidini birakti
+[   1958 ms] [P1  ] A tamponu dolu, bekliyor
+[   1958 ms] [P2  ] A tamponu dolu, bekliyor
+[   1963 ms] [C2  ] A kilidini aldi
+[   1963 ms] [C2  ] A tamponundan 193 tuketti (doluluk 4/5)
+[   1963 ms] [C2  ] A kilidini birakti
+[   1963 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1963 ms] [P1  ] A kilidini aldi
+[   1963 ms] [P1  ] A tamponuna 196 uretti (doluluk 5/5)
+[   1963 ms] [P1  ] A kilidini birakti
+[   1963 ms] [C1  ] A kilidini aldi
+[   1963 ms] [C1  ] A tamponundan 194 tuketti (doluluk 4/5)
+[   1963 ms] [C1  ] A kilidini birakti
+[   1963 ms] [P2  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1963 ms] [P2  ] A kilidini aldi
+[   1963 ms] [P2  ] A tamponuna 195 uretti (doluluk 5/5)
+[   1963 ms] [P2  ] A kilidini birakti
+[   1968 ms] [P1  ] A tamponu dolu, bekliyor
+[   1968 ms] [P2  ] A tamponu dolu, bekliyor
+[   1973 ms] [C2  ] A kilidini aldi
+[   1973 ms] [C2  ] A tamponundan 193 tuketti (doluluk 4/5)
+[   1973 ms] [C2  ] A kilidini birakti
+[   1973 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1973 ms] [P1  ] A kilidini aldi
+[   1973 ms] [P1  ] A tamponuna 197 uretti (doluluk 5/5)
+[   1973 ms] [P1  ] A kilidini birakti
+[   1973 ms] [C1  ] A kilidini aldi
+[   1973 ms] [C1  ] A tamponundan 195 tuketti (doluluk 4/5)
+[   1973 ms] [C1  ] A kilidini birakti
+[   1973 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1973 ms] [P2  ] A kilidini aldi
+[   1973 ms] [P2  ] A tamponuna 196 uretti (doluluk 5/5)
+[   1973 ms] [P2  ] A kilidini birakti
+[   1978 ms] [P1  ] A tamponu dolu, bekliyor
+[   1978 ms] [P2  ] A tamponu dolu, bekliyor
+[   1983 ms] [C2  ] A kilidini aldi
+[   1983 ms] [C2  ] A tamponundan 194 tuketti (doluluk 4/5)
+[   1983 ms] [C2  ] A kilidini birakti
+[   1983 ms] [P1  ] A tamponunda bekleme bitti (5.0 ms bloke kaldi)
+[   1983 ms] [P1  ] A kilidini aldi
+[   1983 ms] [P1  ] A tamponuna 198 uretti (doluluk 5/5)
+[   1983 ms] [P1  ] A kilidini birakti
+[   1983 ms] [C1  ] A kilidini aldi
+[   1983 ms] [C1  ] A tamponundan 196 tuketti (doluluk 4/5)
+[   1983 ms] [C1  ] A kilidini birakti
+[   1983 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1983 ms] [P2  ] A kilidini aldi
+[   1983 ms] [P2  ] A tamponuna 197 uretti (doluluk 5/5)
+[   1983 ms] [P2  ] A kilidini birakti
+[   1988 ms] [P1  ] A tamponu dolu, bekliyor
+[   1988 ms] [P2  ] A tamponu dolu, bekliyor
+[   1993 ms] [C2  ] A kilidini aldi
+[   1993 ms] [C2  ] A tamponundan 195 tuketti (doluluk 4/5)
+[   1993 ms] [C2  ] A kilidini birakti
+[   1993 ms] [P1  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1993 ms] [C1  ] A kilidini aldi
+[   1993 ms] [C1  ] A tamponundan 197 tuketti (doluluk 3/5)
+[   1993 ms] [C1  ] A kilidini birakti
+[   1993 ms] [P1  ] A kilidini aldi
+[   1993 ms] [P1  ] A tamponuna 199 uretti (doluluk 4/5)
+[   1993 ms] [P1  ] A kilidini birakti
+[   1993 ms] [P2  ] A tamponunda bekleme bitti (5.1 ms bloke kaldi)
+[   1993 ms] [P2  ] A kilidini aldi
+[   1993 ms] [P2  ] A tamponuna 198 uretti (doluluk 5/5)
+[   1993 ms] [P2  ] A kilidini birakti
+[   1998 ms] [P1  ] A tamponu dolu, bekliyor
+[   1999 ms] [P2  ] A tamponu dolu, bekliyor
+[   2000 ms] [SYS ] A tamponu durduruluyor
+
+Uretilen: 399, Tuketilen: 394, Tamponda kalan: 5
+TEST BASARILI
