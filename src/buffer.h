@@ -1,3 +1,10 @@
+/*
+ * buffer.h
+ * Sınırlı tampon (bounded buffer) arayüzü.
+ * Üretici ve tüketici iş parçacıkları veriyi bu tampon üzerinden paylaşır.
+ * Sorumlu: Kişi 1
+ */
+
 #ifndef BUFFER_H
 #define BUFFER_H
 
