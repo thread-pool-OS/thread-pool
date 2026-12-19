@@ -1,10 +1,10 @@
 A[5]
 B[5]
 t:60
+P1>A
 P2>A
-A>nC1>B
+A>C1>B
 A>C2>B
-B>C3>A
 B>C3>A
 B>C4>A
 B>C5>A
