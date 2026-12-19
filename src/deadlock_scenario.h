@@ -21,20 +21,22 @@
 #define SCENARIO_STOPPED    (-1)  /* Program kapanıyor: thread döngüden çıkmalı */
 #define SCENARIO_IDLE         0   /* İki kilit alındı ama aktarılacak eleman / boş yer yoktu */
 #define SCENARIO_MOVED        1   /* Bir eleman girişten çıkışa aktarıldı */
-#define SCENARIO_TIMEOUT      2   /* İkinci kilit zaman aşımına uğradı: kilitlenme
-                                     yaşandı, thread geri çekildi (kilidini bıraktı) */
+#define SCENARIO_TIMEOUT      2   /* Kilitlenme yaşandı ve thread geri çekildi
+                                     (kilidini bıraktı): izleyici onu kurban seçti
+                                     ya da ikinci kilit zaman aşımına uğradı */
 
-/* İkinci kilit için beklenecek en uzun süre (ms). Kilitlenme olursa izleyici
- * bu süre içinde döngüyü görüp loglar, sonra thread geri çekilir. */
+/* İkinci kilit için beklenecek en uzun süre (ms). Normalde izleyici kilitlenmeyi
+ * bu süreden çok önce görüp bir kurban seçer; bu süre yalnızca güvenlik ağıdır. */
 #define SCENARIO_LOCK_TIMEOUT_MS  2000
 
 /*
  * Bir aktarım adımı yapar:
- *   1) ilk (giriş) tamponun kilidini alır,
+ *   1) ilk (giriş) tamponun kilidini beklemeden almayı dener (doluysa adım boş geçer),
  *   2) kilitlenme ihtimalini artırmak için kısa süre bekler,
  *   3) ikinci (çıkış) tamponun kilidini zaman aşımlı ister,
  *   4) ikisi de alınırsa girişten bir elemanı çıkışa aktarır,
- *   5) zaman aşımı olursa elindeki kilidi bırakıp rastgele kısa süre bekler.
+ *   5) izleyici kurban seçerse ya da süre dolarsa elindeki kilidi bırakıp
+ *      rastgele kısa süre bekler (geri çekilme).
  *
  * ilk     : elemanın okunacağı tampon (A>C1>B için A, B>C3>A için B)
  * ikinci  : elemanın yazılacağı tampon (A>C1>B için B, B>C3>A için A)
