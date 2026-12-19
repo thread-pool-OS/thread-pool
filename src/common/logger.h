@@ -2,7 +2,7 @@
  * logger.h
  * Thread-safe (iş parçacığı güvenli) loglama arayüzü.
  * Her satır zaman damgası ve thread kimliği ile yazılır.
- * Sorumlu: Kişi 1
+ * Sorumlu: Üye 1 (Rüveyda)
  */
 
 #ifndef LOGGER_H

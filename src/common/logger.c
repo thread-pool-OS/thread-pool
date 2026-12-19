@@ -5,7 +5,7 @@
  * birbirine karışmaması için tüm yazma işlemleri tek bir mutex ile korunur.
  * Her satır, programın başlangıcından itibaren geçen süre (ms) ve
  * olayı oluşturan thread'in kimliği ile yazılır.
- * Sorumlu: Kişi 1
+ * Sorumlu: Üye 1 (Rüveyda)
  */
 #include "logger.h"
 
