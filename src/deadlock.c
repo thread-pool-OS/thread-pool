@@ -23,6 +23,13 @@
  *          (Semafor beklemesinin sahibi olmadığı için grafta kenar oluşmaz;
  *           Deney 5'teki döngüsel bağımlılık bu kuralla yakalanır.)
  *
+ *   4) KURTARMA (kurban seçimi)
+ *      Kilitlenme bulununca döngüdeki thread'lerden biri "kurban" seçilir
+ *      (beklemeye en son başlayan). Kurbana geri çekilme isteği gönderilir;
+ *      kurban elindeki kilidi bırakınca döngü kırılır ve diğer thread işini
+ *      tamamlar. Sadece tek thread geri çekildiği için sistem ilerlemeye devam
+ *      eder. (İki thread aynı anda geri çekilseydi hiçbiri aktarım yapamazdı.)
+ *
  * Kilit sırası notu: Tablo mutex'i "yaprak" kilittir; tutulurken başka hiçbir
  * kilit alınmaz ve log yazılmaz. İzleyici önce kopyayı alır, mutex'i bırakır,
  * analiz ve loglamayı kopya üzerinde yapar. Böylece izleyicinin kendisi
@@ -63,6 +70,7 @@ typedef struct {
     int    holds[DL_RESOURCE_COUNT];    /* holds[r] = 1 ise r kaynağını tutuyor */
     int    waiting_for;                 /* Beklediği kaynağın indeksi, yoksa DL_NONE */
     double wait_start_ms;               /* Beklemeye başladığı an (monotonik ms) */
+    int    abort_requested;             /* 1: izleyici bu thread'i kurban seçti */
 } ThreadEntry;
 
 /* İzleyicinin üzerinde çalıştığı, tablonun bir anlık kopyası */
@@ -89,6 +97,7 @@ static int deadlock_count   = 0;   /* Tespit edilen döngüsel bekleme sayısı 
 static int stall_count      = 0;   /* "Sistem ilerlemiyor" durumu sayısı */
 static int blocked_count    = 0;   /* Bloke thread raporu sayısı */
 static int contention_count = 0;   /* Kaynak çekişmesi raporu sayısı */
+static int victim_count     = 0;   /* Kurtarma için seçilen kurban sayısı */
 
 /* ---------------- İzleyici thread durumu ---------------- */
 
@@ -194,8 +203,10 @@ void deadlock_on_acquire(const char *thread_id, char resource)
     if (i != DL_NONE) {
         table_owner[r] = i;                    /* Kaynağın yeni sahibi bu thread */
         table_threads[i].holds[r] = 1;
-        if (table_threads[i].waiting_for == r) /* Beklemesi sona erdi */
-            table_threads[i].waiting_for = DL_NONE;
+        if (table_threads[i].waiting_for == r) { /* Beklemesi sona erdi */
+            table_threads[i].waiting_for     = DL_NONE;
+            table_threads[i].abort_requested = 0;  /* Kilidi aldı: geri çekilmeye gerek yok */
+        }
     }
     pthread_mutex_unlock(&table_mutex);
 }
@@ -226,6 +237,31 @@ void deadlock_on_timeout(const char *thread_id, char resource)
     int i = find_or_add_thread(thread_id);
     if (i != DL_NONE && table_threads[i].waiting_for == r)
         table_threads[i].waiting_for = DL_NONE;   /* Beklemekten vazgeçti */
+    pthread_mutex_unlock(&table_mutex);
+}
+
+int deadlock_should_abort(const char *thread_id)
+{
+    if (thread_id == NULL)
+        return 0;
+
+    pthread_mutex_lock(&table_mutex);
+    int requested = 0;
+    int i = find_or_add_thread(thread_id);
+    if (i != DL_NONE) {
+        requested = table_threads[i].abort_requested;
+        table_threads[i].abort_requested = 0;    /* İstek okundu, temizle */
+    }
+    pthread_mutex_unlock(&table_mutex);
+    return requested;
+}
+
+/* İzleyicinin seçtiği kurbana geri çekilme isteği bırakır */
+static void request_abort(int index)
+{
+    pthread_mutex_lock(&table_mutex);
+    if (index >= 0 && index < table_count)
+        table_threads[index].abort_requested = 1;
     pthread_mutex_unlock(&table_mutex);
 }
 
@@ -387,6 +423,25 @@ static void check_circular_wait(const Snapshot *s)
                   t->id, resource_name(t->waiting_for), wait_duration(s, cycle[k]),
                   resource_name(t->waiting_for), next->id);
     }
+
+    /* Kurtarma: beklemeye en son başlayan thread kurban seçilir. En az süredir
+     * bekleyen o olduğu için geri çekilmesi en az kayıplı olandır. */
+    int victim = cycle[0];
+    for (int k = 1; k < len; k++)
+        if (s->threads[cycle[k]].wait_start_ms > s->threads[victim].wait_start_ms)
+            victim = cycle[k];
+
+    char held[DL_RESOURCE_COUNT * 2 + 1] = "";
+    size_t hp = 0;
+    for (int r = 0; r < DL_RESOURCE_COUNT; r++)
+        if (s->threads[victim].holds[r] && hp + 1 < sizeof(held))
+            held[hp++] = resource_name(r);
+    held[hp] = '\0';
+
+    request_abort(victim);
+    __atomic_add_fetch(&victim_count, 1, __ATOMIC_SEQ_CST);
+    log_event("DLK", "KURTARMA: kurban %s secildi, elindeki kilidi (%s) birakmasi istendi",
+              s->threads[victim].id, hp > 0 ? held : "-");
 }
 
 /* (2) Bloke thread: BLOCKED_LIMIT_MS'den uzun bekleyenleri her bekleme için bir kez raporla */
@@ -530,10 +585,11 @@ void deadlock_monitor_stop(void)
     pthread_join(monitor_tid, NULL);       /* İzleyicinin bitmesini bekle */
     monitor_started = 0;
 
-    log_event("DLK", "Kilitlenme izleyicisi durdu (kilitlenme: %d, ilerlememe: %d, "
+    log_event("DLK", "Kilitlenme izleyicisi durdu (kilitlenme: %d, kurban: %d, ilerlememe: %d, "
                      "bloke raporu: %d, cekisme raporu: %d)",
-              deadlock_get_count(), deadlock_get_stall_count(),
-              deadlock_get_blocked_count(), deadlock_get_contention_count());
+              deadlock_get_count(), __atomic_load_n(&victim_count, __ATOMIC_SEQ_CST),
+              deadlock_get_stall_count(), deadlock_get_blocked_count(),
+              deadlock_get_contention_count());
 }
 
 int deadlock_get_count(void)

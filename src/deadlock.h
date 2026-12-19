@@ -28,6 +28,11 @@ void deadlock_on_release(const char *thread_id, char resource);
  * Deney 3'teki zaman aşımlı kilit alma (deadlock_scenario.c) bunu kullanır. */
 void deadlock_on_timeout(const char *thread_id, char resource);
 
+/* İzleyici bu thread'i kilitlenmeyi çözmek için "kurban" seçtiyse 1 döner
+ * (ve isteği temizler). Kurban, elindeki kilidi bırakıp geri çekilmelidir.
+ * Deney 3'teki kilit bekleme döngüsü (deadlock_scenario.c) bunu kullanır. */
+int deadlock_should_abort(const char *thread_id);
+
 /* ---------------- main.c'nin çağıracağı fonksiyonlar ---------------- */
 
 /* İzleyici thread'ini başlatır. main.c, thread'ler oluşturulmadan önce çağırır. */
