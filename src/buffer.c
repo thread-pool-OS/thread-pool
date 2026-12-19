@@ -158,8 +158,12 @@ int buffer_put(BoundedBuffer *b, int item, const char *thread_id)
     double block_ms;
 
     /* 1) Boş yer olmasını bekle (tampon doluysa burada bloke olunur) */
-    if (wait_semaphore(b, &b->empty, thread_id, "dolu", &block_ms) != 0)
+        if (wait_semaphore(b, &b->empty, thread_id, "dolu", &block_ms) != 0) {
+        /* Program kapanırken beklerken çıkıldı: bu bekleme süresi de
+         * metriklere yazılmalı, yoksa uzun bloke süreleri kaybolur. */
+        metrics_record_block(thread_id, block_ms);
         return -1;
+    }
     metrics_record_block(thread_id, block_ms);
 
     /* 2) Kritik bölge: elemanı ekle */
@@ -182,8 +186,12 @@ int buffer_get(BoundedBuffer *b, int *item, const char *thread_id)
     double block_ms;
 
     /* 1) Veri olmasını bekle (tampon boşsa burada bloke olunur) */
-    if (wait_semaphore(b, &b->full, thread_id, "bos", &block_ms) != 0)
+        if (wait_semaphore(b, &b->empty, thread_id, "dolu", &block_ms) != 0) {
+        /* Program kapanırken beklerken çıkıldı: bu bekleme süresi de
+         * metriklere yazılmalı, yoksa uzun bloke süreleri kaybolur. */
+        metrics_record_block(thread_id, block_ms);
         return -1;
+    }
     metrics_record_block(thread_id, block_ms);
 
     /* 2) Kritik bölge: elemanı çıkar (tampondan silinir) */
