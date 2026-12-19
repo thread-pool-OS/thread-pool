@@ -1,8 +1,6 @@
 /*
- * main.c
- * GEÇİCİ DOSYA: buffer modülünü test etmek için.
- * 2 üretici + 2 tüketici, A[5] tamponu, 2 saniye çalışır.
- * Asıl main fonksiyonunu Kişi 2 yazacak.
+ * buffer_test.c
+ * buffer modülünün bağımsız birim testi
  */
 #include <stdio.h>
 #include <pthread.h>

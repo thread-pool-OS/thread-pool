@@ -12,7 +12,7 @@
  *   Tersi yapılırsa (kilit tutulurken semaforda beklenirse) diğer thread'ler
  *   kilidi alamaz ve sistem kilitlenir.
  *
- * Sorumlu: Kişi 1
+ * Sorumlu: Üye 1 (Rüveyda)
  */
 #include "buffer.h"
 #include "logger.h"
