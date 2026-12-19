@@ -8,11 +8,44 @@
 
 ---
 
-## a) [Bölüm başlığı]
+## a) Giriş
 
-*Hazırlayan: ...*
+*Hazırlayan: Rüveyda Arslan (Üye 1)*
 
-> Bu bölüm henüz eklenmedi.
+Görev kuyrukları, veri hatları (data pipeline), iş sıralayıcılar ve paylaşılan kaynak yöneticileri gibi pek çok gerçek sistem, aynı anda çalışan birden fazla iş parçacığının (thread) ortak bir veri alanı üzerinden haberleşmesine dayanır. Bu yapıların ortak modeli **üretici–tüketici problemidir**: üreticiler veri üretip sınırlı boyuttaki bir tampona koyar, tüketiciler de bu tampondan veri alıp işler.
+
+Tamponun sınırlı olması ve birden fazla thread'in ona aynı anda erişmesi üç temel sorunu beraberinde getirir:
+
+- **Tampon doluyken** üretici, yer açılana kadar beklemelidir.
+- **Tampon boşken** tüketici, veri gelene kadar beklemelidir.
+- **Aynı anda erişimde** iki thread aynı yuvaya yazabilir ya da eleman sayacını yanlış güncelleyebilir (yarış durumu, *race condition*). Sonuç veri kaybı, bozuk veri ya da tutarsız sayaçtır.
+
+Bu sorunlar yanlış çözüldüğünde ikinci bir tehlike ortaya çıkar: thread'lerin birbirinin tuttuğu kaynağı sonsuza kadar beklediği **kilitlenme (deadlock)**.
+
+### Projenin amacı
+
+Bu projede C dili ve POSIX thread kütüphanesi (pthread) kullanılarak çok iş parçacıklı bir üretici–tüketici sistemi tasarlandı ve gerçekleştirildi. Sistemin temel özellikleri şunlardır:
+
+- Thread'lerin sayısı, türü, çalışma periyotları ve tampon boyutları bir **yapılandırma dosyasından** okunur. Böylece kod değiştirilmeden farklı senaryolar çalıştırılabilir.
+- İki paylaşılan sınırlı tampon (A ve B) vardır. Üreticiler, tüketiciler ve bir tampondan alıp diğerine aktaran **aktarıcı** thread'ler bu tamponlar üzerinde eşzamanlı çalışır.
+- Karşılıklı dışlama ve bekleme **mutex ve semaforlarla** sağlanır.
+- Ayrı bir izleyici thread, **bekleme grafiği (wait-for graph)** üzerinden kilitlenmeleri tespit eder ve çözer.
+- Üretim, tüketim, kilit alma/bırakma ve kilitlenme olayları zaman damgalı olarak **loglanır**; verim, bekleme süreleri, bloke olma süreleri, kilitlenme sıklığı ve CPU kullanımı **ölçülür**.
+- Sistem, şartnamede tanımlanan beş deney altında 60'ar saniye çalıştırılarak analiz edildi.
+
+### Sistemin bileşenleri ve görev dağılımı
+
+| Bileşen | Görevi | Hazırlayan |
+| --- | --- | --- |
+| Sınırlı tampon ve senkronizasyon | Dairesel tampon; ekleme, çıkarma, dolu/boş kontrolü; mutex ve semaforlar | Rüveyda (Üye 1) |
+| Loglama modülü | Thread-safe, zaman damgalı olay kaydı | Rüveyda (Üye 1) |
+| Derleme altyapısı | Makefile, depo ve dizin yapısı | Rüveyda (Üye 1) |
+| Yapılandırma ayrıştırıcısı | Yapılandırma dosyasını okuma ve doğrulama | Elif (Üye 2) |
+| Üretici, tüketici, aktarıcı thread'ler ve ana program | Thread'lerin oluşturulması, çalıştırılması ve kapatılması | Elif (Üye 2) |
+| Kilitlenme izleyicisi ve senaryosu | Bekleme grafiği, döngü tespiti, kurtarma; Deney 3 senaryosu | Rümeysa (Üye 3) |
+| Performans metrikleri | Verim, bekleme, bloke süresi, CPU ölçümü ve özet tablo | Rümeysa (Üye 3) |
+
+Raporun devamında önce sistemin genel tasarımı (b), ardından thread'lerin nasıl senkronize edildiği (c) ve kilitlenmelerin nasıl tespit edildiği (d) anlatılmaktadır. Daha sonra deneyler (e) ve performans sonuçları (f) sunulmakta, son bölümde (g) elde edilen sonuçlar değerlendirilmektedir.
 
 ---
 
@@ -24,11 +57,70 @@
 
 ---
 
-## c) [Bölüm başlığı]
+## c) Senkronizasyon tasarımı
 
-*Hazırlayan: ...*
+*Hazırlayan: Rüveyda Arslan (Üye 1)*
 
-> Bu bölüm henüz eklenmedi.
+### Korunması gereken ortak durum
+
+Her sınırlı tampon; elemanların tutulduğu bir dizi, bir sonraki okunacak yuvayı gösteren **baş** göstergesi, bir sonraki yazılacak yuvayı gösteren **son** göstergesi ve tampondaki **eleman sayısından** oluşur. Tampon dairesel (circular) çalışır: göstergeler dizinin sonuna gelince başa döner.
+
+Bu dört değer birlikte tutarlı olmalıdır. Örneğin iki üretici aynı anda ekleme yaparsa ikisi de aynı "son" yuvasını okuyup aynı yere yazabilir. Bu durumda bir eleman kaybolur, sayaç ise iki kez artarak gerçekte olmayan bir elemanı gösterir. Bu nedenle tampon üzerindeki her ekleme ve çıkarma işlemi bir **kritik bölge** olarak ele alınmıştır.
+
+### Kullanılan senkronizasyon araçları
+
+| Araç | Adet | Başlangıç değeri | Görevi |
+| --- | --- | --- | --- |
+| Mutex | Her tampon için 1 | Açık | Ekleme ve çıkarma kritik bölgesine aynı anda yalnızca bir thread'in girmesini sağlar (karşılıklı dışlama). |
+| *Boş yer* semaforu | Her tampon için 1 | Tampon kapasitesi | Tampondaki boş yuva sayısını tutar. Boş yer yoksa üretici burada bekler. |
+| *Dolu yer* semaforu | Her tampon için 1 | 0 | Tampondaki dolu yuva sayısını tutar. Veri yoksa tüketici burada bekler. |
+| Log mutex'i | 1 | Açık | Aynı anda log yazan thread'lerin satırlarının birbirine karışmasını önler. |
+| Atomik çalışma bayrakları | Sistem ve her tampon için | Çalışıyor | Çalışma süresi dolduğunda tüm thread'lere "dur" bilgisini güvenli şekilde iletir. |
+
+Mutex, "aynı anda tek thread" kuralını uygular. Semaforlar ise "ne zaman beklenmeli" sorusunu yanıtlar. İkisi birlikte kullanıldığında hem tutarlılık hem de doğru bekleme sağlanır. Kilitlenme izleyicisinin kaynak tablosu ve metrik sayaçları da aynı ilkeyle kendi mutex'leri ya da atomik işlemlerle korunur (ayrıntılar d ve f bölümlerinde).
+
+### Ekleme ve çıkarma akışı
+
+| Adım | Üretici (ekleme) | Tüketici (çıkarma) |
+| --- | --- | --- |
+| 1 | *Boş yer* semaforunu azaltır. Tampon doluysa burada bekler. | *Dolu yer* semaforunu azaltır. Tampon boşsa burada bekler. |
+| 2 | Tamponun mutex'ini alır. *(kritik bölge başlar)* | Tamponun mutex'ini alır. *(kritik bölge başlar)* |
+| 3 | Elemanı "son" yuvasına yazar, göstergeyi dairesel olarak ilerletir, sayacı bir artırır. | Elemanı "baş" yuvasından okur, göstergeyi dairesel olarak ilerletir, sayacı bir azaltır. Eleman tampondan silinmiş olur. |
+| 4 | Mutex'i bırakır. *(kritik bölge biter)* | Mutex'i bırakır. *(kritik bölge biter)* |
+| 5 | *Dolu yer* semaforunu artırarak bekleyen bir tüketiciyi uyandırır. | *Boş yer* semaforunu artırarak bekleyen bir üreticiyi uyandırır. |
+
+Aktarıcı thread'ler (örneğin B'den alıp A'ya yazan) bu iki akışı art arda uygular: önce giriş tamponundan çıkarma, ardından hesaplama süresi kadar bekleme, sonra çıkış tamponuna ekleme. İki işlem arasında hiçbir kilit tutulmaz. Böylece normal çalışmada bir thread aynı anda en fazla bir kilide sahip olur.
+
+### Sıralama kuralı: önce semafor, sonra mutex
+
+Tasarımın en kritik kararı, semafor beklemesinin **mutex alınmadan önce** yapılmasıdır. Sıra tersine çevrilirse, yani bir üretici önce mutex'i alıp ardından tampon dolu olduğu için semaforda beklerse, mutex'i elinde tutarak uyumuş olur. Tampona yer açabilecek tek thread olan tüketici de aynı mutex'i alamadığı için sonsuza kadar bekler. Böylece sistem kendi kendine kilitlenir. Bizim tasarımımızda bir thread, bekleyebileceği tek nokta olan semaforda hiçbir kilit tutmaz. Mutex ise yalnızca birkaç işlemlik kısa kritik bölge boyunca tutulur.
+
+Deney 3'te ise kilitlenme bilerek oluşturulmuştur: aktarıcılar bir tamponun kilidini elinde tutarken diğer tamponun kilidini bekler ve iki aktarıcı grubu A ile B kilitlerini zıt sırada alır. Bunun için tamponun kilit alma ve bırakma işlemleri, loglama ve kilitlenme izleyicisine bildirim dahil, ayrı birer işlem olarak dışarıya açılmıştır (ayrıntılar d bölümünde).
+
+### Bekleme süresinin ölçülmesi
+
+Bir thread semaforu önce beklemeden almayı dener. Başarılı olursa bekleme süresi sıfır kabul edilir. Başarısız olursa thread "bloke" duruma geçer: bu durum loglanır, kilitlenme izleyicisine bildirilir ve beklemenin başladığı an kaydedilir. Semafor alındığında geçen süre hesaplanarak metrik modülüne iletilir. Performans bölümündeki ortalama bekleme ve thread bloke olma süreleri bu ölçümlerden gelir.
+
+### Programın güvenli şekilde kapanması
+
+Sabit süreli bir sistemde önemli bir sorun, süre dolduğunda semaforda bekleyen thread'lerin hiç uyanmamasıdır. Örneğin boş tamponda bekleyen bir tüketiciye artık hiç veri gelmeyecektir. Bu nedenle semafor beklemesi tek seferlik sonsuz bir bekleme olarak değil, **100 ms'lik zaman aşımlı dilimler** halinde yapılır. Her dilimin sonunda tamponun hâlâ aktif olup olmadığına bakılır.
+
+Çalışma süresi (yapılandırmadaki *t* değeri) dolduğunda ana program önce sistem çalışma bayrağını, ardından her tamponun aktiflik bayrağını kapatır. Bekleyen thread'ler en geç 100 ms içinde bunu fark eder, "program kapanıyor" sonucuyla döngülerinden çıkar ve ana program hepsini bekleyerek kaynakları serbest bırakır. Bayraklar atomik işlemlerle okunup yazıldığı için bu bilgi tüm thread'lere tutarlı şekilde ulaşır. Kapanış sırasında yarıda kalan beklemelerin süresi de metriklere eklenir. Böylece uzun süre bloke kalan thread'lerin bekleme süreleri kaybolmaz.
+
+### Loglama ve izlenebilirlik
+
+Loglama modülü de küçük bir kritik bölge örneğidir: tüm thread'ler aynı ekrana ve aynı dosyaya yazar. Bu nedenle her log satırı tek bir mutex altında, zaman damgası ve thread kimliğiyle birlikte bütün halinde yazılır, ardından çıktı hemen diske aktarılır. Program beklenmedik şekilde takılsa bile son olaylar kaybolmaz.
+
+Şartnamede istenen tüm olaylar loglanır: üretim ve tüketim (değer ve tampon doluluğuyla birlikte), kilit alma ve bırakma, beklemeye girme ve beklemeden çıkma (bloke süresiyle birlikte) ile kilitlenmeler. Bu sayede bir thread'in tamponu ne zaman kilitlediği, ne kadar beklediği ve kimin onu uyandırdığı log üzerinden adım adım izlenebilir.
+
+### Senkronizasyon doğruluğunun gösterilmesi
+
+Doğruluk iki düzeyde kontrol edildi:
+
+1. **Birim testi.** Sınırlı tampon, diğer modüllerden bağımsız olarak 2 üretici (5 ms), 2 tüketici (10 ms) ve 5 elemanlık bir tamponla 2 saniye çalıştırıldı. Üreticiler tüketicilerden iki kat hızlı olduğu için tampon sürekli doldu ve üreticiler beklemek zorunda kaldı. Sonuçta 399 eleman üretildi, 394 eleman tüketildi ve tamponda 5 eleman kaldı (399 = 394 + 5). Hiçbir eleman kaybolmadı ya da iki kez sayılmadı. Logda her "kilidi aldı" satırını aynı thread'in "kilidi bıraktı" satırının izlediği, araya başka bir thread'in girmediği görüldü. Dolu tamponda bekleyen üreticilerin, bir tüketim gerçekleştikten yaklaşık 5 ms sonra uyandığı da görüldü.
+2. **Deney logları.** Beş deneyin çıktılarında toplam yaklaşık 149 000 ekleme ve çıkarma kaydı incelendi. Hiçbir kayıtta tampon doluluğu sıfırın altına düşmedi ya da tampon kapasitesini aşmadı. Deney 1'de üretilen ve tüketilen eleman sayısı birebir eşit çıktı (11 740). Deney 2'de 58 959 eleman üretildi, 58 955'i tüketildi ve aradaki 4 eleman program sonunda tamponda kaldı.
+
+Geliştirme sırasında logların değeri somut olarak da görüldü. Bir ara sürümde tüketicinin yanlışlıkla "dolu yer" yerine "boş yer" semaforunu beklediği bir hata oluştu. Bu hata, logda tampon doluluğunun eksi değere düşmesi ve tüketicilerin "tampon dolu, bekliyor" mesajı vermesiyle hemen fark edildi ve düzeltildi. Yalnızca üretilen ve tüketilen toplamlara bakan bir test bu hatayı yakalayamamıştı. Bu deneyim, senkronizasyon doğruluğunun yalnızca sonuç sayılarıyla değil, ara durumların da izlenmesiyle gösterilmesi gerektiğini ortaya koydu.
 
 ---
 
@@ -174,8 +266,23 @@ CPU kullanımı tüm deneylerde en fazla %10 oldu, çünkü thread'ler zamanlar�
 
 ---
 
-## g) [Bölüm başlığı]
+## g) Sonuç
 
-*Hazırlayan: ...*
+*Hazırlayan: Rüveyda Arslan (Üye 1)*
 
-> Bu bölüm henüz eklenmedi.
+Bu projede C ve POSIX thread'leri kullanılarak, yapılandırma dosyasıyla tanımlanan üretici, tüketici ve aktarıcı thread'lerin iki sınırlı tampon üzerinde eşzamanlı çalıştığı bir sistem geliştirildi. Şartnamede istenen bileşenlerin tamamı gerçekleştirildi: sınırlı tampon, mutex ve semaforlarla senkronizasyon, yapılandırma ayrıştırıcısı, zaman damgalı loglama, bekleme grafiğine dayalı kilitlenme tespiti ve performans ölçümü. Proje Makefile ile uyarısız derlenmekte ve beş deneyin tamamı 60'ar saniye boyunca sorunsuz çalışıp düzgün şekilde sonlanmaktadır.
+
+Deneylerden elde edilen başlıca sonuçlar şunlardır:
+
+- **Doğru senkronizasyon yükle birlikte ölçeklenir.** Normal yükte thread sayısı beş katına çıktığında verim de yaklaşık beş kat arttı ve teorik sınıra çok yaklaştı. Thread'lerin bekleme süreleri ise ihmal edilebilir düzeyde kaldı. Kritik bölgenin kısa tutulması ve beklemelerin semaforlarda kilit tutulmadan yapılması bu sonucun temel nedenidir.
+- **Sistemin hızı en yavaş aşamayla sınırlıdır.** Darboğaz deneyinde tüketici sayısı fazla olmasına rağmen verim, yavaş üreticilerin hızını aşamadı ve tüketiciler zamanlarının büyük bölümünü boş tamponu bekleyerek geçirdi. Kaynak eklemek, darboğaz olmayan aşamada verimi artırmaz.
+- **Kilit alma sırası hayati önem taşır.** Kilitlerin zıt sırada alındığı Deney 3'te kilitlenmeler sürekli tekrarlandı ve verim dramatik biçimde düştü. Tespit ve kurtarma mekanizması sayesinde sistem tamamen durmadı. Ancak kilitlenmeyi sonradan çözmek, ortaya çıkmasını engellemekten çok daha pahalıdır.
+- **Döngüsel bağımlılık her zaman kilitlenme demek değildir.** Deney 5'te veri A ve B tamponları arasında döngü halinde dolaştığı halde kilitlenme oluşmadı. Bunun nedeni, döngüden veri çeken tüketicilerin tamponların aynı anda dolmasını engellemesiydi. Bekleme ve kaynak çekişmesi ise belirgin şekilde arttı.
+
+Proje süresince edinilen en önemli deneyim, eşzamanlı programlarda hataların sonuç sayılarına her zaman yansımadığıdır. Ayrıntılı ve zaman damgalı loglar, hem hataların bulunmasında hem de sistemin davranışının açıklanmasında vazgeçilmez oldu.
+
+Sistem şu yönlerde geliştirilebilir:
+
+- Kilitlenmeyi tespit edip çözmek yerine, tüm thread'lerin kilitleri **sabit bir genel sırada** almasıyla kilitlenme baştan önlenebilir.
+- Zaman aşımlı dilimlerle bekleme yerine **koşul değişkenleri** kullanılarak kapanış sırasında bekleyen thread'ler doğrudan uyandırılabilir.
+- Thread sayısı çalışma sırasında yüke göre **dinamik olarak** artırılıp azaltılabilir.
