@@ -1,0 +1,30 @@
+[  60111 ms] [MET ] ===== PERFORMANS OZETI =====
+[  60111 ms] [MET ] Calisma suresi        : 60.1 sn
+[  60111 ms] [MET ] Toplam uretim         : 4612
+[  60111 ms] [MET ] Toplam tuketim        : 4612
+[  60111 ms] [MET ] Verim (throughput)    : 76.7 oge/sn
+[  60111 ms] [MET ] Ortalama bekleme      : 59.76 ms (tum 9232 islem)
+[  60111 ms] [MET ] Ortalama bloke suresi : 122.36 ms (bloke kalinan 4509 islem)
+[  60111 ms] [MET ] En uzun bloke         : 1297.8 ms
+[  60111 ms] [MET ] Kilitlenme sayisi     : 0
+[  60111 ms] [MET ] Kilitlenme sikligi    : 0.00 /dk
+[  60111 ms] [MET ] Sistem ilerlemedi     : 0 kez
+[  60111 ms] [MET ] Bloke thread raporu   : 2
+[  60111 ms] [MET ] Kaynak cekismesi      : 1 kez
+[  60111 ms] [MET ] CPU kullanimi         : %4.9 (CPU 2.96 sn / gercek 60.1 sn)
+[  60111 ms] [MET ] Thread   Uretim  Tuketim   Bloke#  Top.bloke(ms)    Ort(ms)   Maks(ms)
+[  60111 ms] [MET ] P1         1153        0        0            0.0       0.00        0.0
+[  60111 ms] [MET ] P2         1153        0        0            0.0       0.00        0.0
+[  60111 ms] [MET ] P3         1153        0        0            0.0       0.00        0.0
+[  60111 ms] [MET ] P4         1153        0        0            0.0       0.00        0.0
+[  60111 ms] [MET ] C1            0      508      496        54664.8     110.21      293.6
+[  60111 ms] [MET ] C2            0      436      428        55410.3     129.46      304.9
+[  60111 ms] [MET ] C3            0      502      489        54806.1     112.08      294.1
+[  60111 ms] [MET ] C4            0      421      412        55588.7     134.92     1297.8
+[  60111 ms] [MET ] C5            0      466      450        55127.7     122.51      597.0
+[  60111 ms] [MET ] C6            0      445      438        55370.5     126.42      299.8
+[  60111 ms] [MET ] C7            0      508      497        54685.4     110.03      299.8
+[  60111 ms] [MET ] C8            0      480      471        54958.1     116.68      401.4
+[  60111 ms] [MET ] C9            0      455      445        55200.2     124.05      403.9
+[  60111 ms] [MET ] C10           0      391      383        55912.8     145.99     1296.5
+[  60111 ms] [MET ] ============================
