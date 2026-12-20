@@ -55,3 +55,5 @@ dkms.conf
 *.dwo
 threadpool
 build/
+*:Zone.Identifier
+outputs/son_calisma_log.txt
